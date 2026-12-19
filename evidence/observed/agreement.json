@@ -1,0 +1,1739 @@
+{
+  "criterion": "Counts exact. Half of the last printed unit for decimal values. Strict upper bounds where printed. Tests measure numerical agreement only.",
+  "interpretation": {
+    "Table 4": "Pooled exposures versus normoxia for mouse. Welch tests for two groups.",
+    "Table 5": "Includes stage statistics in lines 315–318.",
+    "Table 6": "Includes paired differences and distance tests in lines 344–354.",
+    "Table 7": "Average precision used for AUPRC. Differences computed before display rounding."
+  },
+  "totals": {
+    "PASS": 112,
+    "FAIL": 137
+  },
+  "by_section": {
+    "Table 1": {
+      "PASS": 22
+    },
+    "Table 3": {
+      "PASS": 12
+    },
+    "Table 4": {
+      "PASS": 35,
+      "FAIL": 13
+    },
+    "Section 3.1": {
+      "PASS": 24
+    },
+    "Table 5": {
+      "PASS": 9,
+      "FAIL": 26
+    },
+    "Table 6": {
+      "PASS": 10,
+      "FAIL": 60
+    },
+    "Table 7": {
+      "FAIL": 38
+    }
+  },
+  "comparisons": {
+    "Table 1": {
+      "bulk": {
+        "status": "PASS",
+        "printed": 198,
+        "observed": 198,
+        "tolerance": 0
+      },
+      "cells": {
+        "status": "PASS",
+        "printed": 568651,
+        "observed": 568651,
+        "tolerance": 0
+      },
+      "genes": {
+        "status": "PASS",
+        "printed": 477,
+        "observed": 477,
+        "tolerance": 0
+      },
+      "sections": {
+        "status": "PASS",
+        "printed": 9,
+        "observed": 9,
+        "tolerance": 0
+      },
+      "myeloid": {
+        "status": "PASS",
+        "printed": 47144,
+        "observed": 47144,
+        "tolerance": 0
+      },
+      "GSE345645_RV.NF": {
+        "status": "PASS",
+        "printed": 29,
+        "observed": 29,
+        "tolerance": 0
+      },
+      "GSE345645_RV.pRV": {
+        "status": "PASS",
+        "printed": 78,
+        "observed": 78,
+        "tolerance": 0
+      },
+      "GSE345645_RV.RVF": {
+        "status": "PASS",
+        "printed": 35,
+        "observed": 35,
+        "tolerance": 0
+      },
+      "GSE120852_RV.NF": {
+        "status": "PASS",
+        "printed": 5,
+        "observed": 5,
+        "tolerance": 0
+      },
+      "GSE120852_RV.LV-HF": {
+        "status": "PASS",
+        "printed": 5,
+        "observed": 5,
+        "tolerance": 0
+      },
+      "GSE120852_RV.BiV-HF": {
+        "status": "PASS",
+        "printed": 5,
+        "observed": 5,
+        "tolerance": 0
+      },
+      "GSE245300_LV.normoxia": {
+        "status": "PASS",
+        "printed": 6,
+        "observed": 6,
+        "tolerance": 0
+      },
+      "GSE245300_LV.high altitudes at 5000m": {
+        "status": "PASS",
+        "printed": 6,
+        "observed": 6,
+        "tolerance": 0
+      },
+      "GSE186989_RV.CTRL": {
+        "status": "PASS",
+        "printed": 4,
+        "observed": 4,
+        "tolerance": 0
+      },
+      "GSE186989_RV.SU_HX": {
+        "status": "PASS",
+        "printed": 4,
+        "observed": 4,
+        "tolerance": 0
+      },
+      "GSE133402_RV.normoxia": {
+        "status": "PASS",
+        "printed": 3,
+        "observed": 3,
+        "tolerance": 0
+      },
+      "GSE133402_RV.hypoxia": {
+        "status": "PASS",
+        "printed": 3,
+        "observed": 3,
+        "tolerance": 0
+      },
+      "GSE133402_LV.normoxia": {
+        "status": "PASS",
+        "printed": 3,
+        "observed": 3,
+        "tolerance": 0
+      },
+      "GSE133402_LV.hypoxia": {
+        "status": "PASS",
+        "printed": 3,
+        "observed": 3,
+        "tolerance": 0
+      },
+      "GSE283567_lung_IM.NMX": {
+        "status": "PASS",
+        "printed": 3,
+        "observed": 3,
+        "tolerance": 0
+      },
+      "GSE283567_lung_IM.D4": {
+        "status": "PASS",
+        "printed": 3,
+        "observed": 3,
+        "tolerance": 0
+      },
+      "GSE283567_lung_IM.D14": {
+        "status": "PASS",
+        "printed": 3,
+        "observed": 3,
+        "tolerance": 0
+      }
+    },
+    "Table 3": {
+      "lipid.bulk": {
+        "status": "PASS",
+        "printed": 27,
+        "observed": 27,
+        "tolerance": 0
+      },
+      "lipid.panel": {
+        "status": "PASS",
+        "printed": 5,
+        "observed": 5,
+        "tolerance": 0
+      },
+      "macrophage.bulk": {
+        "status": "PASS",
+        "printed": 12,
+        "observed": 12,
+        "tolerance": 0
+      },
+      "macrophage.panel": {
+        "status": "PASS",
+        "printed": 6,
+        "observed": 6,
+        "tolerance": 0
+      },
+      "foam.bulk": {
+        "status": "PASS",
+        "printed": 12,
+        "observed": 12,
+        "tolerance": 0
+      },
+      "foam.panel": {
+        "status": "PASS",
+        "printed": 1,
+        "observed": 1,
+        "tolerance": 0
+      },
+      "matrix.bulk": {
+        "status": "PASS",
+        "printed": 22,
+        "observed": 22,
+        "tolerance": 0
+      },
+      "matrix.panel": {
+        "status": "PASS",
+        "printed": 4,
+        "observed": 4,
+        "tolerance": 0
+      },
+      "fibroblast.bulk": {
+        "status": "PASS",
+        "printed": 7,
+        "observed": 7,
+        "tolerance": 0
+      },
+      "fibroblast.panel": {
+        "status": "PASS",
+        "printed": 3,
+        "observed": 3,
+        "tolerance": 0
+      },
+      "hypoxia.bulk": {
+        "status": "PASS",
+        "printed": 12,
+        "observed": 12,
+        "tolerance": 0
+      },
+      "hypoxia.panel": {
+        "status": "PASS",
+        "printed": 2,
+        "observed": 2,
+        "tolerance": 0
+      }
+    },
+    "Table 4": {
+      "GSE345645_RV.lipid.rho": {
+        "status": "PASS",
+        "printed": "0.04",
+        "observed": 0.03898884471177718,
+        "difference": -0.00101115528822282,
+        "tolerance": 0.005
+      },
+      "GSE345645_RV.lipid.p": {
+        "status": "PASS",
+        "printed": "0.645",
+        "observed": 0.6450321972118276,
+        "difference": 3.21972118276e-05,
+        "tolerance": 0.0005
+      },
+      "GSE345645_RV.macrophage.rho": {
+        "status": "PASS",
+        "printed": "-0.08",
+        "observed": -0.07608794180187686,
+        "difference": 0.00391205819812314,
+        "tolerance": 0.005
+      },
+      "GSE345645_RV.macrophage.p": {
+        "status": "PASS",
+        "printed": "0.368",
+        "observed": 0.36812874563528714,
+        "difference": 0.00012874563528714,
+        "tolerance": 0.0005
+      },
+      "GSE345645_RV.foam.rho": {
+        "status": "PASS",
+        "printed": "0.08",
+        "observed": 0.08192474849543248,
+        "difference": 0.00192474849543248,
+        "tolerance": 0.005
+      },
+      "GSE345645_RV.foam.p": {
+        "status": "PASS",
+        "printed": "0.332",
+        "observed": 0.33242158477871553,
+        "difference": 0.00042158477871553,
+        "tolerance": 0.0005
+      },
+      "GSE345645_RV.matrix.rho": {
+        "status": "PASS",
+        "printed": "0.20",
+        "observed": 0.20064837555486068,
+        "difference": 0.00064837555486068,
+        "tolerance": 0.005
+      },
+      "GSE345645_RV.matrix.p": {
+        "status": "PASS",
+        "printed": "0.017",
+        "observed": 0.016653488295306107,
+        "difference": -0.000346511704693893,
+        "tolerance": 0.0005
+      },
+      "GSE120852_RV.lipid.rho": {
+        "status": "PASS",
+        "printed": "-0.11",
+        "observed": -0.11338934190276814,
+        "difference": -0.00338934190276814,
+        "tolerance": 0.005
+      },
+      "GSE120852_RV.lipid.p": {
+        "status": "PASS",
+        "printed": "0.687",
+        "observed": 0.6874202698790309,
+        "difference": 0.0004202698790309,
+        "tolerance": 0.0005
+      },
+      "GSE120852_RV.macrophage.rho": {
+        "status": "PASS",
+        "printed": "0.45",
+        "observed": 0.45355736761107257,
+        "difference": 0.00355736761107257,
+        "tolerance": 0.005
+      },
+      "GSE120852_RV.macrophage.p": {
+        "status": "PASS",
+        "printed": "0.089",
+        "observed": 0.08949707999461484,
+        "difference": 0.00049707999461484,
+        "tolerance": 0.0005
+      },
+      "GSE120852_RV.foam.rho": {
+        "status": "PASS",
+        "printed": "0.06",
+        "observed": 0.05669467095138407,
+        "difference": -0.00330532904861593,
+        "tolerance": 0.005
+      },
+      "GSE120852_RV.foam.p": {
+        "status": "PASS",
+        "printed": "0.841",
+        "observed": 0.8409423088128731,
+        "difference": -5.76911871269e-05,
+        "tolerance": 0.0005
+      },
+      "GSE120852_RV.matrix.rho": {
+        "status": "PASS",
+        "printed": "0.68",
+        "observed": 0.6803360514166089,
+        "difference": 0.0003360514166089,
+        "tolerance": 0.005
+      },
+      "GSE120852_RV.matrix.p": {
+        "status": "PASS",
+        "printed": "0.005",
+        "observed": 0.005251334673015185,
+        "difference": 0.000251334673015185,
+        "tolerance": 0.0005
+      },
+      "GSE245300_LV.lipid.difference": {
+        "status": "PASS",
+        "printed": "0.81",
+        "observed": 0.8133032417026721,
+        "difference": 0.0033032417026721,
+        "tolerance": 0.005
+      },
+      "GSE245300_LV.lipid.welch_p": {
+        "status": "PASS",
+        "printed": "0.003",
+        "observed": 0.002652800832508035,
+        "difference": -0.000347199167491965,
+        "tolerance": 0.0005
+      },
+      "GSE245300_LV.macrophage.difference": {
+        "status": "PASS",
+        "printed": "1.30",
+        "observed": 1.3006676024547836,
+        "difference": 0.0006676024547836,
+        "tolerance": 0.005
+      },
+      "GSE245300_LV.macrophage.welch_p": {
+        "status": "PASS",
+        "printed": "0.011",
+        "observed": 0.011403424163517894,
+        "difference": 0.000403424163517894,
+        "tolerance": 0.0005
+      },
+      "GSE245300_LV.foam.difference": {
+        "status": "PASS",
+        "printed": "1.09",
+        "observed": 1.0913999670215655,
+        "difference": 0.0013999670215655,
+        "tolerance": 0.005
+      },
+      "GSE245300_LV.foam.welch_p": {
+        "status": "PASS",
+        "printed": "0.013",
+        "observed": 0.012864090967603228,
+        "difference": -0.000135909032396772,
+        "tolerance": 0.0005
+      },
+      "GSE245300_LV.matrix.difference": {
+        "status": "PASS",
+        "printed": "1.07",
+        "observed": 1.0747592642841064,
+        "difference": 0.0047592642841064,
+        "tolerance": 0.005
+      },
+      "GSE245300_LV.matrix.welch_p": {
+        "status": "PASS",
+        "printed": "0.021",
+        "observed": 0.021261743981487134,
+        "difference": 0.000261743981487134,
+        "tolerance": 0.0005
+      },
+      "GSE186989_RV.lipid.difference": {
+        "status": "PASS",
+        "printed": "0.26",
+        "observed": 0.2563260181175927,
+        "difference": -0.0036739818824073,
+        "tolerance": 0.005
+      },
+      "GSE186989_RV.lipid.welch_p": {
+        "status": "FAIL",
+        "printed": "0.225",
+        "observed": 0.1953721499143365,
+        "difference": -0.0296278500856635,
+        "tolerance": 0.0005
+      },
+      "GSE186989_RV.macrophage.difference": {
+        "status": "FAIL",
+        "printed": "1.79",
+        "observed": 1.6281536779420116,
+        "difference": -0.1618463220579884,
+        "tolerance": 0.005
+      },
+      "GSE186989_RV.macrophage.welch_p": {
+        "status": "PASS",
+        "printed": "0.004",
+        "observed": 0.00391273465958759,
+        "difference": -8.726534041241e-05,
+        "tolerance": 0.0005
+      },
+      "GSE186989_RV.foam.difference": {
+        "status": "FAIL",
+        "printed": "1.21",
+        "observed": 1.0967351562025882,
+        "difference": -0.1132648437974118,
+        "tolerance": 0.005
+      },
+      "GSE186989_RV.foam.welch_p": {
+        "status": "FAIL",
+        "printed": "0.008",
+        "observed": 0.009019985545006954,
+        "difference": 0.001019985545006954,
+        "tolerance": 0.0005
+      },
+      "GSE186989_RV.matrix.difference": {
+        "status": "FAIL",
+        "printed": "1.66",
+        "observed": 1.4960118321263147,
+        "difference": -0.1639881678736853,
+        "tolerance": 0.005
+      },
+      "GSE186989_RV.matrix.welch_p": {
+        "status": "PASS",
+        "printed": "0.013",
+        "observed": 0.012552956068901012,
+        "difference": -0.000447043931098988,
+        "tolerance": 0.0005
+      },
+      "GSE133402_RV.lipid.difference": {
+        "status": "PASS",
+        "printed": "-0.11",
+        "observed": -0.1075970253863314,
+        "difference": 0.0024029746136686,
+        "tolerance": 0.005
+      },
+      "GSE133402_RV.lipid.welch_p": {
+        "status": "PASS",
+        "printed": "0.660",
+        "observed": 0.6595804101149756,
+        "difference": -0.0004195898850244,
+        "tolerance": 0.0005
+      },
+      "GSE133402_RV.macrophage.difference": {
+        "status": "PASS",
+        "printed": "1.12",
+        "observed": 1.1163198363117015,
+        "difference": -0.0036801636882985,
+        "tolerance": 0.005
+      },
+      "GSE133402_RV.macrophage.welch_p": {
+        "status": "PASS",
+        "printed": "0.037",
+        "observed": 0.03715316816656304,
+        "difference": 0.00015316816656304,
+        "tolerance": 0.0005
+      },
+      "GSE133402_RV.foam.difference": {
+        "status": "PASS",
+        "printed": "1.15",
+        "observed": 1.1520042961135335,
+        "difference": 0.0020042961135335,
+        "tolerance": 0.005
+      },
+      "GSE133402_RV.foam.welch_p": {
+        "status": "PASS",
+        "printed": "0.097",
+        "observed": 0.09655125406049696,
+        "difference": -0.00044874593950304,
+        "tolerance": 0.0005
+      },
+      "GSE133402_RV.matrix.difference": {
+        "status": "PASS",
+        "printed": "1.08",
+        "observed": 1.0811393696327578,
+        "difference": 0.0011393696327578,
+        "tolerance": 0.005
+      },
+      "GSE133402_RV.matrix.welch_p": {
+        "status": "PASS",
+        "printed": "0.105",
+        "observed": 0.10515703889679374,
+        "difference": 0.00015703889679374,
+        "tolerance": 0.0005
+      },
+      "GSE283567_lung_IM.lipid.difference": {
+        "status": "FAIL",
+        "printed": "-0.47",
+        "observed": -0.47875379556009723,
+        "difference": -0.00875379556009723,
+        "tolerance": 0.005
+      },
+      "GSE283567_lung_IM.lipid.welch_p": {
+        "status": "FAIL",
+        "printed": "0.197",
+        "observed": 0.050985503879735695,
+        "difference": -0.1460144961202643,
+        "tolerance": 0.0005
+      },
+      "GSE283567_lung_IM.macrophage.difference": {
+        "status": "FAIL",
+        "printed": "0.32",
+        "observed": 0.2123123988262401,
+        "difference": -0.1076876011737599,
+        "tolerance": 0.005
+      },
+      "GSE283567_lung_IM.macrophage.welch_p": {
+        "status": "FAIL",
+        "printed": "0.407",
+        "observed": 0.1774950448525485,
+        "difference": -0.2295049551474515,
+        "tolerance": 0.0005
+      },
+      "GSE283567_lung_IM.foam.difference": {
+        "status": "FAIL",
+        "printed": "-0.63",
+        "observed": -0.8987425779051037,
+        "difference": -0.2687425779051037,
+        "tolerance": 0.005
+      },
+      "GSE283567_lung_IM.foam.welch_p": {
+        "status": "FAIL",
+        "printed": "0.068",
+        "observed": 0.0685684630035915,
+        "difference": 0.0005684630035915,
+        "tolerance": 0.0005
+      },
+      "GSE283567_lung_IM.matrix.difference": {
+        "status": "FAIL",
+        "printed": "-0.05",
+        "observed": 0.21265348025549452,
+        "difference": 0.2626534802554945,
+        "tolerance": 0.005
+      },
+      "GSE283567_lung_IM.matrix.welch_p": {
+        "status": "FAIL",
+        "printed": "0.893",
+        "observed": 0.4712559797168187,
+        "difference": -0.4217440202831813,
+        "tolerance": 0.0005
+      }
+    },
+    "Section 3.1": {
+      "GSE345645_RV.LPL": {
+        "status": "PASS",
+        "printed": "0.64",
+        "observed": 0.6350969494468917,
+        "difference": -0.0049030505531083,
+        "tolerance": 0.005
+      },
+      "GSE345645_RV.GPNMB": {
+        "status": "PASS",
+        "printed": "1.40",
+        "observed": 1.4015413195645277,
+        "difference": 0.0015413195645277,
+        "tolerance": 0.005
+      },
+      "GSE345645_RV.COL1A1": {
+        "status": "PASS",
+        "printed": "1.90",
+        "observed": 1.904489028274222,
+        "difference": 0.004489028274222,
+        "tolerance": 0.005
+      },
+      "GSE345645_RV.FN1": {
+        "status": "PASS",
+        "printed": "1.25",
+        "observed": 1.2510176078924182,
+        "difference": 0.0010176078924182,
+        "tolerance": 0.005
+      },
+      "GSE345645_RV.VEGFA": {
+        "status": "PASS",
+        "printed": "1.20",
+        "observed": 1.1986423117809064,
+        "difference": -0.0013576882190936,
+        "tolerance": 0.005
+      },
+      "GSE345645_RV.CD163": {
+        "status": "PASS",
+        "printed": "-2.44",
+        "observed": -2.440123772520092,
+        "difference": -0.000123772520092,
+        "tolerance": 0.005
+      },
+      "GSE345645_RV.FABP4": {
+        "status": "PASS",
+        "printed": "-0.97",
+        "observed": -0.9746902348558137,
+        "difference": -0.0046902348558137,
+        "tolerance": 0.005
+      },
+      "GSE245300_LV.CD68": {
+        "status": "PASS",
+        "printed": "1.59",
+        "observed": 1.59299010931265,
+        "difference": 0.00299010931265,
+        "tolerance": 0.005
+      },
+      "GSE245300_LV.CD163": {
+        "status": "PASS",
+        "printed": "1.76",
+        "observed": 1.7583388802368662,
+        "difference": -0.0016611197631338,
+        "tolerance": 0.005
+      },
+      "GSE245300_LV.LPL": {
+        "status": "PASS",
+        "printed": "0.89",
+        "observed": 0.888806136080742,
+        "difference": -0.001193863919258,
+        "tolerance": 0.005
+      },
+      "GSE245300_LV.PLIN2": {
+        "status": "PASS",
+        "printed": "0.95",
+        "observed": 0.9471820511179816,
+        "difference": -0.0028179488820184,
+        "tolerance": 0.005
+      },
+      "GSE245300_LV.PPARG": {
+        "status": "PASS",
+        "printed": "0.56",
+        "observed": 0.5608719552770087,
+        "difference": 0.0008719552770087,
+        "tolerance": 0.005
+      },
+      "GSE245300_LV.POSTN": {
+        "status": "PASS",
+        "printed": "4.76",
+        "observed": 4.7608380815826425,
+        "difference": 0.0008380815826425,
+        "tolerance": 0.005
+      },
+      "GSE245300_LV.FN1": {
+        "status": "PASS",
+        "printed": "2.25",
+        "observed": 2.2525171757842433,
+        "difference": 0.0025171757842433,
+        "tolerance": 0.005
+      },
+      "GSE245300_LV.VEGFA": {
+        "status": "PASS",
+        "printed": "-0.17",
+        "observed": -0.17150921636739014,
+        "difference": -0.00150921636739014,
+        "tolerance": 0.005
+      },
+      "GSE186989_RV.TREM2": {
+        "status": "PASS",
+        "printed": "2.21",
+        "observed": 2.2143523383246153,
+        "difference": 0.0043523383246153,
+        "tolerance": 0.005
+      },
+      "GSE186989_RV.GPNMB": {
+        "status": "PASS",
+        "printed": "3.34",
+        "observed": 3.3430004380155207,
+        "difference": 0.0030004380155207,
+        "tolerance": 0.005
+      },
+      "GSE186989_RV.SPP1": {
+        "status": "PASS",
+        "printed": "5.01",
+        "observed": 5.014279964802295,
+        "difference": 0.004279964802295,
+        "tolerance": 0.005
+      },
+      "GSE186989_RV.POSTN": {
+        "status": "PASS",
+        "printed": "5.31",
+        "observed": 5.311392520180982,
+        "difference": 0.001392520180982,
+        "tolerance": 0.005
+      },
+      "GSE186989_RV.LPL": {
+        "status": "PASS",
+        "printed": "-1.11",
+        "observed": -1.1144662701069201,
+        "difference": -0.0044662701069201,
+        "tolerance": 0.005
+      },
+      "GSE133402_RV.FABP4": {
+        "status": "PASS",
+        "printed": "0.63",
+        "observed": 0.6269020410399069,
+        "difference": -0.0030979589600931,
+        "tolerance": 0.005
+      },
+      "GSE133402_RV.FABP5": {
+        "status": "PASS",
+        "printed": "0.73",
+        "observed": 0.7323538715442739,
+        "difference": 0.0023538715442739,
+        "tolerance": 0.005
+      },
+      "GSE133402_RV.SPP1": {
+        "status": "PASS",
+        "printed": "1.81",
+        "observed": 1.8124221345435876,
+        "difference": 0.0024221345435876,
+        "tolerance": 0.005
+      },
+      "GSE133402_RV.LPL": {
+        "status": "PASS",
+        "printed": "-0.58",
+        "observed": -0.5835923302555699,
+        "difference": -0.0035923302555699,
+        "tolerance": 0.005
+      }
+    },
+    "Table 5": {
+      "CCR2- rMac2.n": {
+        "status": "PASS",
+        "printed": 21347,
+        "observed": 21347,
+        "tolerance": 0
+      },
+      "CCR2- rMac2.mean": {
+        "status": "FAIL",
+        "printed": "0.160",
+        "observed": 0.5422843418677687,
+        "difference": 0.3822843418677687,
+        "tolerance": 0.0005
+      },
+      "CCR2- rMac2.high_percent": {
+        "status": "FAIL",
+        "printed": "19.7",
+        "observed": 25.09486110460486,
+        "difference": 5.39486110460486,
+        "tolerance": 0.05
+      },
+      "CCR2- rMac1.n": {
+        "status": "PASS",
+        "printed": 21280,
+        "observed": 21280,
+        "tolerance": 0
+      },
+      "CCR2- rMac1.mean": {
+        "status": "FAIL",
+        "printed": "0.525",
+        "observed": 0.6508784486283611,
+        "difference": 0.1258784486283611,
+        "tolerance": 0.0005
+      },
+      "CCR2- rMac1.high_percent": {
+        "status": "FAIL",
+        "printed": "29.8",
+        "observed": 26.16071428571429,
+        "difference": -3.63928571428571,
+        "tolerance": 0.05
+      },
+      "iMac.n": {
+        "status": "PASS",
+        "printed": 2284,
+        "observed": 2284,
+        "tolerance": 0
+      },
+      "iMac.mean": {
+        "status": "FAIL",
+        "printed": "0.460",
+        "observed": 0.026712568918058358,
+        "difference": -0.4332874310819416,
+        "tolerance": 0.0005
+      },
+      "iMac.high_percent": {
+        "status": "FAIL",
+        "printed": "28.3",
+        "observed": 15.105078809106832,
+        "difference": -13.194921190893169,
+        "tolerance": 0.05
+      },
+      "CCR2+ rMac.n": {
+        "status": "PASS",
+        "printed": 842,
+        "observed": 842,
+        "tolerance": 0
+      },
+      "CCR2+ rMac.mean": {
+        "status": "FAIL",
+        "printed": "0.590",
+        "observed": 0.4361967881972309,
+        "difference": -0.1538032118027691,
+        "tolerance": 0.0005
+      },
+      "CCR2+ rMac.high_percent": {
+        "status": "FAIL",
+        "printed": "33.6",
+        "observed": 21.377672209026127,
+        "difference": -12.222327790973873,
+        "tolerance": 0.05
+      },
+      "Mono.n": {
+        "status": "PASS",
+        "printed": 768,
+        "observed": 768,
+        "tolerance": 0
+      },
+      "Mono.mean": {
+        "status": "FAIL",
+        "printed": "0.035",
+        "observed": 0.032492381772510216,
+        "difference": -0.002507618227489784,
+        "tolerance": 0.0005
+      },
+      "Mono.high_percent": {
+        "status": "FAIL",
+        "printed": "13.2",
+        "observed": 15.234375,
+        "difference": 2.034375,
+        "tolerance": 0.05
+      },
+      "TREM2 Mac.n": {
+        "status": "PASS",
+        "printed": 621,
+        "observed": 621,
+        "tolerance": 0
+      },
+      "TREM2 Mac.mean": {
+        "status": "FAIL",
+        "printed": "0.561",
+        "observed": 0.7368588823255551,
+        "difference": 0.1758588823255551,
+        "tolerance": 0.0005
+      },
+      "TREM2 Mac.high_percent": {
+        "status": "FAIL",
+        "printed": "35.1",
+        "observed": 35.909822866344605,
+        "difference": 0.809822866344605,
+        "tolerance": 0.05
+      },
+      "NF.n": {
+        "status": "PASS",
+        "printed": 18096,
+        "observed": 18096,
+        "tolerance": 0
+      },
+      "NF.mean": {
+        "status": "FAIL",
+        "printed": "0.154",
+        "observed": 0.5251773425282222,
+        "difference": 0.3711773425282222,
+        "tolerance": 0.0005
+      },
+      "NF.sd": {
+        "status": "FAIL",
+        "printed": "0.989",
+        "observed": 1.138506713983971,
+        "difference": 0.149506713983971,
+        "tolerance": 0.0005
+      },
+      "pRV.n": {
+        "status": "PASS",
+        "printed": 13557,
+        "observed": 13557,
+        "tolerance": 0
+      },
+      "pRV.mean": {
+        "status": "FAIL",
+        "printed": "0.230",
+        "observed": 0.16925044620940408,
+        "difference": -0.06074955379059592,
+        "tolerance": 0.0005
+      },
+      "pRV.sd": {
+        "status": "FAIL",
+        "printed": "1.334",
+        "observed": 1.2642171897931354,
+        "difference": -0.0697828102068646,
+        "tolerance": 0.0005
+      },
+      "RVF.n": {
+        "status": "PASS",
+        "printed": 15491,
+        "observed": 15491,
+        "tolerance": 0
+      },
+      "RVF.mean": {
+        "status": "FAIL",
+        "printed": "0.685",
+        "observed": 0.9385996482146705,
+        "difference": 0.2535996482146705,
+        "tolerance": 0.0005
+      },
+      "RVF.sd": {
+        "status": "FAIL",
+        "printed": "1.244",
+        "observed": 1.436921116861339,
+        "difference": 0.192921116861339,
+        "tolerance": 0.0005
+      },
+      "trend.rho": {
+        "status": "FAIL",
+        "printed": "0.172",
+        "observed": 0.09300574658393043,
+        "difference": -0.07899425341606957,
+        "tolerance": 0.0005
+      },
+      "trend.p": {
+        "status": "FAIL",
+        "printed": "<1e-300",
+        "observed": 4.590263859767937e-91
+      },
+      "RVF_vs_NF.difference": {
+        "status": "FAIL",
+        "printed": "0.531",
+        "observed": 0.4134223056864482,
+        "difference": -0.1175776943135518,
+        "tolerance": 0.0005
+      },
+      "RVF_vs_NF.cohen_d": {
+        "status": "FAIL",
+        "printed": "0.47",
+        "observed": 0.321784081818148,
+        "difference": -0.148215918181852,
+        "tolerance": 0.005
+      },
+      "RVF_vs_NF.welch_p": {
+        "status": "FAIL",
+        "printed": "<1e-300",
+        "observed": 7.11177813858963e-181
+      },
+      "pRV_vs_NF.difference": {
+        "status": "FAIL",
+        "printed": "0.076",
+        "observed": -0.35592689631881813,
+        "difference": -0.43192689631881814,
+        "tolerance": 0.0005
+      },
+      "pRV_vs_NF.cohen_d": {
+        "status": "FAIL",
+        "printed": "0.06",
+        "observed": -0.2981038255587091,
+        "difference": -0.3581038255587091,
+        "tolerance": 0.005
+      },
+      "pRV_vs_NF.welch_p": {
+        "status": "FAIL",
+        "printed": "2.7e-8",
+        "observed": 1.2079103364513802e-145,
+        "difference": -2.7e-08,
+        "tolerance": 5e-10
+      }
+    },
+    "Table 6": {
+      "activated.all.cells": {
+        "status": "PASS",
+        "printed": 18242,
+        "observed": 18242,
+        "tolerance": 0
+      },
+      "activated.all.difference": {
+        "status": "FAIL",
+        "printed": "0.089",
+        "observed": 0.05438945214829072,
+        "difference": -0.03461054785170928,
+        "tolerance": 0.0005
+      },
+      "activated.all.cohen_d": {
+        "status": "FAIL",
+        "printed": "0.074",
+        "observed": 0.041395494080882306,
+        "difference": -0.03260450591911769,
+        "tolerance": 0.0005
+      },
+      "activated.all.odds_ratio": {
+        "status": "FAIL",
+        "printed": "1.19",
+        "observed": 1.0806465470979836,
+        "difference": -0.1093534529020164,
+        "tolerance": 0.005
+      },
+      "activated.all.fisher_p": {
+        "status": "FAIL",
+        "printed": "3.5e-16",
+        "observed": 0.0003717296721434473,
+        "difference": 0.0003717296721430973,
+        "tolerance": 5e-18
+      },
+      "activated.NF.cells": {
+        "status": "PASS",
+        "printed": 6694,
+        "observed": 6694,
+        "tolerance": 0
+      },
+      "activated.NF.difference": {
+        "status": "FAIL",
+        "printed": "0.113",
+        "observed": 0.08460950010461732,
+        "difference": -0.02839049989538268,
+        "tolerance": 0.0005
+      },
+      "activated.NF.cohen_d": {
+        "status": "FAIL",
+        "printed": "0.113",
+        "observed": 0.07436203296629668,
+        "difference": -0.03863796703370332,
+        "tolerance": 0.0005
+      },
+      "activated.NF.odds_ratio": {
+        "status": "FAIL",
+        "printed": "1.30",
+        "observed": 1.2398302960195235,
+        "difference": -0.0601697039804765,
+        "tolerance": 0.005
+      },
+      "activated.NF.fisher_p": {
+        "status": "FAIL",
+        "printed": "1.1e-13",
+        "observed": 1.180053171779223e-09,
+        "difference": 1.179943171779223e-09,
+        "tolerance": 5e-15
+      },
+      "activated.pRV.cells": {
+        "status": "PASS",
+        "printed": 5435,
+        "observed": 5435,
+        "tolerance": 0
+      },
+      "activated.pRV.difference": {
+        "status": "FAIL",
+        "printed": "0.041",
+        "observed": 0.07905772976196368,
+        "difference": 0.03805772976196368,
+        "tolerance": 0.0005
+      },
+      "activated.pRV.cohen_d": {
+        "status": "FAIL",
+        "printed": "0.031",
+        "observed": 0.06256201020126963,
+        "difference": 0.03156201020126963,
+        "tolerance": 0.0005
+      },
+      "activated.pRV.odds_ratio": {
+        "status": "FAIL",
+        "printed": "1.14",
+        "observed": 1.1335034372718051,
+        "difference": -0.0064965627281949,
+        "tolerance": 0.005
+      },
+      "activated.pRV.fisher_p": {
+        "status": "FAIL",
+        "printed": "0.001",
+        "observed": 0.00196018107571082,
+        "difference": 0.00096018107571082,
+        "tolerance": 0.0005
+      },
+      "activated.RVF.cells": {
+        "status": "PASS",
+        "printed": 6113,
+        "observed": 6113,
+        "tolerance": 0
+      },
+      "activated.RVF.difference": {
+        "status": "FAIL",
+        "printed": "0.083",
+        "observed": 0.003290474199433957,
+        "difference": -0.07970952580056605,
+        "tolerance": 0.0005
+      },
+      "activated.RVF.cohen_d": {
+        "status": "FAIL",
+        "printed": "0.067",
+        "observed": 0.002289875211213197,
+        "difference": -0.06471012478878681,
+        "tolerance": 0.0005
+      },
+      "activated.RVF.odds_ratio": {
+        "status": "FAIL",
+        "printed": "1.13",
+        "observed": 0.8830022100333222,
+        "difference": -0.2469977899666778,
+        "tolerance": 0.005
+      },
+      "activated.RVF.fisher_p": {
+        "status": "PASS",
+        "printed": "0.001",
+        "observed": 0.0011709863827589523,
+        "difference": 0.0001709863827589523,
+        "tolerance": 0.0005
+      },
+      "activated.paired.positive": {
+        "status": "FAIL",
+        "printed": 8,
+        "observed": 7,
+        "tolerance": 0
+      },
+      "activated.paired.median": {
+        "status": "FAIL",
+        "printed": "0.072",
+        "observed": 0.0758002613097728,
+        "difference": 0.0038002613097728,
+        "tolerance": 0.0005
+      },
+      "activated.paired.sign_p": {
+        "status": "FAIL",
+        "printed": "0.039",
+        "observed": 0.1796875,
+        "difference": 0.1406875,
+        "tolerance": 0.0005
+      },
+      "activated.paired.wilcoxon_p": {
+        "status": "FAIL",
+        "printed": "0.027",
+        "observed": 0.5703125,
+        "difference": 0.5433125,
+        "tolerance": 0.0005
+      },
+      "matrix.all.cells": {
+        "status": "PASS",
+        "printed": 11789,
+        "observed": 11789,
+        "tolerance": 0
+      },
+      "matrix.all.difference": {
+        "status": "FAIL",
+        "printed": "-0.078",
+        "observed": 0.10446869365741485,
+        "difference": 0.18246869365741486,
+        "tolerance": 0.0005
+      },
+      "matrix.all.cohen_d": {
+        "status": "FAIL",
+        "printed": "-0.066",
+        "observed": 0.07954150350824238,
+        "difference": 0.14554150350824238,
+        "tolerance": 0.0005
+      },
+      "matrix.all.odds_ratio": {
+        "status": "FAIL",
+        "printed": "0.88",
+        "observed": 1.1712262796551751,
+        "difference": 0.2912262796551751,
+        "tolerance": 0.005
+      },
+      "matrix.all.fisher_p": {
+        "status": "FAIL",
+        "printed": "9.2e-8",
+        "observed": 7.513862956177025e-11,
+        "difference": -9.192486137043824e-08,
+        "tolerance": 5e-10
+      },
+      "matrix.NF.cells": {
+        "status": "PASS",
+        "printed": 4525,
+        "observed": 4525,
+        "tolerance": 0
+      },
+      "matrix.NF.difference": {
+        "status": "FAIL",
+        "printed": "-0.068",
+        "observed": 0.09992561242619113,
+        "difference": 0.16792561242619114,
+        "tolerance": 0.0005
+      },
+      "matrix.NF.cohen_d": {
+        "status": "FAIL",
+        "printed": "-0.070",
+        "observed": 0.0878300554584756,
+        "difference": 0.1578300554584756,
+        "tolerance": 0.0005
+      },
+      "matrix.NF.odds_ratio": {
+        "status": "FAIL",
+        "printed": "0.88",
+        "observed": 1.17837441501674,
+        "difference": 0.29837441501674,
+        "tolerance": 0.005
+      },
+      "matrix.NF.fisher_p": {
+        "status": "FAIL",
+        "printed": "0.002",
+        "observed": 2.8720829992496697e-05,
+        "difference": -0.001971279170007503,
+        "tolerance": 0.0005
+      },
+      "matrix.pRV.cells": {
+        "status": "PASS",
+        "printed": 3390,
+        "observed": 3390,
+        "tolerance": 0
+      },
+      "matrix.pRV.difference": {
+        "status": "FAIL",
+        "printed": "-0.139",
+        "observed": 0.19035772571175505,
+        "difference": 0.32935772571175503,
+        "tolerance": 0.0005
+      },
+      "matrix.pRV.cohen_d": {
+        "status": "FAIL",
+        "printed": "-0.106",
+        "observed": 0.15088917341475908,
+        "difference": 0.2568891734147591,
+        "tolerance": 0.0005
+      },
+      "matrix.pRV.odds_ratio": {
+        "status": "FAIL",
+        "printed": "0.79",
+        "observed": 1.34022722577405,
+        "difference": 0.55022722577405,
+        "tolerance": 0.005
+      },
+      "matrix.pRV.fisher_p": {
+        "status": "FAIL",
+        "printed": "3.3e-7",
+        "observed": 6.480003501534529e-11,
+        "difference": -3.2993519996498467e-07,
+        "tolerance": 5e-09
+      },
+      "matrix.RVF.cells": {
+        "status": "PASS",
+        "printed": 3874,
+        "observed": 3874,
+        "tolerance": 0
+      },
+      "matrix.RVF.difference": {
+        "status": "FAIL",
+        "printed": "-0.037",
+        "observed": 0.03456299274010721,
+        "difference": 0.0715629927401072,
+        "tolerance": 0.0005
+      },
+      "matrix.RVF.cohen_d": {
+        "status": "FAIL",
+        "printed": "-0.030",
+        "observed": 0.02405403609916686,
+        "difference": 0.05405403609916686,
+        "tolerance": 0.0005
+      },
+      "matrix.RVF.odds_ratio": {
+        "status": "FAIL",
+        "printed": "0.95",
+        "observed": 1.030044255427032,
+        "difference": 0.080044255427032,
+        "tolerance": 0.005
+      },
+      "matrix.RVF.fisher_p": {
+        "status": "FAIL",
+        "printed": "0.230",
+        "observed": 0.4930673797616736,
+        "difference": 0.2630673797616736,
+        "tolerance": 0.0005
+      },
+      "matrix.paired.positive": {
+        "status": "FAIL",
+        "printed": 8,
+        "observed": 1,
+        "tolerance": 0
+      },
+      "matrix.paired.median": {
+        "status": "FAIL",
+        "printed": "0.082",
+        "observed": -0.13777909229519134,
+        "difference": -0.21977909229519135,
+        "tolerance": 0.0005
+      },
+      "matrix.paired.sign_p": {
+        "status": "PASS",
+        "printed": "0.039",
+        "observed": 0.0390625,
+        "difference": 6.25e-05,
+        "tolerance": 0.0005
+      },
+      "matrix.paired.wilcoxon_p": {
+        "status": "FAIL",
+        "printed": "0.129",
+        "observed": 0.0078125,
+        "difference": -0.1211875,
+        "tolerance": 0.0005
+      },
+      "correlation.activated.rho": {
+        "status": "FAIL",
+        "printed": "0.053",
+        "observed": 0.03195213144242442,
+        "difference": -0.02104786855757558,
+        "tolerance": 0.0005
+      },
+      "correlation.activated.p": {
+        "status": "FAIL",
+        "printed": "2.0e-30",
+        "observed": 3.941917898904674e-12,
+        "difference": 3.941917898904674e-12,
+        "tolerance": 5e-32
+      },
+      "correlation.Fb2.rho": {
+        "status": "FAIL",
+        "printed": "0.057",
+        "observed": 0.13604691266383975,
+        "difference": 0.07904691266383974,
+        "tolerance": 0.0005
+      },
+      "correlation.Fb2.p": {
+        "status": "FAIL",
+        "printed": "9.4e-36",
+        "observed": 1.534694296765298e-193,
+        "difference": -9.4e-36,
+        "tolerance": 5e-38
+      },
+      "correlation.Fb5.rho": {
+        "status": "FAIL",
+        "printed": "0.063",
+        "observed": 0.06003479006940703,
+        "difference": -0.00296520993059297,
+        "tolerance": 0.0005
+      },
+      "correlation.Fb5.p": {
+        "status": "FAIL",
+        "printed": "4.0e-43",
+        "observed": 6.646672085101466e-39,
+        "difference": 6.646272085101466e-39,
+        "tolerance": 5e-45
+      },
+      "correlation.matrix.rho": {
+        "status": "FAIL",
+        "printed": "-0.133",
+        "observed": 0.17742860046665104,
+        "difference": 0.31042860046665105,
+        "tolerance": 0.0005
+      },
+      "correlation.matrix.p": {
+        "status": "FAIL",
+        "printed": "6.6e-185",
+        "observed": 0.0,
+        "difference": -6.6e-185,
+        "tolerance": 5e-187
+      },
+      "correlation.distance.rho": {
+        "status": "FAIL",
+        "printed": "-0.060",
+        "observed": -0.10101236822476173,
+        "difference": -0.04101236822476173,
+        "tolerance": 0.0005
+      },
+      "correlation.distance.p": {
+        "status": "FAIL",
+        "printed": "2.3e-38",
+        "observed": 3.738685565264869e-107,
+        "difference": -2.3e-38,
+        "tolerance": 5e-40
+      },
+      "correlation.hypoxia.rho": {
+        "status": "FAIL",
+        "printed": "-0.037",
+        "observed": 0.07393449882286675,
+        "difference": 0.11093449882286675,
+        "tolerance": 0.0005
+      },
+      "correlation.hypoxia.p": {
+        "status": "FAIL",
+        "printed": "6.0e-16",
+        "observed": 3.8366149296521295e-58,
+        "difference": -6e-16,
+        "tolerance": 5e-18
+      },
+      "correlation.macrophage.rho": {
+        "status": "FAIL",
+        "printed": "-0.180",
+        "observed": 0.11522892120970617,
+        "difference": 0.2952289212097062,
+        "tolerance": 0.0005
+      },
+      "correlation.macrophage.p": {
+        "status": "FAIL",
+        "printed": "<1e-300",
+        "observed": 4.69847414344543e-139
+      },
+      "correlation.lipid.rho": {
+        "status": "FAIL",
+        "printed": "0.139",
+        "observed": 0.31894481867234215,
+        "difference": 0.17994481867234216,
+        "tolerance": 0.0005
+      },
+      "correlation.lipid.p": {
+        "status": "FAIL",
+        "printed": "6.0e-201",
+        "observed": 0.0,
+        "difference": -6e-201,
+        "tolerance": 5e-203
+      },
+      "distance.any.high": {
+        "status": "FAIL",
+        "printed": "23.5",
+        "observed": 23.61224616591956,
+        "difference": 0.11224616591956,
+        "tolerance": 0.05
+      },
+      "distance.any.low": {
+        "status": "FAIL",
+        "printed": "25.2",
+        "observed": 25.272910809995857,
+        "difference": 0.072910809995857,
+        "tolerance": 0.05
+      },
+      "distance.any.mann_whitney_p": {
+        "status": "FAIL",
+        "printed": "1.1e-18",
+        "observed": 3.7261607886439853e-13,
+        "difference": 3.7261497886439855e-13,
+        "tolerance": 5e-20
+      },
+      "distance.activated.high": {
+        "status": "FAIL",
+        "printed": "90.0",
+        "observed": 94.18428094480612,
+        "difference": 4.18428094480612,
+        "tolerance": 0.05
+      },
+      "distance.activated.low": {
+        "status": "FAIL",
+        "printed": "97.5",
+        "observed": 96.19074419766194,
+        "difference": -1.30925580233806,
+        "tolerance": 0.05
+      },
+      "distance.activated.mann_whitney_p": {
+        "status": "FAIL",
+        "printed": "8.1e-19",
+        "observed": 0.015756019152199756,
+        "difference": 0.015756019152199756,
+        "tolerance": 5e-21
+      }
+    },
+    "Table 7": {
+      "slin_gat.auroc": {
+        "status": "FAIL",
+        "printed": "0.619",
+        "observed": 0.5566266089742613,
+        "difference": -0.0623733910257387,
+        "tolerance": 0.0005
+      },
+      "slin_gat.auprc": {
+        "status": "FAIL",
+        "printed": "0.331",
+        "observed": 0.27640882288470614,
+        "difference": -0.05459117711529386,
+        "tolerance": 0.0005
+      },
+      "slin_gat.brier": {
+        "status": "FAIL",
+        "printed": "0.239",
+        "observed": 0.24881989417822722,
+        "difference": 0.00981989417822722,
+        "tolerance": 0.0005
+      },
+      "self.auroc": {
+        "status": "FAIL",
+        "printed": "0.619",
+        "observed": 0.5066738540450669,
+        "difference": -0.1123261459549331,
+        "tolerance": 0.0005
+      },
+      "self.auprc": {
+        "status": "FAIL",
+        "printed": "0.330",
+        "observed": 0.2525829004770489,
+        "difference": -0.0774170995229511,
+        "tolerance": 0.0005
+      },
+      "self.brier": {
+        "status": "FAIL",
+        "printed": "0.182",
+        "observed": 0.18735796114381068,
+        "difference": 0.00535796114381068,
+        "tolerance": 0.0005
+      },
+      "fair.auroc": {
+        "status": "FAIL",
+        "printed": "0.622",
+        "observed": 0.5537811201794471,
+        "difference": -0.0682188798205529,
+        "tolerance": 0.0005
+      },
+      "fair.auprc": {
+        "status": "FAIL",
+        "printed": "0.338",
+        "observed": 0.279285652650029,
+        "difference": -0.058714347349971,
+        "tolerance": 0.0005
+      },
+      "fair.brier": {
+        "status": "FAIL",
+        "printed": "0.181",
+        "observed": 0.18676009750483014,
+        "difference": 0.00576009750483014,
+        "tolerance": 0.0005
+      },
+      "subtype.auroc": {
+        "status": "FAIL",
+        "printed": "0.624",
+        "observed": 0.5533638793916301,
+        "difference": -0.0706361206083699,
+        "tolerance": 0.0005
+      },
+      "subtype.auprc": {
+        "status": "FAIL",
+        "printed": "0.344",
+        "observed": 0.28154750435065024,
+        "difference": -0.06245249564934976,
+        "tolerance": 0.0005
+      },
+      "subtype.brier": {
+        "status": "FAIL",
+        "printed": "0.181",
+        "observed": 0.18684540067875086,
+        "difference": 0.00584540067875086,
+        "tolerance": 0.0005
+      },
+      "mlp.auroc": {
+        "status": "FAIL",
+        "printed": "0.617",
+        "observed": 0.5597062843759668,
+        "difference": -0.0572937156240332,
+        "tolerance": 0.0005
+      },
+      "mlp.auprc": {
+        "status": "FAIL",
+        "printed": "0.332",
+        "observed": 0.28645608554322033,
+        "difference": -0.04554391445677967,
+        "tolerance": 0.0005
+      },
+      "mlp.brier": {
+        "status": "FAIL",
+        "printed": "0.183",
+        "observed": 0.18698789204130464,
+        "difference": 0.00398789204130464,
+        "tolerance": 0.0005
+      },
+      "composition.auroc": {
+        "status": "FAIL",
+        "printed": "0.541",
+        "observed": 0.5519886409814758,
+        "difference": 0.0109886409814758,
+        "tolerance": 0.0005
+      },
+      "composition.auprc": {
+        "status": "FAIL",
+        "printed": "0.293",
+        "observed": 0.2777685704041029,
+        "difference": -0.0152314295958971,
+        "tolerance": 0.0005
+      },
+      "composition.brier": {
+        "status": "FAIL",
+        "printed": "0.186",
+        "observed": 0.18680551443908416,
+        "difference": 0.00080551443908416,
+        "tolerance": 0.0005
+      },
+      "graph_minus_fair.auroc": {
+        "status": "FAIL",
+        "printed": "-0.002",
+        "observed": 0.002845488794814166,
+        "difference": 0.004845488794814166,
+        "tolerance": 0.0005
+      },
+      "graph_minus_fair.auprc": {
+        "status": "FAIL",
+        "printed": "-0.007",
+        "observed": -0.002876829765322886,
+        "difference": 0.004123170234677114,
+        "tolerance": 0.0005
+      },
+      "graph_minus_fair.brier": {
+        "status": "FAIL",
+        "printed": "0.058",
+        "observed": 0.06205979667339709,
+        "difference": 0.00405979667339709,
+        "tolerance": 0.0005
+      },
+      "CM.high": {
+        "status": "FAIL",
+        "printed": "0.373",
+        "observed": 0.2833923766458534,
+        "difference": -0.0896076233541466,
+        "tolerance": 0.0005
+      },
+      "CM.low": {
+        "status": "FAIL",
+        "printed": "0.403",
+        "observed": 0.3320830790139761,
+        "difference": -0.0709169209860239,
+        "tolerance": 0.0005
+      },
+      "CM.all": {
+        "status": "FAIL",
+        "printed": "0.395",
+        "observed": 0.31990730499781717,
+        "difference": -0.07509269500218282,
+        "tolerance": 0.0005
+      },
+      "EC.high": {
+        "status": "FAIL",
+        "printed": "0.182",
+        "observed": 0.1497911499712554,
+        "difference": -0.0322088500287446,
+        "tolerance": 0.0005
+      },
+      "EC.low": {
+        "status": "FAIL",
+        "printed": "0.190",
+        "observed": 0.16099407195269413,
+        "difference": -0.02900592804730587,
+        "tolerance": 0.0005
+      },
+      "EC.all": {
+        "status": "FAIL",
+        "printed": "0.188",
+        "observed": 0.15819262856139976,
+        "difference": -0.02980737143860024,
+        "tolerance": 0.0005
+      },
+      "FB.high": {
+        "status": "FAIL",
+        "printed": "0.146",
+        "observed": 0.20153085861172737,
+        "difference": 0.05553085861172737,
+        "tolerance": 0.0005
+      },
+      "FB.low": {
+        "status": "FAIL",
+        "printed": "0.145",
+        "observed": 0.18348723979528006,
+        "difference": 0.03848723979528006,
+        "tolerance": 0.0005
+      },
+      "FB.all": {
+        "status": "FAIL",
+        "printed": "0.145",
+        "observed": 0.187999292701845,
+        "difference": 0.042999292701845,
+        "tolerance": 0.0005
+      },
+      "Myeloid.high": {
+        "status": "FAIL",
+        "printed": "0.147",
+        "observed": 0.18226508161661198,
+        "difference": 0.03526508161661198,
+        "tolerance": 0.0005
+      },
+      "Myeloid.low": {
+        "status": "FAIL",
+        "printed": "0.123",
+        "observed": 0.1538002569829009,
+        "difference": 0.0308002569829009,
+        "tolerance": 0.0005
+      },
+      "Myeloid.all": {
+        "status": "FAIL",
+        "printed": "0.129",
+        "observed": 0.1609182744953483,
+        "difference": 0.0319182744953483,
+        "tolerance": 0.0005
+      },
+      "SM.high": {
+        "status": "FAIL",
+        "printed": "0.030",
+        "observed": 0.04355276832482658,
+        "difference": 0.01355276832482658,
+        "tolerance": 0.0005
+      },
+      "SM.low": {
+        "status": "FAIL",
+        "printed": "0.026",
+        "observed": 0.03814085346326947,
+        "difference": 0.01214085346326947,
+        "tolerance": 0.0005
+      },
+      "SM.all": {
+        "status": "FAIL",
+        "printed": "0.027",
+        "observed": 0.03949417656489208,
+        "difference": 0.01249417656489208,
+        "tolerance": 0.0005
+      },
+      "held_auroc.min": {
+        "status": "FAIL",
+        "printed": "0.563",
+        "observed": 0.48353147391269075,
+        "difference": -0.07946852608730925,
+        "tolerance": 0.0005
+      },
+      "held_auroc.max": {
+        "status": "FAIL",
+        "printed": "0.664",
+        "observed": 0.6169764177505853,
+        "difference": -0.0470235822494147,
+        "tolerance": 0.0005
+      }
+    }
+  }
+}

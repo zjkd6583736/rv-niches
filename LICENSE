@@ -1,0 +1,24 @@
+Rights and provenance
+
+The supplied manuscript identifies a submission archive but grants no specific software licence. No grant on behalf of the study group or third parties is implied. Obtain the applicable permissions before redistribution.
+
+This package contains independent analysis code and computed aggregates. It does not redistribute the manuscript, the original GEO files, external library code, patient records or author model weights.
+
+The deposited datasets remain subject to NCBI GEO terms and any submitter rights. The data catalogue records each official file by accession, byte count and SHA-256 digest. The original records are identified in dataset_urls.txt. GEO policy is described in the NCBI GEO Disclaimer, sections GEO Availability and Copyright Status.
+
+Underlying studies
+Human RV atlas, bulk and Xenium    doi 10.1038/s44161-026-00885-5
+Human right heart failure          doi 10.1172/jci.insight.122929
+Rat high altitude                  doi 10.1038/s41598-024-59559-6
+Rat SU/HX                          doi 10.3892/ijmm.2022.5124
+Rat ventricular comparison         doi 10.14814/phy2.14344
+Mouse lung interstitial cells      doi 10.1152/ajplung.00399.2024
+
+Numerical methods
+Graph attention                    arXiv 1710.10903
+Adam                               arXiv 1412.6980
+Paired curve analysis              doi 10.2307/2531595
+Decision curves                    doi 10.1177/0272989X06295361
+GEO repository                     doi 10.1093/nar/30.1.207
+
+Python packages are separate dependencies. Copyright, licence terms and notices distributed with each dependency remain in force. No third-party source was vendored.

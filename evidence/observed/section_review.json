@@ -1,0 +1,682 @@
+{
+  "method": "Section-local ball-tree search with full distance sorting at equal radii. Feature reconstruction uses class indicators and population z-scores within section.",
+  "tolerance": 1e-09,
+  "once_held_out": 47144,
+  "sections": [
+    {
+      "fold": 1,
+      "stage": "RVF",
+      "status": "PASS",
+      "tissue_cells": 27078,
+      "focal_cells": 2482,
+      "neighbourhood": {
+        "edges": 74460,
+        "different_targets": 0,
+        "max_errors": {
+          "Fb1": 0.0,
+          "Fb2": 0.0,
+          "Fb3": 0.0,
+          "Fb4": 0.0,
+          "Fb5": 0.0,
+          "Fb6": 0.0,
+          "Fb7": 0.0,
+          "fibroblasts": 1.1102230246251565e-16,
+          "fibroblasts_distance": 0.0,
+          "activated": 2.7755575615628914e-17,
+          "activated_distance": 0.0,
+          "lipid_average": 0.0,
+          "matrix_average": 0.0,
+          "hypoxia_average": 0.0
+        },
+        "median_radius_15": 57.980242566101694,
+        "median_radius_30": 84.28683263771,
+        "distinct_neighbours": 23056,
+        "cross_section_edges": 0
+      },
+      "quartiles": {
+        "lipid_high": 621,
+        "above_boundary": 619,
+        "ties_available": 2,
+        "ties_selected": 2,
+        "errors": 0,
+        "niches": {
+          "activated": {
+            "threshold": 0.06666666666666667,
+            "selected": 737,
+            "at_boundary": 322,
+            "lipid_overlap": 149,
+            "assignment_errors": 0
+          },
+          "matrix": {
+            "threshold": 0.1659664041742266,
+            "selected": 621,
+            "at_boundary": 0,
+            "lipid_overlap": 153,
+            "assignment_errors": 0
+          }
+        }
+      },
+      "inputs": {
+        "edges": 37230,
+        "neighbour_width": 14,
+        "focal_width": 9,
+        "comparator_widths": {
+          "self": 9,
+          "fair": 23,
+          "mlp": 23,
+          "composition": 13,
+          "subtype": 43
+        },
+        "absolute_errors": {
+          "graph": 0.0,
+          "self": 0.0,
+          "fair": 0.0,
+          "mlp": 0.0,
+          "composition": 0.0,
+          "subtype": 0.0
+        },
+        "label_errors": 0
+      }
+    },
+    {
+      "fold": 2,
+      "stage": "RVF",
+      "status": "PASS",
+      "tissue_cells": 92929,
+      "focal_cells": 4622,
+      "neighbourhood": {
+        "edges": 138660,
+        "different_targets": 0,
+        "max_errors": {
+          "Fb1": 0.0,
+          "Fb2": 0.0,
+          "Fb3": 0.0,
+          "Fb4": 0.0,
+          "Fb5": 0.0,
+          "Fb6": 0.0,
+          "Fb7": 0.0,
+          "fibroblasts": 5.551115123125783e-17,
+          "fibroblasts_distance": 0.0,
+          "activated": 0.0,
+          "activated_distance": 0.0,
+          "lipid_average": 0.0,
+          "matrix_average": 0.0,
+          "hypoxia_average": 0.0
+        },
+        "median_radius_15": 53.4839274766712,
+        "median_radius_30": 77.5329500053005,
+        "distinct_neighbours": 66897,
+        "cross_section_edges": 0
+      },
+      "quartiles": {
+        "lipid_high": 1156,
+        "above_boundary": 1155,
+        "ties_available": 1,
+        "ties_selected": 1,
+        "errors": 0,
+        "niches": {
+          "activated": {
+            "threshold": 0.03333333333333333,
+            "selected": 1562,
+            "at_boundary": 1153,
+            "lipid_overlap": 451,
+            "assignment_errors": 0
+          },
+          "matrix": {
+            "threshold": 0.14671794308899244,
+            "selected": 1156,
+            "at_boundary": 0,
+            "lipid_overlap": 328,
+            "assignment_errors": 0
+          }
+        }
+      },
+      "inputs": {
+        "edges": 69330,
+        "neighbour_width": 14,
+        "focal_width": 9,
+        "comparator_widths": {
+          "self": 9,
+          "fair": 23,
+          "mlp": 23,
+          "composition": 13,
+          "subtype": 43
+        },
+        "absolute_errors": {
+          "graph": 0.0,
+          "self": 0.0,
+          "fair": 0.0,
+          "mlp": 0.0,
+          "composition": 0.0,
+          "subtype": 0.0
+        },
+        "label_errors": 0
+      }
+    },
+    {
+      "fold": 3,
+      "stage": "NF",
+      "status": "PASS",
+      "tissue_cells": 77353,
+      "focal_cells": 6528,
+      "neighbourhood": {
+        "edges": 195840,
+        "different_targets": 0,
+        "max_errors": {
+          "Fb1": 0.0,
+          "Fb2": 0.0,
+          "Fb3": 0.0,
+          "Fb4": 0.0,
+          "Fb5": 0.0,
+          "Fb6": 0.0,
+          "Fb7": 0.0,
+          "fibroblasts": 5.551115123125783e-17,
+          "fibroblasts_distance": 0.0,
+          "activated": 5.551115123125783e-17,
+          "activated_distance": 0.0,
+          "lipid_average": 0.0,
+          "matrix_average": 0.0,
+          "hypoxia_average": 0.0
+        },
+        "median_radius_15": 51.72154335712118,
+        "median_radius_30": 74.42475122307528,
+        "distinct_neighbours": 64161,
+        "cross_section_edges": 0
+      },
+      "quartiles": {
+        "lipid_high": 1632,
+        "above_boundary": 1631,
+        "ties_available": 1,
+        "ties_selected": 1,
+        "errors": 0,
+        "niches": {
+          "activated": {
+            "threshold": 0.03333333333333333,
+            "selected": 2189,
+            "at_boundary": 1374,
+            "lipid_overlap": 598,
+            "assignment_errors": 0
+          },
+          "matrix": {
+            "threshold": 0.1704791594597762,
+            "selected": 1632,
+            "at_boundary": 0,
+            "lipid_overlap": 433,
+            "assignment_errors": 0
+          }
+        }
+      },
+      "inputs": {
+        "edges": 97920,
+        "neighbour_width": 14,
+        "focal_width": 9,
+        "comparator_widths": {
+          "self": 9,
+          "fair": 23,
+          "mlp": 23,
+          "composition": 13,
+          "subtype": 43
+        },
+        "absolute_errors": {
+          "graph": 0.0,
+          "self": 0.0,
+          "fair": 0.0,
+          "mlp": 0.0,
+          "composition": 0.0,
+          "subtype": 0.0
+        },
+        "label_errors": 0
+      }
+    },
+    {
+      "fold": 4,
+      "stage": "pRV",
+      "status": "PASS",
+      "tissue_cells": 75204,
+      "focal_cells": 5858,
+      "neighbourhood": {
+        "edges": 175740,
+        "different_targets": 0,
+        "max_errors": {
+          "Fb1": 0.0,
+          "Fb2": 0.0,
+          "Fb3": 0.0,
+          "Fb4": 0.0,
+          "Fb5": 0.0,
+          "Fb6": 0.0,
+          "Fb7": 0.0,
+          "fibroblasts": 5.551115123125783e-17,
+          "fibroblasts_distance": 0.0,
+          "activated": 5.551115123125783e-17,
+          "activated_distance": 0.0,
+          "lipid_average": 0.0,
+          "matrix_average": 0.0,
+          "hypoxia_average": 0.0
+        },
+        "median_radius_15": 55.49563879423969,
+        "median_radius_30": 79.03614665684964,
+        "distinct_neighbours": 65991,
+        "cross_section_edges": 0
+      },
+      "quartiles": {
+        "lipid_high": 1465,
+        "above_boundary": 1192,
+        "ties_available": 4666,
+        "ties_selected": 273,
+        "errors": 0,
+        "niches": {
+          "activated": {
+            "threshold": 0.03333333333333333,
+            "selected": 2335,
+            "at_boundary": 1467,
+            "lipid_overlap": 591,
+            "assignment_errors": 0
+          },
+          "matrix": {
+            "threshold": -0.08262625615236295,
+            "selected": 1465,
+            "at_boundary": 0,
+            "lipid_overlap": 441,
+            "assignment_errors": 0
+          }
+        }
+      },
+      "inputs": {
+        "edges": 87870,
+        "neighbour_width": 14,
+        "focal_width": 9,
+        "comparator_widths": {
+          "self": 9,
+          "fair": 23,
+          "mlp": 23,
+          "composition": 13,
+          "subtype": 43
+        },
+        "absolute_errors": {
+          "graph": 0.0,
+          "self": 0.0,
+          "fair": 0.0,
+          "mlp": 0.0,
+          "composition": 0.0,
+          "subtype": 0.0
+        },
+        "label_errors": 0
+      }
+    },
+    {
+      "fold": 5,
+      "stage": "pRV",
+      "status": "PASS",
+      "tissue_cells": 26967,
+      "focal_cells": 1256,
+      "neighbourhood": {
+        "edges": 37680,
+        "different_targets": 0,
+        "max_errors": {
+          "Fb1": 0.0,
+          "Fb2": 0.0,
+          "Fb3": 0.0,
+          "Fb4": 0.0,
+          "Fb5": 0.0,
+          "Fb6": 0.0,
+          "Fb7": 0.0,
+          "fibroblasts": 5.551115123125783e-17,
+          "fibroblasts_distance": 0.0,
+          "activated": 2.7755575615628914e-17,
+          "activated_distance": 0.0,
+          "lipid_average": 0.0,
+          "matrix_average": 0.0,
+          "hypoxia_average": 0.0
+        },
+        "median_radius_15": 57.234520555439495,
+        "median_radius_30": 81.66359467740425,
+        "distinct_neighbours": 18094,
+        "cross_section_edges": 0
+      },
+      "quartiles": {
+        "lipid_high": 314,
+        "above_boundary": 313,
+        "ties_available": 1,
+        "ties_selected": 1,
+        "errors": 0,
+        "niches": {
+          "activated": {
+            "threshold": 0.03333333333333333,
+            "selected": 402,
+            "at_boundary": 315,
+            "lipid_overlap": 103,
+            "assignment_errors": 0
+          },
+          "matrix": {
+            "threshold": 0.04410493253371655,
+            "selected": 314,
+            "at_boundary": 0,
+            "lipid_overlap": 91,
+            "assignment_errors": 0
+          }
+        }
+      },
+      "inputs": {
+        "edges": 18840,
+        "neighbour_width": 14,
+        "focal_width": 9,
+        "comparator_widths": {
+          "self": 9,
+          "fair": 23,
+          "mlp": 23,
+          "composition": 13,
+          "subtype": 43
+        },
+        "absolute_errors": {
+          "graph": 0.0,
+          "self": 0.0,
+          "fair": 0.0,
+          "mlp": 0.0,
+          "composition": 0.0,
+          "subtype": 0.0
+        },
+        "label_errors": 0
+      }
+    },
+    {
+      "fold": 6,
+      "stage": "RVF",
+      "status": "PASS",
+      "tissue_cells": 63317,
+      "focal_cells": 8387,
+      "neighbourhood": {
+        "edges": 251610,
+        "different_targets": 0,
+        "max_errors": {
+          "Fb1": 0.0,
+          "Fb2": 0.0,
+          "Fb3": 0.0,
+          "Fb4": 0.0,
+          "Fb5": 0.0,
+          "Fb6": 0.0,
+          "Fb7": 0.0,
+          "fibroblasts": 1.1102230246251565e-16,
+          "fibroblasts_distance": 0.0,
+          "activated": 5.551115123125783e-17,
+          "activated_distance": 0.0,
+          "lipid_average": 0.0,
+          "matrix_average": 0.0,
+          "hypoxia_average": 0.0
+        },
+        "median_radius_15": 49.82953795852446,
+        "median_radius_30": 73.56663361986807,
+        "distinct_neighbours": 59603,
+        "cross_section_edges": 0
+      },
+      "quartiles": {
+        "lipid_high": 2097,
+        "above_boundary": 2096,
+        "ties_available": 1,
+        "ties_selected": 1,
+        "errors": 0,
+        "niches": {
+          "activated": {
+            "threshold": 0.03333333333333333,
+            "selected": 3814,
+            "at_boundary": 1762,
+            "lipid_overlap": 843,
+            "assignment_errors": 0
+          },
+          "matrix": {
+            "threshold": 0.21177163157465584,
+            "selected": 2097,
+            "at_boundary": 0,
+            "lipid_overlap": 504,
+            "assignment_errors": 0
+          }
+        }
+      },
+      "inputs": {
+        "edges": 125805,
+        "neighbour_width": 14,
+        "focal_width": 9,
+        "comparator_widths": {
+          "self": 9,
+          "fair": 23,
+          "mlp": 23,
+          "composition": 13,
+          "subtype": 43
+        },
+        "absolute_errors": {
+          "graph": 0.0,
+          "self": 0.0,
+          "fair": 0.0,
+          "mlp": 0.0,
+          "composition": 0.0,
+          "subtype": 0.0
+        },
+        "label_errors": 0
+      }
+    },
+    {
+      "fold": 7,
+      "stage": "NF",
+      "status": "PASS",
+      "tissue_cells": 79165,
+      "focal_cells": 9011,
+      "neighbourhood": {
+        "edges": 270330,
+        "different_targets": 0,
+        "max_errors": {
+          "Fb1": 0.0,
+          "Fb2": 0.0,
+          "Fb3": 0.0,
+          "Fb4": 0.0,
+          "Fb5": 0.0,
+          "Fb6": 0.0,
+          "Fb7": 0.0,
+          "fibroblasts": 5.551115123125783e-17,
+          "fibroblasts_distance": 0.0,
+          "activated": 5.551115123125783e-17,
+          "activated_distance": 0.0,
+          "lipid_average": 0.0,
+          "matrix_average": 0.0,
+          "hypoxia_average": 0.0
+        },
+        "median_radius_15": 50.98004540690445,
+        "median_radius_30": 72.94183880325406,
+        "distinct_neighbours": 72796,
+        "cross_section_edges": 0
+      },
+      "quartiles": {
+        "lipid_high": 2253,
+        "above_boundary": 2252,
+        "ties_available": 1,
+        "ties_selected": 1,
+        "errors": 0,
+        "niches": {
+          "activated": {
+            "threshold": 0.03333333333333333,
+            "selected": 3637,
+            "at_boundary": 2063,
+            "lipid_overlap": 1015,
+            "assignment_errors": 0
+          },
+          "matrix": {
+            "threshold": 0.08698590925922514,
+            "selected": 2253,
+            "at_boundary": 0,
+            "lipid_overlap": 644,
+            "assignment_errors": 0
+          }
+        }
+      },
+      "inputs": {
+        "edges": 135165,
+        "neighbour_width": 14,
+        "focal_width": 9,
+        "comparator_widths": {
+          "self": 9,
+          "fair": 23,
+          "mlp": 23,
+          "composition": 13,
+          "subtype": 43
+        },
+        "absolute_errors": {
+          "graph": 0.0,
+          "self": 0.0,
+          "fair": 0.0,
+          "mlp": 0.0,
+          "composition": 0.0,
+          "subtype": 0.0
+        },
+        "label_errors": 0
+      }
+    },
+    {
+      "fold": 8,
+      "stage": "pRV",
+      "status": "PASS",
+      "tissue_cells": 91323,
+      "focal_cells": 6443,
+      "neighbourhood": {
+        "edges": 193290,
+        "different_targets": 0,
+        "max_errors": {
+          "Fb1": 0.0,
+          "Fb2": 0.0,
+          "Fb3": 0.0,
+          "Fb4": 0.0,
+          "Fb5": 0.0,
+          "Fb6": 0.0,
+          "Fb7": 0.0,
+          "fibroblasts": 1.1102230246251565e-16,
+          "fibroblasts_distance": 0.0,
+          "activated": 2.7755575615628914e-17,
+          "activated_distance": 0.0,
+          "lipid_average": 0.0,
+          "matrix_average": 0.0,
+          "hypoxia_average": 0.0
+        },
+        "median_radius_15": 55.12355318636369,
+        "median_radius_30": 78.87914138154632,
+        "distinct_neighbours": 77837,
+        "cross_section_edges": 0
+      },
+      "quartiles": {
+        "lipid_high": 1611,
+        "above_boundary": 1610,
+        "ties_available": 1,
+        "ties_selected": 1,
+        "errors": 0,
+        "niches": {
+          "activated": {
+            "threshold": 0.03333333333333333,
+            "selected": 2698,
+            "at_boundary": 1846,
+            "lipid_overlap": 742,
+            "assignment_errors": 0
+          },
+          "matrix": {
+            "threshold": -0.05918136688488494,
+            "selected": 1611,
+            "at_boundary": 0,
+            "lipid_overlap": 460,
+            "assignment_errors": 0
+          }
+        }
+      },
+      "inputs": {
+        "edges": 96645,
+        "neighbour_width": 14,
+        "focal_width": 9,
+        "comparator_widths": {
+          "self": 9,
+          "fair": 23,
+          "mlp": 23,
+          "composition": 13,
+          "subtype": 43
+        },
+        "absolute_errors": {
+          "graph": 0.0,
+          "self": 0.0,
+          "fair": 0.0,
+          "mlp": 0.0,
+          "composition": 0.0,
+          "subtype": 0.0
+        },
+        "label_errors": 0
+      }
+    },
+    {
+      "fold": 9,
+      "stage": "NF",
+      "status": "PASS",
+      "tissue_cells": 35315,
+      "focal_cells": 2557,
+      "neighbourhood": {
+        "edges": 76710,
+        "different_targets": 0,
+        "max_errors": {
+          "Fb1": 0.0,
+          "Fb2": 0.0,
+          "Fb3": 0.0,
+          "Fb4": 0.0,
+          "Fb5": 0.0,
+          "Fb6": 0.0,
+          "Fb7": 0.0,
+          "fibroblasts": 1.1102230246251565e-16,
+          "fibroblasts_distance": 0.0,
+          "activated": 2.7755575615628914e-17,
+          "activated_distance": 0.0,
+          "lipid_average": 0.0,
+          "matrix_average": 0.0,
+          "hypoxia_average": 0.0
+        },
+        "median_radius_15": 56.145948808084185,
+        "median_radius_30": 80.83717953540939,
+        "distinct_neighbours": 28227,
+        "cross_section_edges": 0
+      },
+      "quartiles": {
+        "lipid_high": 640,
+        "above_boundary": 639,
+        "ties_available": 1,
+        "ties_selected": 1,
+        "errors": 0,
+        "niches": {
+          "activated": {
+            "threshold": 0.03333333333333333,
+            "selected": 868,
+            "at_boundary": 520,
+            "lipid_overlap": 233,
+            "assignment_errors": 0
+          },
+          "matrix": {
+            "threshold": 0.09455346548024543,
+            "selected": 640,
+            "at_boundary": 1,
+            "lipid_overlap": 161,
+            "assignment_errors": 0
+          }
+        }
+      },
+      "inputs": {
+        "edges": 38355,
+        "neighbour_width": 14,
+        "focal_width": 9,
+        "comparator_widths": {
+          "self": 9,
+          "fair": 23,
+          "mlp": 23,
+          "composition": 13,
+          "subtype": 43
+        },
+        "absolute_errors": {
+          "graph": 0.0,
+          "self": 0.0,
+          "fair": 0.0,
+          "mlp": 0.0,
+          "composition": 0.0,
+          "subtype": 0.0
+        },
+        "label_errors": 0
+      }
+    }
+  ]
+}

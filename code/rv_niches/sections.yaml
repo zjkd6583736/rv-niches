@@ -1,0 +1,23 @@
+reported:
+  projection: 32
+  mlp_width: 32
+  neighbours: 15
+  major_classes: 12
+  epochs: 18
+  batch_size: 4096
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  optimizer: Adam
+  folds: 9
+engineering:
+  seed: 1701
+  cpu_threads: 2
+  logistic_c: 1.0
+  logistic_iterations: 1500
+  mlp_iterations: 200
+  mlp_alpha: 0.0001
+  mlp_batch: 200
+  mlp_rate: 0.001
+  display_limit: 4000
+  map_limit: 25000
+  decision_step: 0.05

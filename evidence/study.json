@@ -1,0 +1,45 @@
+{
+  "title": "Spatial mapping of macrophage lipid handling at fibrotic niches in the right ventricle during chronic hypobaric hypoxia: a public-data spatial study and single-centre validation protocol",
+  "source_sha256": "b83283dd0973b58804ad0463c11acd8b4b9b3c79b57beec27c16d37d091db496",
+  "source": "Table 1 and sections 2.1 to 2.3",
+  "series": {
+    "GSE345645": {
+      "assay": "human RV counts",
+      "selected": 142,
+      "unit": "samples"
+    },
+    "GSE120852": {
+      "assay": "human RV FPKM",
+      "selected": 15,
+      "unit": "samples"
+    },
+    "GSE245300": {
+      "assay": "rat high altitude",
+      "selected": 12,
+      "unit": "samples"
+    },
+    "GSE186989": {
+      "assay": "rat control and SU/HX",
+      "selected": 8,
+      "unit": "samples"
+    },
+    "GSE133402": {
+      "assay": "rat RV and LV",
+      "selected": 12,
+      "unit": "samples"
+    },
+    "GSE283567": {
+      "assay": "mouse interstitial macrophages",
+      "selected": 9,
+      "unit": "samples"
+    },
+    "GSE345643": {
+      "assay": "ambient corrected human RV Xenium",
+      "selected": 568651,
+      "unit": "cells"
+    }
+  },
+  "assay_files": "evidence/geo_files.json",
+  "acquisition": "dataset_urls.txt",
+  "rights": "LICENSE"
+}

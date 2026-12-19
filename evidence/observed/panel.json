@@ -1,0 +1,218 @@
+{
+  "accession": "GSE345643",
+  "capture_regions": 6,
+  "sections": 9,
+  "cells": 568651,
+  "genes": 477,
+  "nonzero": 23402742,
+  "myeloid": 47144,
+  "programme_coverage": {
+    "lipid": {
+      "present": [
+        "LPL",
+        "CD36",
+        "PPARG",
+        "PLIN4",
+        "TREM2"
+      ],
+      "absent": [],
+      "count": 5,
+      "raw_mean": 0.05416621766147802,
+      "raw_sd": 0.11107588542130112
+    },
+    "macrophage": {
+      "present": [
+        "CD68",
+        "CD163",
+        "MARCO",
+        "PTPRC",
+        "AIF1",
+        "MRC1"
+      ],
+      "absent": [],
+      "count": 6,
+      "raw_mean": 0.07488453703459122,
+      "raw_sd": 0.1263609711916818
+    },
+    "foam": {
+      "present": [
+        "TREM2"
+      ],
+      "absent": [],
+      "count": 1,
+      "raw_mean": 0.03178137667686226,
+      "raw_sd": 0.1449984634083544
+    },
+    "matrix": {
+      "present": [
+        "FN1",
+        "ACTA2",
+        "SERPINE1",
+        "COL5A2"
+      ],
+      "absent": [],
+      "count": 4,
+      "raw_mean": 0.038819784547794826,
+      "raw_sd": 0.12318280577379835
+    },
+    "fibroblast": {
+      "present": [
+        "PDGFRA",
+        "PDPN",
+        "DCN"
+      ],
+      "absent": [],
+      "count": 3,
+      "raw_mean": 0.053656853741470535,
+      "raw_sd": 0.13599701525838678
+    },
+    "hypoxia": {
+      "present": [
+        "HIF1A",
+        "VEGFA"
+      ],
+      "absent": [],
+      "count": 2,
+      "raw_mean": 0.0020199553339999513,
+      "raw_sd": 0.026698475109358445
+    }
+  },
+  "annotations": {
+    "subtype": "cell_type_seurat",
+    "major": "cell_type_rctd_doublet"
+  },
+  "major_counts": {
+    "CM": 289462,
+    "EC": 113623,
+    "FB": 61282,
+    "Myeloid": 39363,
+    "PC": 20939,
+    "SM": 14916,
+    "Adipo": 12282,
+    "NKT": 7910,
+    "LEC": 2957,
+    "Endo": 2578,
+    "Neuron": 2432,
+    "Epi": 907
+  },
+  "stage_counts": {
+    "NF": 191833,
+    "pRV": 193494,
+    "RVF": 183324
+  },
+  "capture_review": {
+    "count_join": "Complete barcode and gene name, with exact sparse value comparison",
+    "label_join": "Unique exact centroid within each capture for comparison only",
+    "analysis_labels": "Merged Xenium metadata only",
+    "totals": {
+      "sections": 9,
+      "cells": 568651,
+      "stats_rows": 625305,
+      "shared_centroids": 566911,
+      "unmatched_atlas_centroids": 1740,
+      "unmatched_stats_centroids": 58394,
+      "major_label_agreements": 545638,
+      "major_label_conflicts": 21273
+    },
+    "regions": [
+      {
+        "accession": "GSM10012170",
+        "sections": 3,
+        "cells": 141447,
+        "stages": {
+          "NF": 114480,
+          "pRV": 26967
+        },
+        "counts_equal": "PASS",
+        "stats_rows": 154475,
+        "shared_centroids": 141124,
+        "unmatched_atlas_centroids": 323,
+        "unmatched_stats_centroids": 13351,
+        "major_label_agreements": 141124,
+        "major_label_conflicts": 0,
+        "shared_label_equality": "PASS"
+      },
+      {
+        "accession": "GSM10012171",
+        "sections": 2,
+        "cells": 166527,
+        "stages": {
+          "pRV": 166527
+        },
+        "counts_equal": "PASS",
+        "stats_rows": 190058,
+        "shared_centroids": 165651,
+        "unmatched_atlas_centroids": 876,
+        "unmatched_stats_centroids": 24407,
+        "major_label_agreements": 165651,
+        "major_label_conflicts": 0,
+        "shared_label_equality": "PASS"
+      },
+      {
+        "accession": "GSM10012172",
+        "sections": 1,
+        "cells": 77353,
+        "stages": {
+          "NF": 77353
+        },
+        "counts_equal": "PASS",
+        "stats_rows": 83406,
+        "shared_centroids": 77229,
+        "unmatched_atlas_centroids": 124,
+        "unmatched_stats_centroids": 6177,
+        "major_label_agreements": 77229,
+        "major_label_conflicts": 0,
+        "shared_label_equality": "PASS"
+      },
+      {
+        "accession": "GSM10012173",
+        "sections": 1,
+        "cells": 27078,
+        "stages": {
+          "RVF": 27078
+        },
+        "counts_equal": "PASS",
+        "stats_rows": 31017,
+        "shared_centroids": 26865,
+        "unmatched_atlas_centroids": 213,
+        "unmatched_stats_centroids": 4152,
+        "major_label_agreements": 5592,
+        "major_label_conflicts": 21273,
+        "shared_label_equality": "FAIL"
+      },
+      {
+        "accession": "GSM10012174",
+        "sections": 1,
+        "cells": 92929,
+        "stages": {
+          "RVF": 92929
+        },
+        "counts_equal": "PASS",
+        "stats_rows": 97493,
+        "shared_centroids": 92795,
+        "unmatched_atlas_centroids": 134,
+        "unmatched_stats_centroids": 4698,
+        "major_label_agreements": 92795,
+        "major_label_conflicts": 0,
+        "shared_label_equality": "PASS"
+      },
+      {
+        "accession": "GSM10012175",
+        "sections": 1,
+        "cells": 63317,
+        "stages": {
+          "RVF": 63317
+        },
+        "counts_equal": "PASS",
+        "stats_rows": 68856,
+        "shared_centroids": 63247,
+        "unmatched_atlas_centroids": 70,
+        "unmatched_stats_centroids": 5609,
+        "major_label_agreements": 63247,
+        "major_label_conflicts": 0,
+        "shared_label_equality": "PASS"
+      }
+    ]
+  },
+  "cache_sha256": "78415db2fe111459cce181be0019b1bab2e48a275c448f7a3cbb908c8c5c2338"
+}

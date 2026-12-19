@@ -1,0 +1,660 @@
+{
+  "title": "Spatial mapping of macrophage lipid handling at fibrotic niches in the right ventricle during chronic hypobaric hypoxia: a public-data spatial study and single-centre validation protocol",
+  "source_sha256": "b83283dd0973b58804ad0463c11acd8b4b9b3c79b57beec27c16d37d091db496",
+  "symbol_format": "Module names resolve to code/rv_niches with the indicated member. Tests resolve to code/checks. See integrity_manifest.json for source spans. Status of clinical execution is separate from software checks.",
+  "claims": [
+    {
+      "id": "series",
+      "source": "§2.1 lines 103–115, Table 1 p4",
+      "claim": "Six bulk sources, one corrected Xenium assay. Select the contrasts specified for each species.",
+      "symbols": [
+        "acquisition:download_plan",
+        "acquisition:retrieve",
+        "storage:annotations",
+        "storage:source_inventory",
+        "bulk:bulk_analysis",
+        "acquisition:fetch_deposit",
+        "storage:selected_files",
+        "bulk:sample_flow",
+        "study:execute"
+      ],
+      "checks": [
+        "test_aggregates:test_seven_accessions_and_selected_totals",
+        "test_aggregates:test_study_units_match_assay_selection",
+        "test_aggregates:test_bulk_and_spatial_inputs_cover_the_series"
+      ],
+      "evidence": [
+        "evidence/geo_files.json",
+        "dataset_urls.txt",
+        "evidence/observed/bulk.json",
+        "evidence/observed/panel.json",
+        "evidence/study.json"
+      ],
+      "engineering_or_limit": "The default input is one assay and one series matrix per study. Twelve sample-level files from the same Xenium series support a separate cross-file check. Archive identity uses SHA-256. Network retries are engineering choices."
+    },
+    {
+      "id": "human_counts",
+      "source": "§2.2 lines 124–127, §3.1 lines 273–280",
+      "claim": "Join expression columns to the GEO sample titles and stage fields, then log2(count + 1). Ordered groups NF, pRV and RVF.",
+      "symbols": [
+        "bulk_sources:human_atlas",
+        "bulk:transformed",
+        "human_review:check_human"
+      ],
+      "checks": [
+        "test_aggregates:test_seven_accessions_and_selected_totals",
+        "test_aggregates:test_human_stage_and_anova_from_group_moments"
+      ],
+      "evidence": [
+        "evidence/observed/bulk.json",
+        "evidence/observed/human_review.json"
+      ]
+    },
+    {
+      "id": "human_fpkm",
+      "source": "§2.2 lines 127–130, §3.1 lines 280–284",
+      "claim": "Right ventricular FPKM only. Center log2(FPKM + 1) per gene for NF, LV-HF and BiV-HF.",
+      "symbols": [
+        "bulk_sources:failure_series",
+        "bulk_sources:select_columns",
+        "bulk:transformed",
+        "human_review:check_human"
+      ],
+      "checks": [
+        "test_aggregates:test_human_stage_and_anova_from_group_moments"
+      ],
+      "evidence": [
+        "evidence/observed/bulk.json",
+        "evidence/observed/human_review.json"
+      ],
+      "engineering_or_limit": "Sum duplicate unambiguous symbols. Exclude ambiguous multi-gene loci. Require the sample title and annotated failure condition to agree. Only the right ventricle FPKM block enters analysis."
+    },
+    {
+      "id": "altitude",
+      "source": "§2.2 lines 130–132, Table 1, §3.1 lines 286–291",
+      "claim": "Parse twelve featureCounts libraries, map rat Ensembl IDs with GSE186989, calculate log2(CPM + 1).",
+      "symbols": [
+        "bulk_sources:altitude",
+        "bulk_sources:count_file",
+        "bulk_sources:sugen",
+        "bulk_sources:GeneRows.add",
+        "rodent_review:confirm_assay",
+        "rodent_review:two_arm_review",
+        "rodent_review:read_altitude"
+      ],
+      "checks": [
+        "test_aggregates:test_welch_from_stored_group_statistics",
+        "test_aggregates:test_animal_contrasts_sum_across_genes"
+      ],
+      "evidence": [
+        "evidence/observed/bulk.json",
+        "evidence/observed/rodent_review.json"
+      ],
+      "engineering_or_limit": "Retain unmapped reads in library totals. Reject ambiguous mappings. The LV designation is from Table 1. Sample tissue annotations say cardiac muscles."
+    },
+    {
+      "id": "sugen",
+      "source": "§2.2 lines 131–133, §3.1 lines 291–296",
+      "claim": "Use eight normalized heart samples for control and SU/HX, excluding treated samples, then log2(value + 1).",
+      "symbols": [
+        "bulk_sources:sugen",
+        "bulk:transformed",
+        "rodent_review:confirm_assay",
+        "rodent_review:two_arm_review",
+        "rodent_review:read_sugen"
+      ],
+      "checks": [
+        "test_aggregates:test_seven_accessions_and_selected_totals",
+        "test_aggregates:test_animal_contrasts_sum_across_genes"
+      ],
+      "evidence": [
+        "evidence/observed/bulk.json",
+        "evidence/observed/rodent_review.json"
+      ],
+      "engineering_or_limit": "Tissue designation follows Table 1. Series sample annotations say heart. The Chryshin spelling in normalized workbook columns is reconciled to Chrysin in the sample titles before exclusion."
+    },
+    {
+      "id": "hypoxia",
+      "source": "§2.2 lines 130–131, §3.1 lines 296–302",
+      "claim": "Use ventricular count columns for 12 samples and report RV and LV contrasts separately.",
+      "symbols": [
+        "bulk_sources:normobaric",
+        "bulk:analyse_study",
+        "bulk_sources:paired_ventricles",
+        "rodent_review:confirm_assay",
+        "rodent_review:two_arm_review",
+        "rodent_review:read_pairs"
+      ],
+      "checks": [
+        "test_aggregates:test_animal_contrasts_sum_across_genes",
+        "test_aggregates:test_paired_ventricles_share_scaling_population"
+      ],
+      "evidence": [
+        "evidence/observed/bulk.json",
+        "evidence/observed/rodent_review.json"
+      ],
+      "engineering_or_limit": "RMCH is the hypoxia group. Scale within the full dataset before separate ventricular tests."
+    },
+    {
+      "id": "lung",
+      "source": "Table 1, §3.1 lines 302–306, Table 4",
+      "claim": "Wild-type interstitial macrophages. Day 4 and day 14 each compared to normoxia.",
+      "symbols": [
+        "bulk_sources:mouse_lung",
+        "bulk:study_contrasts",
+        "bulk_sources:mouse_columns",
+        "rodent_review:confirm_assay",
+        "rodent_review:two_arm_review",
+        "rodent_review:read_lung"
+      ],
+      "checks": [
+        "test_aggregates:test_animal_contrasts_sum_across_genes",
+        "test_aggregates:test_lung_exposures_pool_by_sample_count"
+      ],
+      "evidence": [
+        "evidence/observed/bulk.json",
+        "evidence/observed/rodent_review.json"
+      ],
+      "engineering_or_limit": "The single Table 4 row is compared to both exposures pooled. Pooling is unspecified. Replicate numbers differ between titles and the workbook. Compare counts in all genotype and exposure strata, with no inferred individual correspondence."
+    },
+    {
+      "id": "bulk_scores",
+      "source": "§2.2 lines 136–148, Table 3 p6",
+      "claim": "Mean of available gene-wise z-scores for six fixed programmes. Evaluate key genes on the transformed scale.",
+      "symbols": [
+        "programmes:BULK",
+        "programmes:KEY_GENES",
+        "programmes:coverage",
+        "bulk:analyse_study",
+        "rodent_review:component_scores"
+      ],
+      "checks": [
+        "test_aggregates:test_gene_coverage_disjointness",
+        "test_aggregates:test_animal_contrasts_sum_across_genes",
+        "test_aggregates:test_human_stage_and_anova_from_group_moments"
+      ],
+      "evidence": [
+        "evidence/observed/bulk.json",
+        "evidence/observed/human_review.json",
+        "evidence/observed/rodent_review.json"
+      ],
+      "engineering_or_limit": "Sample SD. Omit genes with zero spread. Additional uptake and efflux memberships are exploratory. No second normalization of the programme mean."
+    },
+    {
+      "id": "bulk_tests",
+      "source": "§2.2 lines 134–139, Table 4 p9",
+      "claim": "Spearman rank trend and one-way ANOVA across human stages. Two-sided Welch and Mann–Whitney contrasts and pooled-SD Cohen d.",
+      "symbols": [
+        "contrasts:mean_contrast",
+        "contrasts:trend",
+        "contrasts:ranks",
+        "human_review:check_human",
+        "rodent_review:component_scores"
+      ],
+      "checks": [
+        "test_aggregates:test_welch_from_stored_group_statistics",
+        "test_aggregates:test_animal_contrasts_sum_across_genes",
+        "test_aggregates:test_human_stage_and_anova_from_group_moments"
+      ],
+      "evidence": [
+        "evidence/observed/bulk.json",
+        "evidence/observed/human_review.json",
+        "evidence/observed/agreement.json",
+        "evidence/observed/rodent_review.json"
+      ]
+    },
+    {
+      "id": "assay",
+      "source": "§2.3 lines 150–157, Table 5 p10",
+      "claim": "Read corrected Xenium counts and deposited labels. Check 477 features, 568651 cells and all seven myeloid subtypes including dendritic cells.",
+      "symbols": [
+        "seurat:SeuratStream.read",
+        "seurat:sparse_counts",
+        "seurat:read_xenium",
+        "atlas:build_atlas",
+        "atlas:MYELOID",
+        "atlas:MAJOR"
+      ],
+      "checks": [
+        "test_aggregates:test_stage_weighting_from_distinct_summaries",
+        "test_aggregates:test_capture_coverage_and_label_overlap"
+      ],
+      "evidence": [
+        "evidence/observed/panel.json",
+        "evidence/observed/spatial.json"
+      ],
+      "engineering_or_limit": "Use cell_type_seurat for subtypes and cell_type_rctd_doublet for major classes. Six GEO capture-region entries represent nine sections in the object."
+    },
+    {
+      "id": "capture_alignment",
+      "source": "Engineering check of the deposited data underlying §2.3 lines 150–155 and Table 1",
+      "claim": "Reconcile the six regional count matrices with the corrected atlas by exact cell barcode and feature. Check capture membership against the section and stage metadata. Measure RCTD major-class concordance on common centroids.",
+      "symbols": [
+        "captures:read_region",
+        "captures:align_axis",
+        "captures:check_annotations",
+        "captures:compare_regions",
+        "atlas:build_atlas",
+        "seurat:read_xenium",
+        "study:prepare"
+      ],
+      "checks": [
+        "test_aggregates:test_capture_coverage_and_label_overlap"
+      ],
+      "evidence": [
+        "evidence/geo_files.json",
+        "evidence/observed/panel.json"
+      ],
+      "engineering_or_limit": "Optional quality control. Regional stats and corrected matrices have different cell populations and identifiers. Compare labels only at exact unique coordinates within each capture. Regional labels never enter scoring, neighbourhoods or training. A discrepancy remains for GSM10012173."
+    },
+    {
+      "id": "cell_score",
+      "source": "§2.3 lines 154–161, Table 3",
+      "claim": "Scale counts to 100 per cell, log1p, mean over available genes and standardize each score across cells. Lipid panel uses LPL, CD36, PPARG, PLIN4 and TREM2.",
+      "symbols": [
+        "programmes:PANEL",
+        "atlas:cell_programmes",
+        "programmes:standardize",
+        "crosscheck:check_normalization"
+      ],
+      "checks": [
+        "test_aggregates:test_spatial_normalisation_against_full_library"
+      ],
+      "evidence": [
+        "evidence/observed/panel.json",
+        "evidence/observed/independent.json"
+      ],
+      "engineering_or_limit": "Use population SD. Table 3 explicitly puts TREM2 in bulk foam and PLIN4 outside the 27. The prose description of four overlapping bulk genes conflicts with these lists."
+    },
+    {
+      "id": "cells",
+      "source": "§3.2 lines 310–323, Table 5, Figure 1",
+      "claim": "Subtype and stage summaries, stage trend and early and late contrasts. Display samples of 4000 per stage.",
+      "symbols": [
+        "landscape:myeloid_profile",
+        "figures:draw_atlas"
+      ],
+      "checks": [
+        "test_aggregates:test_figures_use_computed_data",
+        "test_aggregates:test_stage_weighting_from_distinct_summaries"
+      ],
+      "evidence": [
+        "evidence/observed/spatial.json",
+        "evidence/observed/panels.json",
+        "evidence/observed/myeloid.png"
+      ],
+      "engineering_or_limit": "Largest failing section matches the published field. It has 4622 myeloid cells. Show these over a sample of 25000 tissue cells."
+    },
+    {
+      "id": "geometry",
+      "source": "§2.3 lines 162–178, Table 6, Figure 2",
+      "claim": "Within-section Euclidean centroid neighbours excluding self, k=30. Fb1–Fb7, Fb4–Fb7, matrix, lipid and hypoxia means, distances to two fibroblast groups.",
+      "symbols": [
+        "neighbours:context",
+        "neighbours:section_neighbours",
+        "neighbours:nearest",
+        "crosscheck:check_geometry",
+        "section_review:ball_search",
+        "section_review:neighbourhood_review"
+      ],
+      "checks": [
+        "test_aggregates:test_spatial_normalisation_against_full_library",
+        "test_aggregates:test_all_section_edges_and_graph_inputs"
+      ],
+      "evidence": [
+        "evidence/observed/spatial.json",
+        "evidence/observed/independent.json",
+        "evidence/observed/section_review.json"
+      ],
+      "engineering_or_limit": "Break equal distances in deposited row order."
+    },
+    {
+      "id": "quartiles",
+      "source": "§2.3 lines 166–169, Table 6",
+      "claim": "Define two upper-quartile niches and a within-section myeloid lipid-high state.",
+      "symbols": [
+        "neighbours:upper_quartile",
+        "neighbours:lipid_quartile",
+        "landscape:section_cutpoints",
+        "section_review:quartile_review"
+      ],
+      "checks": [
+        "test_aggregates:test_realised_thresholds_by_section",
+        "test_aggregates:test_observed_ties_and_overlap_limits"
+      ],
+      "evidence": [
+        "evidence/observed/spatial.json",
+        "evidence/observed/tie_analysis.json",
+        "evidence/observed/section_review.json"
+      ],
+      "engineering_or_limit": "Include niche ties. Lipid labels select ceil(n/4) using seeded tie allocation. The manuscript leaves ties unspecified."
+    },
+    {
+      "id": "cell_tests",
+      "source": "§2.3 lines 169–175, §2.6 lines 252–253, Table 6 panels A–B, Figure 2",
+      "claim": "Descriptive inside-minus-outside means, Cohen d, Fisher odds and tests, continuous contrasts, Spearman associations and distance summaries.",
+      "symbols": [
+        "landscape:enrichment",
+        "landscape:landscape",
+        "contrasts:binary_table",
+        "figures:draw_landscape"
+      ],
+      "checks": [
+        "test_aggregates:test_pooled_odds_and_paired_orientation",
+        "test_aggregates:test_leave_one_donor_out_continuous_effects"
+      ],
+      "evidence": [
+        "evidence/observed/spatial.json",
+        "evidence/observed/panels.json",
+        "evidence/observed/niches.png",
+        "evidence/observed/tie_analysis.json"
+      ],
+      "engineering_or_limit": "Use two-sided Welch p for the positive mean criterion below 0.001. Report Mann–Whitney alongside it."
+    },
+    {
+      "id": "donor",
+      "source": "§2.3 lines 174–178, §3.3 lines 350–354",
+      "claim": "Compute differences and odds by donor. Two-sided exact sign and Wilcoxon signed-rank tests of differences.",
+      "symbols": [
+        "landscape:paired_sections",
+        "contrasts:donor_tests"
+      ],
+      "checks": [
+        "test_aggregates:test_leave_one_donor_out_continuous_effects",
+        "test_aggregates:test_pooled_odds_and_paired_orientation"
+      ],
+      "evidence": [
+        "evidence/observed/spatial.json",
+        "evidence/observed/tie_analysis.json"
+      ],
+      "engineering_or_limit": "Orient paired matrix deficits outside minus inside. Also summarize finite log odds. Report unbounded odds explicitly."
+    },
+    {
+      "id": "inputs",
+      "source": "§2.4 lines 181–186 and 193–199",
+      "claim": "Seven self subtypes plus macrophage and hypoxia scores. Fifteen neighbours have 12 major categories and matrix and hypoxia measurements. No lipid gene expression or lipid score as predictors.",
+      "symbols": [
+        "design:design",
+        "design:by_section",
+        "programmes:protect_inputs",
+        "section_review:input_review",
+        "section_review:expected_features"
+      ],
+      "checks": [
+        "test_aggregates:test_comparator_information_sets",
+        "test_aggregates:test_all_section_edges_and_graph_inputs"
+      ],
+      "evidence": [
+        "evidence/observed/settings.json",
+        "evidence/observed/models.json",
+        "evidence/observed/section_review.json"
+      ],
+      "engineering_or_limit": "Keep categorical indicators binary. Standardize continuous self terms on myeloid cells, neighbour terms on all section cells and local means on focal cells."
+    },
+    {
+      "id": "attention",
+      "source": "§2.4 lines 186–188",
+      "claim": "Shared 32-coordinate projection, additive attention vector, softmax-weighted context concatenated with the self representation and a logistic readout.",
+      "symbols": [
+        "attention:SLiNGAT.forward",
+        "crosscheck:independent_fold",
+        "batch_review:objective_derivatives",
+        "batch_review:first_batches"
+      ],
+      "checks": [
+        "test_aggregates:test_batch_derivatives_and_state_continuation"
+      ],
+      "evidence": [
+        "evidence/observed/models.json",
+        "evidence/observed/independent.json",
+        "evidence/observed/batch_review.json"
+      ],
+      "engineering_or_limit": "One head. Attention logits vᵀ tanh(Ws x + bs + Wn h + bn). Activation and initialization are engineering choices."
+    },
+    {
+      "id": "fit",
+      "source": "§2.4 lines 189–191",
+      "claim": "Train 18 epochs, Adam at 0.001 with 0.0001 weight decay. Batch 4096 myeloid nodes. Class-weighted binary cross entropy.",
+      "symbols": [
+        "attention:weighted_loss",
+        "attention:positive_weight",
+        "training:Fit.step",
+        "training:Fit.epoch",
+        "training:graph_fold",
+        "settings:settings",
+        "batch_review:objective_derivatives",
+        "batch_review:first_batches",
+        "batch_review:adam_diagnostics",
+        "batch_review:verify_state"
+      ],
+      "checks": [
+        "test_aggregates:test_batch_derivatives_and_state_continuation",
+        "test_aggregates:test_holdout_partitions_match_niche_sections"
+      ],
+      "evidence": [
+        "evidence/observed/settings.json",
+        "evidence/observed/models.json",
+        "evidence/observed/independent.json",
+        "evidence/observed/batch_review.json"
+      ],
+      "engineering_or_limit": "Weight positives by training negatives divided by training positives. Use FP32, no scheduling or clipping, seed 1701 plus fold. CPU distributed execution keeps the global batch size."
+    },
+    {
+      "id": "folds",
+      "source": "§2.4 lines 190–196, §3.4 lines 359–366",
+      "claim": "One fold per donor with exactly one held-out appearance for each focal cell. Use the same splits for six models.",
+      "symbols": [
+        "design:folds",
+        "design:Fold.validate",
+        "performance:cross_validate",
+        "training:Fit.save",
+        "training:Fit.restore",
+        "section_review:section_review"
+      ],
+      "checks": [
+        "test_aggregates:test_holdout_partitions_match_niche_sections",
+        "test_aggregates:test_all_section_edges_and_graph_inputs"
+      ],
+      "evidence": [
+        "evidence/observed/models.json",
+        "evidence/observed/independent.json",
+        "evidence/observed/section_review.json"
+      ],
+      "engineering_or_limit": "Last epoch only. Holdout outcomes never enter optimization. Section-specific standardization and label definitions are transductive within sections."
+    },
+    {
+      "id": "comparators",
+      "source": "§2.4 lines 194–202, Table 7A",
+      "claim": "Composition plus local matrix, self only, self plus composition and local matrix and hypoxia, self plus subtype fractions, and fair-input 32-unit MLP.",
+      "symbols": [
+        "design:Design.comparator",
+        "design:fractions",
+        "performance:fit_baseline",
+        "section_review:input_review",
+        "section_review:expected_features"
+      ],
+      "checks": [
+        "test_aggregates:test_comparator_information_sets",
+        "test_aggregates:test_all_section_edges_and_graph_inputs"
+      ],
+      "evidence": [
+        "evidence/observed/models.json",
+        "evidence/observed/settings.json",
+        "evidence/observed/section_review.json"
+      ],
+      "engineering_or_limit": "15-neighbour fractions. L2 logistic regression, unweighted comparators. MLP uses ReLU and Adam. Solver limits and regularization are defaults."
+    },
+    {
+      "id": "metrics",
+      "source": "§2.4 lines 191–193, §3.4, Table 7A, Figure 3",
+      "claim": "Pooled AUROC, AUPRC and Brier, held-out AUROC range and graph-minus-fair differences.",
+      "symbols": [
+        "performance:metrics",
+        "performance:PooledScores.summary",
+        "crosscheck:metric_reference",
+        "figures:draw_models"
+      ],
+      "checks": [
+        "test_aggregates:test_brier_and_attention_pooled_by_node_count",
+        "test_aggregates:test_pooled_metrics_and_fold_scores"
+      ],
+      "evidence": [
+        "evidence/observed/models.json",
+        "evidence/observed/independent.json",
+        "evidence/observed/folds.png"
+      ],
+      "engineering_or_limit": "Use average precision for AUPRC and also report trapezoidal area. Compute differences before rounding."
+    },
+    {
+      "id": "shares",
+      "source": "§2.4 lines 202–203, Table 7B, Figure 3B",
+      "claim": "Sum attention by receiving neighbour class within node. Average over lipid-high, lipid-low or all focal cells.",
+      "symbols": [
+        "attention:class_attention",
+        "performance:attention_summary"
+      ],
+      "checks": [
+        "test_aggregates:test_brier_and_attention_pooled_by_node_count",
+        "test_aggregates:test_pooled_metrics_and_fold_scores"
+      ],
+      "evidence": [
+        "evidence/observed/models.json",
+        "evidence/observed/panels.json",
+        "evidence/observed/independent.json"
+      ]
+    },
+    {
+      "id": "eligibility",
+      "source": "§2.5 lines 205–214, Table 2",
+      "claim": "Adult residents at least five years at altitude 3500 m or higher. RVSP above 35 with remodelling and no alternative cause. Apply exclusions and control criteria.",
+      "symbols": [
+        "protocol:Cohort.screen",
+        "protocol:Cohort.target_counts"
+      ],
+      "checks": [],
+      "evidence": [
+        "verification_report.json"
+      ],
+      "engineering_or_limit": "The manuscript describes a future cohort. No participant records are included.",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "endpoints",
+      "source": "§2.5 lines 215–229",
+      "claim": "Fibrosis defined by LGE or RV ECV at least 30 percent. Four-component 12-month outcome includes an RVEF decrease of at least five percentage points.",
+      "symbols": [
+        "protocol:Cohort.screen",
+        "protocol:composite"
+      ],
+      "checks": [],
+      "evidence": [
+        "verification_report.json"
+      ],
+      "engineering_or_limit": "Any known event counts. Incomplete event-free follow-up is unknown. Ancillary IL-6, hsCRP and lipid assays are planned measurements without specified model terms.",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "split",
+      "source": "Table 2 p5, §2.5 lines 212–214",
+      "claim": "Planned 228 HHD and 84 controls split into 208 development and 104 locked validation positions with joint stratification by HHD and fibrosis.",
+      "symbols": [
+        "protocol:stratified_split",
+        "protocol:LockedSplit.validate",
+        "locking:freeze_split",
+        "locking:load_split"
+      ],
+      "checks": [],
+      "evidence": [
+        "verification_report.json"
+      ],
+      "engineering_or_limit": "Remainder allocation and single-write local split recording are engineering decisions.",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "clms",
+      "source": "§2.5 lines 221–226, §2.6 lines 239–242",
+      "claim": "Equal-weight z-score mean of log2 FABP4, sCD36, sCD163 and TGF-β1. Log2 NT-proBNP. Report odds per one SD.",
+      "symbols": [
+        "protocol:PlasmaReference.estimate",
+        "protocol:PlasmaReference.clms",
+        "protocol:predictors"
+      ],
+      "checks": [],
+      "evidence": [
+        "verification_report.json"
+      ],
+      "engineering_or_limit": "Estimate protein centering, scaling and score SD only on development records.",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "associations",
+      "source": "§2.6 lines 237–244",
+      "claim": "Medians and quartiles, counts and percentages, Mann–Whitney and Fisher. Routine and echo adjustments with and without CLMS. Percentile bootstrap with 400 resamples.",
+      "symbols": [
+        "validation:clinical_descriptions",
+        "validation:likelihood_fit",
+        "validation:bootstrap_association"
+      ],
+      "checks": [],
+      "evidence": [
+        "verification_report.json"
+      ],
+      "engineering_or_limit": "Development-only unpenalized fits. Fixed development reference during resampling. Exclude and count unidentified resamples.",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "clinical_tests",
+      "source": "§2.6 lines 243–251, Table 2",
+      "claim": "Paired DeLong tests, 95 percent intervals, calibration slope and intercept, Brier and threshold net benefits. Stratify by HHD, sex and age 50. Success requires routine ΔAUROC at least 0.05 and net benefit increase at 0.3.",
+      "symbols": [
+        "delong:delong",
+        "delong:DeLong.paired",
+        "delong:decision_curve",
+        "validation:clinical_scores",
+        "validation:endpoint_analysis",
+        "validation:analyse_protocol"
+      ],
+      "checks": [],
+      "evidence": [
+        "verification_report.json"
+      ],
+      "engineering_or_limit": "Joint logistic calibration. Decision grid 0.2 through 0.6 by 0.05. Report two-sided p without a significance gate. Secondary endpoint uses the same model families.",
+      "execution": "NOT_RUN"
+    },
+    {
+      "id": "sensitivity",
+      "source": "Engineering audit of §2.3 quartiles",
+      "claim": "Quantify possible enrichment changes from random allocation at tied cutoffs. Separate continuous-score sensitivity to leaving out one donor.",
+      "symbols": [
+        "ties:Boundary.support",
+        "ties:allocation_distribution",
+        "ties:score_diagnostics"
+      ],
+      "checks": [
+        "test_aggregates:test_observed_ties_and_overlap_limits",
+        "test_aggregates:test_leave_one_donor_out_continuous_effects"
+      ],
+      "evidence": [
+        "evidence/observed/tie_analysis.json"
+      ],
+      "engineering_or_limit": "Additional diagnostic. No manuscript claim of this procedure."
+    },
+    {
+      "id": "review",
+      "source": "Engineering audit of Tables 1–7 and §3.1",
+      "claim": "Compare computed aggregate results with transcribed values, keeping both sides and rounding limits.",
+      "symbols": [
+        "agreement:published_precision",
+        "agreement:compare",
+        "inventory:check_mapping"
+      ],
+      "checks": [
+        "test_aggregates:test_comparisons_are_fresh_and_directional"
+      ],
+      "evidence": [
+        "evidence/observed/agreement.json",
+        "evidence/printed_values.json"
+      ]
+    }
+  ]
+}

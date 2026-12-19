@@ -1,0 +1,130 @@
+{
+  "method": "Independent CSV selection and scalar log2 scores with midrank correlation and between-group sums of squares",
+  "absolute_tolerance": 1e-10,
+  "checks": {
+    "GSE345645_RV": {
+      "lipid": {
+        "status": "PASS",
+        "samples": 142,
+        "absolute_error": {
+          "rho": 6.938893903907228e-18,
+          "p": 1.1102230246251565e-16,
+          "anova_p": 2.220446049250313e-16,
+          "group_mean": 8.326672684688674e-17
+        }
+      },
+      "macrophage": {
+        "status": "PASS",
+        "samples": 142,
+        "absolute_error": {
+          "rho": 1.3877787807814457e-17,
+          "p": 2.220446049250313e-16,
+          "anova_p": 5.827586677109586e-19,
+          "group_mean": 2.7755575615628914e-16
+        }
+      },
+      "foam": {
+        "status": "PASS",
+        "samples": 142,
+        "absolute_error": {
+          "rho": 1.3877787807814457e-17,
+          "p": 1.1102230246251565e-16,
+          "anova_p": 0.0,
+          "group_mean": 2.220446049250313e-16
+        }
+      },
+      "matrix": {
+        "status": "PASS",
+        "samples": 142,
+        "absolute_error": {
+          "rho": 2.7755575615628914e-17,
+          "p": 2.7755575615628914e-17,
+          "anova_p": 0.0,
+          "group_mean": 8.326672684688674e-17
+        }
+      },
+      "fibroblast": {
+        "status": "PASS",
+        "samples": 142,
+        "absolute_error": {
+          "rho": 5.551115123125783e-17,
+          "p": 7.589415207398531e-19,
+          "anova_p": 0.0,
+          "group_mean": 3.469446951953614e-17
+        }
+      },
+      "hypoxia": {
+        "status": "PASS",
+        "samples": 142,
+        "absolute_error": {
+          "rho": 5.551115123125783e-17,
+          "p": 5.898059818321144e-17,
+          "anova_p": 0.0,
+          "group_mean": 1.3877787807814457e-16
+        }
+      }
+    },
+    "GSE120852_RV": {
+      "lipid": {
+        "status": "PASS",
+        "samples": 15,
+        "absolute_error": {
+          "rho": 1.3877787807814457e-17,
+          "p": 0.0,
+          "anova_p": 1.1102230246251565e-16,
+          "group_mean": 9.367506770274758e-17
+        }
+      },
+      "macrophage": {
+        "status": "PASS",
+        "samples": 15,
+        "absolute_error": {
+          "rho": 5.551115123125783e-17,
+          "p": 1.3877787807814457e-16,
+          "anova_p": 0.0,
+          "group_mean": 3.903127820947816e-17
+        }
+      },
+      "foam": {
+        "status": "PASS",
+        "samples": 15,
+        "absolute_error": {
+          "rho": 6.938893903907228e-18,
+          "p": 0.0,
+          "anova_p": 0.0,
+          "group_mean": 2.7755575615628914e-16
+        }
+      },
+      "matrix": {
+        "status": "PASS",
+        "samples": 15,
+        "absolute_error": {
+          "rho": 0.0,
+          "p": 0.0,
+          "anova_p": 0.0,
+          "group_mean": 2.220446049250313e-16
+        }
+      },
+      "fibroblast": {
+        "status": "PASS",
+        "samples": 15,
+        "absolute_error": {
+          "rho": 0.0,
+          "p": 0.0,
+          "anova_p": 5.551115123125783e-17,
+          "group_mean": 2.220446049250313e-16
+        }
+      },
+      "hypoxia": {
+        "status": "PASS",
+        "samples": 15,
+        "absolute_error": {
+          "rho": 0.0,
+          "p": 0.0,
+          "anova_p": 2.220446049250313e-16,
+          "group_mean": 3.0531133177191805e-16
+        }
+      }
+    }
+  }
+}

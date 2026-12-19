@@ -1,0 +1,447 @@
+{
+  "method": "Two consecutive batches of recorded Xenium cells per training split. Analytic derivatives in double precision. Adam moments and first update from measured gradients. Exact continuation after saving and loading.",
+  "tolerance": 1e-05,
+  "folds": [
+    {
+      "fold": 1,
+      "status": "PASS",
+      "fit_size": 44662,
+      "first_batch": 4096,
+      "second_batch": 4096,
+      "positive_training": 11168,
+      "positive_first_batch": 1052,
+      "mean_loss": 1.062114953994751,
+      "absolute_errors": {
+        "logits": 2.969447414624682e-07,
+        "attention": 4.992466273723295e-08,
+        "mean_loss": 3.750018051640325e-08,
+        "class_weight": 8.471032630907871e-08
+      },
+      "continuation": {
+        "second_loss_error": 0.0,
+        "second_parameter_error": 0.0,
+        "second_state_error": 0.0
+      },
+      "gradient_errors": {
+        "alignment": 8.884252384331118e-10,
+        "self_map.weight": 1.4314652336741562e-08,
+        "self_map.bias": 1.6305044805639546e-09,
+        "context_map.weight": 6.099738391902171e-08,
+        "context_map.bias": 1.5185468967351956e-09,
+        "readout.weight": 8.04297378351193e-09,
+        "readout.bias": 7.457256645526655e-09
+      },
+      "adam_errors": {
+        "alignment": 1.4248364599289687e-08,
+        "self_map.weight": 1.4914867896287376e-08,
+        "self_map.bias": 1.1601601512811754e-08,
+        "context_map.weight": 1.3745402482889801e-08,
+        "context_map.bias": 6.979296696130177e-09,
+        "readout.weight": 3.7061661378734456e-09,
+        "readout.bias": 2.185609318527959e-09
+      },
+      "max_moment_error": 4.492700100833247e-10,
+      "update_norms": {
+        "alignment": 0.0056565768769741565,
+        "self_map.weight": 0.016966673452722812,
+        "self_map.bias": 0.005656818298336092,
+        "context_map.weight": 0.021146893419746002,
+        "context_map.bias": 0.00565683762245086,
+        "readout.weight": 0.007999995723401866,
+        "readout.bias": 0.0010000020265579224
+      }
+    },
+    {
+      "fold": 2,
+      "status": "PASS",
+      "fit_size": 42522,
+      "first_batch": 4096,
+      "second_batch": 4096,
+      "positive_training": 10633,
+      "positive_first_batch": 1040,
+      "mean_loss": 1.0563364028930664,
+      "absolute_errors": {
+        "logits": 1.798537470065753e-07,
+        "attention": 2.4410823154519257e-08,
+        "mean_loss": 7.867746765199968e-08,
+        "class_weight": 9.294131553261309e-08
+      },
+      "continuation": {
+        "second_loss_error": 0.0,
+        "second_parameter_error": 0.0,
+        "second_state_error": 0.0
+      },
+      "gradient_errors": {
+        "alignment": 1.1961216808686892e-09,
+        "self_map.weight": 2.530532142858144e-08,
+        "self_map.bias": 1.7325098170331565e-09,
+        "context_map.weight": 7.64666931868125e-09,
+        "context_map.bias": 1.8080479466039967e-09,
+        "readout.weight": 8.093157604152634e-09,
+        "readout.bias": 1.3279458258713683e-08
+      },
+      "adam_errors": {
+        "alignment": 1.2109404756710518e-08,
+        "self_map.weight": 1.4676152071402271e-08,
+        "self_map.bias": 1.2704640506289167e-08,
+        "context_map.weight": 1.3797345099764158e-08,
+        "context_map.bias": 9.027991576537886e-09,
+        "readout.weight": 3.6177718598651154e-09,
+        "readout.bias": 1.2989609943225844e-09
+      },
+      "max_moment_error": 2.1152198308865833e-10,
+      "update_norms": {
+        "alignment": 0.005656448028036086,
+        "self_map.weight": 0.01695929204850641,
+        "self_map.bias": 0.005656527934345484,
+        "context_map.weight": 0.021155960514150557,
+        "context_map.bias": 0.005656772616100593,
+        "readout.weight": 0.007999976529513264,
+        "readout.bias": 0.000999998301267624
+      }
+    },
+    {
+      "fold": 3,
+      "status": "PASS",
+      "fit_size": 40616,
+      "first_batch": 4096,
+      "second_batch": 4096,
+      "positive_training": 10157,
+      "positive_first_batch": 1051,
+      "mean_loss": 1.0609750747680664,
+      "absolute_errors": {
+        "logits": 2.9435567139302066e-07,
+        "attention": 3.7244642953071505e-08,
+        "mean_loss": 4.9455132433706694e-08,
+        "class_weight": 8.71564620474885e-08
+      },
+      "continuation": {
+        "second_loss_error": 0.0,
+        "second_parameter_error": 0.0,
+        "second_state_error": 0.0
+      },
+      "gradient_errors": {
+        "alignment": 2.4077018833529307e-09,
+        "self_map.weight": 8.772367048916208e-09,
+        "self_map.bias": 2.4682807013565178e-09,
+        "context_map.weight": 5.451777716509315e-08,
+        "context_map.bias": 3.1032452267598654e-09,
+        "readout.weight": 1.77146996273303e-08,
+        "readout.bias": 1.3061256382007613e-08
+      },
+      "adam_errors": {
+        "alignment": 7.1828423764408456e-09,
+        "self_map.weight": 1.4575533002769703e-08,
+        "self_map.bias": 1.1879944861181713e-08,
+        "context_map.weight": 1.4981754503651246e-08,
+        "context_map.bias": 9.831174874186388e-09,
+        "readout.weight": 3.3726841597303547e-09,
+        "readout.bias": 2.7759580224773206e-10
+      },
+      "max_moment_error": 2.7194619299508727e-10,
+      "update_norms": {
+        "alignment": 0.005656152899484792,
+        "self_map.weight": 0.016955476848433827,
+        "self_map.bias": 0.0056568066103426335,
+        "context_map.weight": 0.0211494207194217,
+        "context_map.bias": 0.0056568437345873,
+        "readout.weight": 0.007999988462011432,
+        "readout.bias": 0.0010000001639127731
+      }
+    },
+    {
+      "fold": 4,
+      "status": "PASS",
+      "fit_size": 41286,
+      "first_batch": 4096,
+      "second_batch": 4096,
+      "positive_training": 10324,
+      "positive_first_batch": 1034,
+      "mean_loss": 1.0480194091796875,
+      "absolute_errors": {
+        "logits": 2.860664292114734e-07,
+        "attention": 2.020154649118311e-08,
+        "mean_loss": 4.159861610730786e-08,
+        "class_weight": 7.787170153150669e-08
+      },
+      "continuation": {
+        "second_loss_error": 0.0,
+        "second_parameter_error": 0.0,
+        "second_state_error": 0.0
+      },
+      "gradient_errors": {
+        "alignment": 1.087774649977287e-09,
+        "self_map.weight": 9.763603851624392e-09,
+        "self_map.bias": 1.332972437073296e-09,
+        "context_map.weight": 1.3558529422027371e-08,
+        "context_map.bias": 1.2726745044107368e-09,
+        "readout.weight": 8.283281536375364e-09,
+        "readout.bias": 7.2037821940290625e-09
+      },
+      "adam_errors": {
+        "alignment": 7.302208476778205e-09,
+        "self_map.weight": 1.4683191384978755e-08,
+        "self_map.bias": 1.3378760377324994e-08,
+        "context_map.weight": 1.4644078949466177e-08,
+        "context_map.bias": 6.974733290920909e-09,
+        "readout.weight": 4.114511453767733e-09,
+        "readout.bias": 3.428157077656202e-09
+      },
+      "max_moment_error": 1.6540288930166902e-10,
+      "update_norms": {
+        "alignment": 0.005656480468632703,
+        "self_map.weight": 0.016960458388927502,
+        "self_map.bias": 0.005656533957804473,
+        "context_map.weight": 0.02115426800389576,
+        "context_map.bias": 0.0056563423972303874,
+        "readout.weight": 0.007999936584997794,
+        "readout.bias": 0.0009999945759773254
+      }
+    },
+    {
+      "fold": 5,
+      "status": "PASS",
+      "fit_size": 45888,
+      "first_batch": 4096,
+      "second_batch": 4096,
+      "positive_training": 11475,
+      "positive_first_batch": 1000,
+      "mean_loss": 1.0366947650909424,
+      "absolute_errors": {
+        "logits": 2.4070479620608154e-07,
+        "attention": 3.294259590114201e-08,
+        "mean_loss": 2.5708918549582904e-08,
+        "class_weight": 4.774604756008216e-08
+      },
+      "continuation": {
+        "second_loss_error": 0.0,
+        "second_parameter_error": 0.0,
+        "second_state_error": 0.0
+      },
+      "gradient_errors": {
+        "alignment": 3.021381856293734e-09,
+        "self_map.weight": 7.631619025963432e-09,
+        "self_map.bias": 1.530854954953642e-09,
+        "context_map.weight": 9.366688044111504e-08,
+        "context_map.bias": 1.7980500135669764e-09,
+        "readout.weight": 8.788963570816044e-09,
+        "readout.bias": 8.182284627622494e-09
+      },
+      "adam_errors": {
+        "alignment": 8.150595531830618e-09,
+        "self_map.weight": 1.472201244245852e-08,
+        "self_map.bias": 1.141470995502658e-08,
+        "context_map.weight": 1.4497151812342679e-08,
+        "context_map.bias": 1.1316013570628058e-08,
+        "readout.weight": 3.2365168878278894e-09,
+        "readout.bias": 2.1698450952678527e-09
+      },
+      "max_moment_error": 4.2423605947639054e-10,
+      "update_norms": {
+        "alignment": 0.005656608357760021,
+        "self_map.weight": 0.01696356435570099,
+        "self_map.bias": 0.005656810396012365,
+        "context_map.weight": 0.021160637413926677,
+        "context_map.bias": 0.005656816200061505,
+        "readout.weight": 0.007999987603466992,
+        "readout.bias": 0.0010000020265579224
+      }
+    },
+    {
+      "fold": 6,
+      "status": "PASS",
+      "fit_size": 38757,
+      "first_batch": 4096,
+      "second_batch": 4096,
+      "positive_training": 9692,
+      "positive_first_batch": 988,
+      "mean_loss": 1.0279152393341064,
+      "absolute_errors": {
+        "logits": 1.6560055177139432e-07,
+        "attention": 3.347939978026737e-08,
+        "mean_loss": 1.0402954275789966e-07,
+        "class_weight": 8.422876751623676e-08
+      },
+      "continuation": {
+        "second_loss_error": 0.0,
+        "second_parameter_error": 0.0,
+        "second_state_error": 0.0
+      },
+      "gradient_errors": {
+        "alignment": 1.2696466447637e-09,
+        "self_map.weight": 5.774679209639977e-09,
+        "self_map.bias": 1.2195405098107404e-09,
+        "context_map.weight": 5.532428980128262e-08,
+        "context_map.bias": 1.585239725728979e-09,
+        "readout.weight": 7.995344163645723e-09,
+        "readout.bias": 1.1324809640403388e-08
+      },
+      "adam_errors": {
+        "alignment": 1.3018314037882561e-08,
+        "self_map.weight": 1.3843201140950612e-08,
+        "self_map.bias": 1.3760872108470323e-08,
+        "context_map.weight": 1.4439046625014385e-08,
+        "context_map.bias": 1.3350046013105299e-08,
+        "readout.weight": 3.8230780485815075e-09,
+        "readout.bias": 8.635787987487653e-10
+      },
+      "max_moment_error": 1.0889023537019593e-10,
+      "update_norms": {
+        "alignment": 0.0056567538442732004,
+        "self_map.weight": 0.01696804513332651,
+        "self_map.bias": 0.0056566828912784925,
+        "context_map.weight": 0.021128491275965684,
+        "context_map.bias": 0.005656712109167484,
+        "readout.weight": 0.007999903885920208,
+        "readout.bias": 0.000999998301267624
+      }
+    },
+    {
+      "fold": 7,
+      "status": "PASS",
+      "fit_size": 38133,
+      "first_batch": 4096,
+      "second_batch": 4096,
+      "positive_training": 9536,
+      "positive_first_batch": 1016,
+      "mean_loss": 1.0450427532196045,
+      "absolute_errors": {
+        "logits": 1.6737754604534416e-07,
+        "attention": 1.4525997460435036e-08,
+        "mean_loss": 6.284912323906156e-08,
+        "class_weight": 5.440423933578131e-08
+      },
+      "continuation": {
+        "second_loss_error": 0.0,
+        "second_parameter_error": 0.0,
+        "second_state_error": 0.0
+      },
+      "gradient_errors": {
+        "alignment": 4.137259910748717e-10,
+        "self_map.weight": 1.3953658612245179e-08,
+        "self_map.bias": 7.369406781858323e-10,
+        "context_map.weight": 1.3648487956138822e-08,
+        "context_map.bias": 1.2789057369545775e-09,
+        "readout.weight": 8.115431184702038e-09,
+        "readout.bias": 7.601566053699882e-09
+      },
+      "adam_errors": {
+        "alignment": 1.4886049171103366e-08,
+        "self_map.weight": 1.4874086740057635e-08,
+        "self_map.bias": 1.3221650663197693e-08,
+        "context_map.weight": 1.4635039402577377e-08,
+        "context_map.bias": 9.183141524982119e-09,
+        "readout.weight": 3.657539132673193e-09,
+        "readout.bias": 2.3516696506797885e-09
+      },
+      "max_moment_error": 2.1338462854320062e-10,
+      "update_norms": {
+        "alignment": 0.005655935326498489,
+        "self_map.weight": 0.016957911015715556,
+        "self_map.bias": 0.005656470140165138,
+        "context_map.weight": 0.021157546763760863,
+        "context_map.bias": 0.005656783067013958,
+        "readout.weight": 0.00799997916339935,
+        "readout.bias": 0.0010000020265579224
+      }
+    },
+    {
+      "fold": 8,
+      "status": "PASS",
+      "fit_size": 40701,
+      "first_batch": 4096,
+      "second_batch": 4096,
+      "positive_training": 10178,
+      "positive_first_batch": 987,
+      "mean_loss": 1.0285544395446777,
+      "absolute_errors": {
+        "logits": 4.102823961682489e-07,
+        "attention": 1.7569183205501382e-08,
+        "mean_loss": 8.897593772871915e-09,
+        "class_weight": 1.1009700706665626e-08
+      },
+      "continuation": {
+        "second_loss_error": 0.0,
+        "second_parameter_error": 0.0,
+        "second_state_error": 0.0
+      },
+      "gradient_errors": {
+        "alignment": 1.490219954164082e-09,
+        "self_map.weight": 8.865858453638298e-09,
+        "self_map.bias": 5.578750564803892e-10,
+        "context_map.weight": 2.6978192946107427e-08,
+        "context_map.bias": 4.056430265471367e-10,
+        "readout.weight": 4.954393416356506e-09,
+        "readout.bias": 1.3931459839910953e-09
+      },
+      "adam_errors": {
+        "alignment": 6.292160181775586e-09,
+        "self_map.weight": 1.4804043657612453e-08,
+        "self_map.bias": 9.018877922262192e-09,
+        "context_map.weight": 1.4868412834267986e-08,
+        "context_map.bias": 1.1783008013743768e-08,
+        "readout.weight": 3.747819568578059e-09,
+        "readout.bias": 1.3145354804677822e-09
+      },
+      "max_moment_error": 1.3686716517080644e-10,
+      "update_norms": {
+        "alignment": 0.0056566991454673156,
+        "self_map.weight": 0.016963071144769012,
+        "self_map.bias": 0.005656728410583704,
+        "context_map.weight": 0.021156066280082368,
+        "context_map.bias": 0.005656789693044996,
+        "readout.weight": 0.00799996333106633,
+        "readout.bias": 0.000999998301267624
+      }
+    },
+    {
+      "fold": 9,
+      "status": "PASS",
+      "fit_size": 44587,
+      "first_batch": 4096,
+      "second_batch": 4096,
+      "positive_training": 11149,
+      "positive_first_batch": 978,
+      "mean_loss": 1.034827470779419,
+      "absolute_errors": {
+        "logits": 4.0521334798704345e-07,
+        "attention": 4.133939926487251e-08,
+        "mean_loss": 1.4157903405198624e-07,
+        "class_weight": 3.80220859241831e-08
+      },
+      "continuation": {
+        "second_loss_error": 0.0,
+        "second_parameter_error": 0.0,
+        "second_state_error": 0.0
+      },
+      "gradient_errors": {
+        "alignment": 1.0557841901084886e-08,
+        "self_map.weight": 9.164674156722508e-09,
+        "self_map.bias": 7.686316940455455e-10,
+        "context_map.weight": 1.26538526174641e-07,
+        "context_map.bias": 9.13562607941093e-10,
+        "readout.weight": 6.023164904334077e-09,
+        "readout.bias": 3.870067079303485e-09
+      },
+      "adam_errors": {
+        "alignment": 1.1592071191834918e-08,
+        "self_map.weight": 1.4856772867499757e-08,
+        "self_map.bias": 1.2326139442464523e-08,
+        "context_map.weight": 1.4573671991424675e-08,
+        "context_map.bias": 7.547024838405747e-09,
+        "readout.weight": 3.686586202977793e-09,
+        "readout.bias": 3.988711166913461e-10
+      },
+      "max_moment_error": 1.0769814250480292e-10,
+      "update_norms": {
+        "alignment": 0.005656849249880702,
+        "self_map.weight": 0.016961270158592785,
+        "self_map.bias": 0.005656515264366911,
+        "context_map.weight": 0.02115692435590403,
+        "context_map.bias": 0.005656723922765594,
+        "readout.weight": 0.007999938341986654,
+        "readout.bias": 0.000999998301267624
+      }
+    }
+  ]
+}

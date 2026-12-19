@@ -1,0 +1,21 @@
+repos:
+  - repo: local
+    hooks:
+      - id: spatial-lint
+        name: Check ventricular analysis sources
+        entry: ruff check --no-cache code
+        language: system
+        pass_filenames: false
+        types: [python]
+      - id: spatial-types
+        name: Check analysis interfaces
+        entry: mypy --strict --config-file code/pyproject.toml code/rv_niches
+        language: system
+        pass_filenames: false
+        types: [python]
+      - id: spatial-tests
+        name: Test assays and held-out results
+        entry: python -m pytest -q code/checks
+        language: system
+        pass_filenames: false
+        types: [python]

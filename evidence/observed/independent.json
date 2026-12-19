@@ -1,0 +1,164 @@
+{
+  "normalization": {
+    "status": "PASS",
+    "entries": 568651,
+    "maximum_absolute_error": 2.6645352591003757e-15,
+    "tolerance": 1e-10,
+    "features": [
+      "LPL",
+      "CD36",
+      "PPARG",
+      "PLIN4",
+      "TREM2"
+    ],
+    "method": "Dense all-gene blocks and a five-element weight vector"
+  },
+  "neighbours": {
+    "status": "PASS",
+    "entries": 180,
+    "maximum_absolute_error": 5.684341886080802e-14,
+    "tolerance": 1e-10,
+    "edges_checked": 1350,
+    "edge_mismatches": 0
+  },
+  "model_metrics": {
+    "status": "PASS",
+    "method": "NumPy contractions, pair counting and precision at grouped score thresholds",
+    "folds": [
+      {
+        "fold": 1,
+        "status": "PASS",
+        "absolute_errors": {
+          "auroc": 0.0,
+          "auprc": 5.551115123125783e-17,
+          "brier": 1.0579904730079193e-09
+        },
+        "steps": [
+          198
+        ],
+        "samples": 2482
+      },
+      {
+        "fold": 2,
+        "status": "PASS",
+        "absolute_errors": {
+          "auroc": 1.2479109978702496e-07,
+          "auprc": 8.1104691851408e-08,
+          "brier": 8.670846818326083e-10
+        },
+        "steps": [
+          198
+        ],
+        "samples": 4622
+      },
+      {
+        "fold": 3,
+        "status": "PASS",
+        "absolute_errors": {
+          "auroc": 1.1102230246251565e-16,
+          "auprc": 5.551115123125783e-17,
+          "brier": 8.291295428008993e-11
+        },
+        "steps": [
+          180
+        ],
+        "samples": 6528
+      },
+      {
+        "fold": 4,
+        "status": "PASS",
+        "absolute_errors": {
+          "auroc": 2.408423578015295e-06,
+          "auprc": 2.0686926751556367e-05,
+          "brier": 1.8302610260700902e-09
+        },
+        "steps": [
+          198
+        ],
+        "samples": 5858
+      },
+      {
+        "fold": 5,
+        "status": "PASS",
+        "absolute_errors": {
+          "auroc": 0.0,
+          "auprc": 1.4971522777074142e-07,
+          "brier": 1.174673913695301e-09
+        },
+        "steps": [
+          216
+        ],
+        "samples": 1256
+      },
+      {
+        "fold": 6,
+        "status": "PASS",
+        "absolute_errors": {
+          "auroc": 3.7907132099945784e-08,
+          "auprc": 1.652709705202149e-08,
+          "brier": 2.1509111158835026e-09
+        },
+        "steps": [
+          180
+        ],
+        "samples": 8387
+      },
+      {
+        "fold": 7,
+        "status": "PASS",
+        "absolute_errors": {
+          "auroc": 6.567810606483704e-08,
+          "auprc": 1.5837812594565737e-05,
+          "brier": 8.306722254491916e-10
+        },
+        "steps": [
+          180
+        ],
+        "samples": 9011
+      },
+      {
+        "fold": 8,
+        "status": "PASS",
+        "absolute_errors": {
+          "auroc": 1.348859866467933e-06,
+          "auprc": 1.0430055571997165e-06,
+          "brier": 1.0721864229790157e-09
+        },
+        "steps": [
+          180
+        ],
+        "samples": 6443
+      },
+      {
+        "fold": 9,
+        "status": "PASS",
+        "absolute_errors": {
+          "auroc": 4.075378194912105e-07,
+          "auprc": 0.0,
+          "brier": 2.279020860918024e-10
+        },
+        "steps": [
+          198
+        ],
+        "samples": 2557
+      }
+    ],
+    "once_held_out": 47144,
+    "pooled": {
+      "auroc": 0.5566266257688833,
+      "auprc": 0.27640831155904805,
+      "brier": 0.248819894168497
+    },
+    "absolute_errors": {
+      "auroc": 1.6794622026417017e-08,
+      "auprc": 5.113256580924208e-07,
+      "brier": 9.730216632419797e-12
+    },
+    "max_attention_error": 1.8960468195494684e-09,
+    "tolerances": {
+      "fold": 0.0001,
+      "pooled": 1e-05,
+      "attention": 1e-06
+    }
+  }
+}

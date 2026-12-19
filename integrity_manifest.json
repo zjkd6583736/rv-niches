@@ -1,0 +1,1957 @@
+{
+  "scope": "Every distributed file except this manifest. Paths relative to the project directory.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "222e912be60c918d2c562488957405bb75a1aa615be53dbd5e00f4890f47db80",
+      "bytes": 116
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "d98ab1379366f8075bc6aba5d86010300ee5c87f3bb025af3983d2acf1842923",
+      "bytes": 1651
+    },
+    {
+      "path": "README.md",
+      "sha256": "d09940e75b511e7ef966795c2013a64ed5bbd18e4c5ddfb701e82ac4c68b1665",
+      "bytes": 4631
+    },
+    {
+      "path": "claim_to_code.json",
+      "sha256": "3794b09751d7534ccba8dd1517ead03c386c333b5330f1572fca6cd3b9836fa7",
+      "bytes": 27688
+    },
+    {
+      "path": "code/.pre-commit-config.yaml",
+      "sha256": "dd12afa8fe67fc97676e2d712f3f0ec7239e9014ea56b96f97dd134f0da28512",
+      "bytes": 651
+    },
+    {
+      "path": "code/Dockerfile",
+      "sha256": "0057df7ab97755d2cb349f408892c2aa4293ea2102bfa2bb8b484607198d2ce6",
+      "bytes": 484
+    },
+    {
+      "path": "code/checks/test_aggregates.py",
+      "sha256": "a1f740928288dac51a82986150409bdc581b122f56f7f55e29eb28ec1bb36102",
+      "bytes": 26481
+    },
+    {
+      "path": "code/environment.yml",
+      "sha256": "413cebaaa3dcd80a4ab9a0121f55c798ce275433eeb083d848d1256a8452e82e",
+      "bytes": 161
+    },
+    {
+      "path": "code/pyproject.toml",
+      "sha256": "74f181888c35c38d0499c1e1a137de278516abbf5524b67163ab6980f36d438c",
+      "bytes": 757
+    },
+    {
+      "path": "code/requirements.txt",
+      "sha256": "491e8281c5998ae34af40b638e0245ed6eeb7acb5f94aff9e07f188506e3ead8",
+      "bytes": 161
+    },
+    {
+      "path": "code/review-requirements.txt",
+      "sha256": "c89b6dbdd23325633f5d379143f4e726c9f8b5b8d36b9a8188946aba0101bb39",
+      "bytes": 81
+    },
+    {
+      "path": "code/rv_niches/__init__.py",
+      "sha256": "c582bf59bae53bba1a7d2a0da37cf1163fc60dcca09a5a95af1c8a280b11662d",
+      "bytes": 241
+    },
+    {
+      "path": "code/rv_niches/acquisition.py",
+      "sha256": "963a85052aa8e83e2781b551cd42b2adb2ea2c43bd4beb288612ca84ec7dec2e",
+      "bytes": 3665
+    },
+    {
+      "path": "code/rv_niches/agreement.py",
+      "sha256": "448f3ad609f4a3b06d3e76fffe794baa35fc54b5d61aee872635d791778f6f8d",
+      "bytes": 9998
+    },
+    {
+      "path": "code/rv_niches/atlas.py",
+      "sha256": "04d2fc783ecacc5f7f81e9c7bfe339534836c7b02f500bb939d4bbabf4b07525",
+      "bytes": 6008
+    },
+    {
+      "path": "code/rv_niches/attention.py",
+      "sha256": "ba6adda2ca44ab6e43ed824428c49f6ec9581d9142c92a9c6b089e9eb31058c7",
+      "bytes": 2675
+    },
+    {
+      "path": "code/rv_niches/batch_review.py",
+      "sha256": "5603503fae4df219289f481609b141854004ccea983e402b01e3c07a7b2a87d5",
+      "bytes": 9453
+    },
+    {
+      "path": "code/rv_niches/bulk.py",
+      "sha256": "4fe239b86aa48f2b13b3a2a82874325da36844996f56008b71a08459bded23e0",
+      "bytes": 4683
+    },
+    {
+      "path": "code/rv_niches/bulk_sources.py",
+      "sha256": "7e01c80c91d534f7d47fd7ea115bf3dfb41a7dc7b8668bb05f1b73a36fe4503e",
+      "bytes": 16399
+    },
+    {
+      "path": "code/rv_niches/captures.py",
+      "sha256": "661f8e64f34f637c4b0efa97969d15fc1d5a4085f219713820d69af790c87973",
+      "bytes": 6341
+    },
+    {
+      "path": "code/rv_niches/contrasts.py",
+      "sha256": "bfc75fc7a5271285a2988ab433ed873143d7107278b58b08883ae69a9d52eba2",
+      "bytes": 4146
+    },
+    {
+      "path": "code/rv_niches/crosscheck.py",
+      "sha256": "fcc95b94d2df51363e858596d35dfcfbf3eaca554be2c4844f29dcbf1e0e0a10",
+      "bytes": 10307
+    },
+    {
+      "path": "code/rv_niches/delong.py",
+      "sha256": "3deb34fde7d12e940125498bb28481aa493bf86b73d93360249e64a818d4dd27",
+      "bytes": 3827
+    },
+    {
+      "path": "code/rv_niches/design.py",
+      "sha256": "d1be1edaad65d4475ee393c26940b153b55339027fd3207ec3be4fde53345e6a",
+      "bytes": 5277
+    },
+    {
+      "path": "code/rv_niches/figures.py",
+      "sha256": "1ff420c3d1fbb8b52a66dedca77668f7d99320b4ab9a0a33096d5e2db3cb38a3",
+      "bytes": 8930
+    },
+    {
+      "path": "code/rv_niches/human_review.py",
+      "sha256": "ddd0ea85ae22eea1e2f55b0164dea0fee97dbc94e9d36afa8288f2ac21d3925d",
+      "bytes": 6051
+    },
+    {
+      "path": "code/rv_niches/inventory.py",
+      "sha256": "8928520fbe4bdbc878f531632cb651f99dde0ec24ae28ffe870b4068a6f38348",
+      "bytes": 10817
+    },
+    {
+      "path": "code/rv_niches/landscape.py",
+      "sha256": "230c99d716d0e5792206759497a14c12bbe908a85c1d4dc6a9166d5aa43a7b98",
+      "bytes": 5126
+    },
+    {
+      "path": "code/rv_niches/locking.py",
+      "sha256": "142e91f5d4ba24c2ce802c4db4736b52ad7249b1fd29f2183d57214c5fa5bb64",
+      "bytes": 2530
+    },
+    {
+      "path": "code/rv_niches/neighbours.py",
+      "sha256": "d2697b9479020c8acd7a4a9cd33f31dad56bd466c434466740d1cbce04a402cd",
+      "bytes": 5350
+    },
+    {
+      "path": "code/rv_niches/performance.py",
+      "sha256": "9e37e2aa54d86c281999f2dbd487155500ffac9efe8f37b0e49a6841fbc2b567",
+      "bytes": 6275
+    },
+    {
+      "path": "code/rv_niches/programmes.py",
+      "sha256": "812af106bcbecd1ee9fba3a41a01d2d3ea5676144b48f14ab1ab06bc34e24165",
+      "bytes": 3325
+    },
+    {
+      "path": "code/rv_niches/protocol.py",
+      "sha256": "c94f81c3b481ff715fc90127461845171467213bd7bb07454b6083b6465fb9de",
+      "bytes": 8432
+    },
+    {
+      "path": "code/rv_niches/rodent_review.py",
+      "sha256": "e22e07fd265587a060361ac20438375a3cff947ac26353e653b5bd806948e12c",
+      "bytes": 10916
+    },
+    {
+      "path": "code/rv_niches/section_review.py",
+      "sha256": "896ab39432a8dc1c33137ae5d928e3c3bc6effe38351abffb80a05b24c67fc0c",
+      "bytes": 10136
+    },
+    {
+      "path": "code/rv_niches/sections.yaml",
+      "sha256": "a69d25256e636d3611d7f8b9062723fb9f6e0252ada7516f6ebdfe678c591e53",
+      "bytes": 416
+    },
+    {
+      "path": "code/rv_niches/settings.py",
+      "sha256": "3395e832e6a11d83207acccc6c02afcb45728873e3b83cafc7b4b61c38c269ee",
+      "bytes": 2253
+    },
+    {
+      "path": "code/rv_niches/seurat.py",
+      "sha256": "9c6479f48373be22f71ebac4583bdc14bde025be2967f54e488422bd15d5ad8b",
+      "bytes": 8252
+    },
+    {
+      "path": "code/rv_niches/storage.py",
+      "sha256": "1b5dc4fd8ee3c33b5fa3bb04d07229c371a5e774c3e42bab62565fe2e273d626",
+      "bytes": 4620
+    },
+    {
+      "path": "code/rv_niches/study.py",
+      "sha256": "2bb5140dcc52630ecf9d18c38fbb0e26f629dba5fb08684f8e2b0efd59870b05",
+      "bytes": 6204
+    },
+    {
+      "path": "code/rv_niches/ties.py",
+      "sha256": "2a628750eadb2d144193bb9bf68507fb2b25a16a19f03f82f57a228ec85dc3d6",
+      "bytes": 7010
+    },
+    {
+      "path": "code/rv_niches/training.py",
+      "sha256": "98d7d1c93cb9a433c699bd769b9a3375b4089cf0b2249a7cc7cdd4be1e5af6ab",
+      "bytes": 7164
+    },
+    {
+      "path": "code/rv_niches/validation.py",
+      "sha256": "7cba6da122e3bd116e04db3053944631d7919f95f905f88d23e4daa67cb29ea6",
+      "bytes": 9481
+    },
+    {
+      "path": "dataset_urls.txt",
+      "sha256": "4b83faf2770cb496d07602ae3475f00d10621eb69f0f22b38e52a79c94fb12fb",
+      "bytes": 2893
+    },
+    {
+      "path": "evidence/analysis_plan.txt",
+      "sha256": "80156694aa281cc18785d8ab93927a45c178ae4627ebe8d1e88bb499aad2a050",
+      "bytes": 1931
+    },
+    {
+      "path": "evidence/geo_files.json",
+      "sha256": "5a7ce08ad4519c6f3ce9fa1aaf992cc6a4d2f1aa462d463083cee8b4c36ba311",
+      "bytes": 4404
+    },
+    {
+      "path": "evidence/observed/agreement.json",
+      "sha256": "bd52a117dfb5fc68911b9f6b1dfd11af05618349504908db10fae94860aea341",
+      "bytes": 48039
+    },
+    {
+      "path": "evidence/observed/batch_review.json",
+      "sha256": "db8ae92f38a9842ca5d3a8e1e95b05efb232e371e14ccadeb58cd77c0415800a",
+      "bytes": 16170
+    },
+    {
+      "path": "evidence/observed/bulk.json",
+      "sha256": "4df5ba9e3f12c8d45b9d6f518754c8f910aa8f7a73cda52cd70977778c02090c",
+      "bytes": 266032
+    },
+    {
+      "path": "evidence/observed/folds.png",
+      "sha256": "40dd674706692ed63e501db984cf9f466178852a07d0eeb9eef154df9f2d1894",
+      "bytes": 94257
+    },
+    {
+      "path": "evidence/observed/human_review.json",
+      "sha256": "aeb757749a85ac70244d3cc7a56263a8f9346655e2af70eeff6af9baf48f6683",
+      "bytes": 3376
+    },
+    {
+      "path": "evidence/observed/independent.json",
+      "sha256": "d932bd643ce7cbc508ea6d1871fb8adb6782ab87a19ece88b1fd21e3a2cf6353",
+      "bytes": 3733
+    },
+    {
+      "path": "evidence/observed/models.json",
+      "sha256": "cd680c03fb0e27195cbbf14900346e92d8cfd2e0abc02b76daeb1de2a2918588",
+      "bytes": 43796
+    },
+    {
+      "path": "evidence/observed/myeloid.png",
+      "sha256": "abeb3de583815adb222a3dbe3927284cdf732ca508d49b338b924a16321c7de4",
+      "bytes": 505032
+    },
+    {
+      "path": "evidence/observed/niches.png",
+      "sha256": "46f59db61bd72b7aaf1b76a5885a1dc4d3b403b8b435cc55683a8ecc1f984f3f",
+      "bytes": 117514
+    },
+    {
+      "path": "evidence/observed/panel.json",
+      "sha256": "475a686c583f29d539cb471387a5c358d7fbb08fc70b03395179bf36db70ff95",
+      "bytes": 5333
+    },
+    {
+      "path": "evidence/observed/panels.json",
+      "sha256": "1dd83c89428ce8cc41738f256cac81f63384027a45d53f8186159acb8f2e9b08",
+      "bytes": 1862
+    },
+    {
+      "path": "evidence/observed/rodent_review.json",
+      "sha256": "866dfb57497f5a99a8116b5844972e439ce97b87eff9acb4c9a75f9dcd4ea5e6",
+      "bytes": 49195
+    },
+    {
+      "path": "evidence/observed/section_review.json",
+      "sha256": "756db372afdd76be4c0d15267ad871d09272c62d806a122c1769c28662bbaae1",
+      "bytes": 17742
+    },
+    {
+      "path": "evidence/observed/settings.json",
+      "sha256": "43a3c45431ff15c18968f8ec84511b28e678cb33ea131ba08d3c85d7f057d337",
+      "bytes": 546
+    },
+    {
+      "path": "evidence/observed/spatial.json",
+      "sha256": "5e06bf628f4d42f60764ebef6c85ec51151d3958abfef5370084bc2936bf01cf",
+      "bytes": 60307
+    },
+    {
+      "path": "evidence/observed/tie_analysis.json",
+      "sha256": "8da5927c59df93ed7bfb738f933beef4afd5249cfc65a36d396198f6a9527727",
+      "bytes": 8402
+    },
+    {
+      "path": "evidence/printed_values.json",
+      "sha256": "e16f5618eb9090fc116d46a4e870804046f8d5ff06fb9d9ca7fc5ddda7f25c7f",
+      "bytes": 6190
+    },
+    {
+      "path": "evidence/study.json",
+      "sha256": "4a311dfbb9c7886b5be2d807e8863dfc0e9d0437946b8c76ffb7aa3f8c25ee66",
+      "bytes": 1240
+    },
+    {
+      "path": "verification_report.json",
+      "sha256": "47760c06747ac6db0002673bf61c7cd5e1a50e662a99b3e5247df7f904f5a03c",
+      "bytes": 14407
+    }
+  ],
+  "source_files_verified_in_catalogue": 26,
+  "implementation": {
+    "counts": {
+      "physical": 5659,
+      "nonblank": 5068,
+      "token_lines": 4869,
+      "non_import_token_lines": 4558,
+      "statements": 4022
+    },
+    "files": {
+      "code/checks/test_aggregates.py": {
+        "physical": 539,
+        "nonblank": 484,
+        "token_lines": 473,
+        "non_import_token_lines": 461,
+        "statements": 457
+      },
+      "code/rv_niches/__init__.py": {
+        "physical": 6,
+        "nonblank": 5,
+        "token_lines": 5,
+        "non_import_token_lines": 1,
+        "statements": 5
+      },
+      "code/rv_niches/acquisition.py": {
+        "physical": 88,
+        "nonblank": 81,
+        "token_lines": 77,
+        "non_import_token_lines": 66,
+        "statements": 62
+      },
+      "code/rv_niches/agreement.py": {
+        "physical": 220,
+        "nonblank": 200,
+        "token_lines": 190,
+        "non_import_token_lines": 181,
+        "statements": 155
+      },
+      "code/rv_niches/atlas.py": {
+        "physical": 140,
+        "nonblank": 124,
+        "token_lines": 122,
+        "non_import_token_lines": 113,
+        "statements": 108
+      },
+      "code/rv_niches/attention.py": {
+        "physical": 58,
+        "nonblank": 48,
+        "token_lines": 48,
+        "non_import_token_lines": 43,
+        "statements": 48
+      },
+      "code/rv_niches/batch_review.py": {
+        "physical": 218,
+        "nonblank": 198,
+        "token_lines": 187,
+        "non_import_token_lines": 170,
+        "statements": 138
+      },
+      "code/rv_niches/bulk.py": {
+        "physical": 110,
+        "nonblank": 98,
+        "token_lines": 93,
+        "non_import_token_lines": 87,
+        "statements": 74
+      },
+      "code/rv_niches/bulk_sources.py": {
+        "physical": 398,
+        "nonblank": 363,
+        "token_lines": 355,
+        "non_import_token_lines": 341,
+        "statements": 311
+      },
+      "code/rv_niches/captures.py": {
+        "physical": 157,
+        "nonblank": 146,
+        "token_lines": 136,
+        "non_import_token_lines": 127,
+        "statements": 100
+      },
+      "code/rv_niches/contrasts.py": {
+        "physical": 114,
+        "nonblank": 98,
+        "token_lines": 94,
+        "non_import_token_lines": 90,
+        "statements": 65
+      },
+      "code/rv_niches/crosscheck.py": {
+        "physical": 247,
+        "nonblank": 227,
+        "token_lines": 209,
+        "non_import_token_lines": 196,
+        "statements": 156
+      },
+      "code/rv_niches/delong.py": {
+        "physical": 90,
+        "nonblank": 76,
+        "token_lines": 75,
+        "non_import_token_lines": 71,
+        "statements": 71
+      },
+      "code/rv_niches/design.py": {
+        "physical": 141,
+        "nonblank": 123,
+        "token_lines": 121,
+        "non_import_token_lines": 116,
+        "statements": 105
+      },
+      "code/rv_niches/figures.py": {
+        "physical": 237,
+        "nonblank": 215,
+        "token_lines": 206,
+        "non_import_token_lines": 193,
+        "statements": 141
+      },
+      "code/rv_niches/human_review.py": {
+        "physical": 148,
+        "nonblank": 130,
+        "token_lines": 124,
+        "non_import_token_lines": 112,
+        "statements": 114
+      },
+      "code/rv_niches/inventory.py": {
+        "physical": 263,
+        "nonblank": 237,
+        "token_lines": 230,
+        "non_import_token_lines": 218,
+        "statements": 200
+      },
+      "code/rv_niches/landscape.py": {
+        "physical": 134,
+        "nonblank": 123,
+        "token_lines": 111,
+        "non_import_token_lines": 106,
+        "statements": 72
+      },
+      "code/rv_niches/locking.py": {
+        "physical": 68,
+        "nonblank": 58,
+        "token_lines": 57,
+        "non_import_token_lines": 50,
+        "statements": 52
+      },
+      "code/rv_niches/neighbours.py": {
+        "physical": 133,
+        "nonblank": 117,
+        "token_lines": 116,
+        "non_import_token_lines": 111,
+        "statements": 107
+      },
+      "code/rv_niches/performance.py": {
+        "physical": 156,
+        "nonblank": 141,
+        "token_lines": 133,
+        "non_import_token_lines": 115,
+        "statements": 88
+      },
+      "code/rv_niches/programmes.py": {
+        "physical": 78,
+        "nonblank": 66,
+        "token_lines": 64,
+        "non_import_token_lines": 59,
+        "statements": 51
+      },
+      "code/rv_niches/protocol.py": {
+        "physical": 222,
+        "nonblank": 199,
+        "token_lines": 189,
+        "non_import_token_lines": 185,
+        "statements": 140
+      },
+      "code/rv_niches/rodent_review.py": {
+        "physical": 268,
+        "nonblank": 238,
+        "token_lines": 231,
+        "non_import_token_lines": 215,
+        "statements": 196
+      },
+      "code/rv_niches/section_review.py": {
+        "physical": 250,
+        "nonblank": 228,
+        "token_lines": 211,
+        "non_import_token_lines": 198,
+        "statements": 145
+      },
+      "code/rv_niches/settings.py": {
+        "physical": 70,
+        "nonblank": 60,
+        "token_lines": 60,
+        "non_import_token_lines": 54,
+        "statements": 57
+      },
+      "code/rv_niches/seurat.py": {
+        "physical": 216,
+        "nonblank": 191,
+        "token_lines": 189,
+        "non_import_token_lines": 181,
+        "statements": 180
+      },
+      "code/rv_niches/storage.py": {
+        "physical": 123,
+        "nonblank": 105,
+        "token_lines": 105,
+        "non_import_token_lines": 92,
+        "statements": 101
+      },
+      "code/rv_niches/study.py": {
+        "physical": 170,
+        "nonblank": 154,
+        "token_lines": 145,
+        "non_import_token_lines": 126,
+        "statements": 115
+      },
+      "code/rv_niches/ties.py": {
+        "physical": 166,
+        "nonblank": 147,
+        "token_lines": 143,
+        "non_import_token_lines": 132,
+        "statements": 120
+      },
+      "code/rv_niches/training.py": {
+        "physical": 189,
+        "nonblank": 167,
+        "token_lines": 162,
+        "non_import_token_lines": 147,
+        "statements": 133
+      },
+      "code/rv_niches/validation.py": {
+        "physical": 242,
+        "nonblank": 221,
+        "token_lines": 208,
+        "non_import_token_lines": 201,
+        "statements": 155
+      }
+    },
+    "functions": 264,
+    "duplicate_function_bodies": [],
+    "reachable_modules": [
+      "__init__",
+      "acquisition",
+      "agreement",
+      "atlas",
+      "attention",
+      "batch_review",
+      "bulk",
+      "bulk_sources",
+      "captures",
+      "contrasts",
+      "crosscheck",
+      "delong",
+      "design",
+      "figures",
+      "human_review",
+      "inventory",
+      "landscape",
+      "locking",
+      "neighbours",
+      "performance",
+      "programmes",
+      "protocol",
+      "rodent_review",
+      "section_review",
+      "settings",
+      "seurat",
+      "storage",
+      "study",
+      "ties",
+      "training",
+      "validation"
+    ],
+    "line_measure": "Distinct physical lines containing a name, numeric token or string token. Import statement spans are removed in non_import_token_lines."
+  },
+  "mapping": {
+    "claims": 32,
+    "implementation_files": 30,
+    "index": [
+      {
+        "id": "series",
+        "locations": [
+          {
+            "file": "code/rv_niches/acquisition.py",
+            "symbol": "download_plan",
+            "lines": [
+              15,
+              51
+            ]
+          },
+          {
+            "file": "code/rv_niches/acquisition.py",
+            "symbol": "retrieve",
+            "lines": [
+              76,
+              88
+            ]
+          },
+          {
+            "file": "code/rv_niches/storage.py",
+            "symbol": "annotations",
+            "lines": [
+              57,
+              82
+            ]
+          },
+          {
+            "file": "code/rv_niches/storage.py",
+            "symbol": "source_inventory",
+            "lines": [
+              113,
+              123
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk.py",
+            "symbol": "bulk_analysis",
+            "lines": [
+              98,
+              110
+            ]
+          },
+          {
+            "file": "code/rv_niches/acquisition.py",
+            "symbol": "fetch_deposit",
+            "lines": [
+              54,
+              73
+            ]
+          },
+          {
+            "file": "code/rv_niches/storage.py",
+            "symbol": "selected_files",
+            "lines": [
+              92,
+              110
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk.py",
+            "symbol": "sample_flow",
+            "lines": [
+              73,
+              95
+            ]
+          },
+          {
+            "file": "code/rv_niches/study.py",
+            "symbol": "execute",
+            "lines": [
+              110,
+              150
+            ]
+          }
+        ]
+      },
+      {
+        "id": "human_counts",
+        "locations": [
+          {
+            "file": "code/rv_niches/bulk_sources.py",
+            "symbol": "human_atlas",
+            "lines": [
+              130,
+              153
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk.py",
+            "symbol": "transformed",
+            "lines": [
+              11,
+              19
+            ]
+          },
+          {
+            "file": "code/rv_niches/human_review.py",
+            "symbol": "check_human",
+            "lines": [
+              112,
+              135
+            ]
+          }
+        ]
+      },
+      {
+        "id": "human_fpkm",
+        "locations": [
+          {
+            "file": "code/rv_niches/bulk_sources.py",
+            "symbol": "failure_series",
+            "lines": [
+              156,
+              193
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk_sources.py",
+            "symbol": "select_columns",
+            "lines": [
+              121,
+              127
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk.py",
+            "symbol": "transformed",
+            "lines": [
+              11,
+              19
+            ]
+          },
+          {
+            "file": "code/rv_niches/human_review.py",
+            "symbol": "check_human",
+            "lines": [
+              112,
+              135
+            ]
+          }
+        ]
+      },
+      {
+        "id": "altitude",
+        "locations": [
+          {
+            "file": "code/rv_niches/bulk_sources.py",
+            "symbol": "altitude",
+            "lines": [
+              269,
+              292
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk_sources.py",
+            "symbol": "count_file",
+            "lines": [
+              248,
+              266
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk_sources.py",
+            "symbol": "sugen",
+            "lines": [
+              196,
+              245
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk_sources.py",
+            "symbol": "GeneRows.add",
+            "lines": [
+              54,
+              67
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "confirm_assay",
+            "lines": [
+              209,
+              234
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "two_arm_review",
+            "lines": [
+              175,
+              206
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "read_altitude",
+            "lines": [
+              83,
+              113
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sugen",
+        "locations": [
+          {
+            "file": "code/rv_niches/bulk_sources.py",
+            "symbol": "sugen",
+            "lines": [
+              196,
+              245
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk.py",
+            "symbol": "transformed",
+            "lines": [
+              11,
+              19
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "confirm_assay",
+            "lines": [
+              209,
+              234
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "two_arm_review",
+            "lines": [
+              175,
+              206
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "read_sugen",
+            "lines": [
+              56,
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hypoxia",
+        "locations": [
+          {
+            "file": "code/rv_niches/bulk_sources.py",
+            "symbol": "normobaric",
+            "lines": [
+              311,
+              341
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk.py",
+            "symbol": "analyse_study",
+            "lines": [
+              35,
+              70
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk_sources.py",
+            "symbol": "paired_ventricles",
+            "lines": [
+              295,
+              308
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "confirm_assay",
+            "lines": [
+              209,
+              234
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "two_arm_review",
+            "lines": [
+              175,
+              206
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "read_pairs",
+            "lines": [
+              116,
+              135
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lung",
+        "locations": [
+          {
+            "file": "code/rv_niches/bulk_sources.py",
+            "symbol": "mouse_lung",
+            "lines": [
+              377,
+              388
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk.py",
+            "symbol": "study_contrasts",
+            "lines": [
+              22,
+              32
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk_sources.py",
+            "symbol": "mouse_columns",
+            "lines": [
+              347,
+              374
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "confirm_assay",
+            "lines": [
+              209,
+              234
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "two_arm_review",
+            "lines": [
+              175,
+              206
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "read_lung",
+            "lines": [
+              138,
+              154
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bulk_scores",
+        "locations": [
+          {
+            "file": "code/rv_niches/programmes.py",
+            "symbol": "BULK",
+            "lines": [
+              15,
+              22
+            ]
+          },
+          {
+            "file": "code/rv_niches/programmes.py",
+            "symbol": "KEY_GENES",
+            "lines": [
+              31,
+              31
+            ]
+          },
+          {
+            "file": "code/rv_niches/programmes.py",
+            "symbol": "coverage",
+            "lines": [
+              55,
+              69
+            ]
+          },
+          {
+            "file": "code/rv_niches/bulk.py",
+            "symbol": "analyse_study",
+            "lines": [
+              35,
+              70
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "component_scores",
+            "lines": [
+              157,
+              172
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bulk_tests",
+        "locations": [
+          {
+            "file": "code/rv_niches/contrasts.py",
+            "symbol": "mean_contrast",
+            "lines": [
+              40,
+              58
+            ]
+          },
+          {
+            "file": "code/rv_niches/contrasts.py",
+            "symbol": "trend",
+            "lines": [
+              61,
+              70
+            ]
+          },
+          {
+            "file": "code/rv_niches/contrasts.py",
+            "symbol": "ranks",
+            "lines": [
+              29,
+              37
+            ]
+          },
+          {
+            "file": "code/rv_niches/human_review.py",
+            "symbol": "check_human",
+            "lines": [
+              112,
+              135
+            ]
+          },
+          {
+            "file": "code/rv_niches/rodent_review.py",
+            "symbol": "component_scores",
+            "lines": [
+              157,
+              172
+            ]
+          }
+        ]
+      },
+      {
+        "id": "assay",
+        "locations": [
+          {
+            "file": "code/rv_niches/seurat.py",
+            "symbol": "SeuratStream.read",
+            "lines": [
+              137,
+              148
+            ]
+          },
+          {
+            "file": "code/rv_niches/seurat.py",
+            "symbol": "sparse_counts",
+            "lines": [
+              161,
+              181
+            ]
+          },
+          {
+            "file": "code/rv_niches/seurat.py",
+            "symbol": "read_xenium",
+            "lines": [
+              184,
+              216
+            ]
+          },
+          {
+            "file": "code/rv_niches/atlas.py",
+            "symbol": "build_atlas",
+            "lines": [
+              101,
+              140
+            ]
+          },
+          {
+            "file": "code/rv_niches/atlas.py",
+            "symbol": "MYELOID",
+            "lines": [
+              13,
+              13
+            ]
+          },
+          {
+            "file": "code/rv_niches/atlas.py",
+            "symbol": "MAJOR",
+            "lines": [
+              14,
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "id": "capture_alignment",
+        "locations": [
+          {
+            "file": "code/rv_niches/captures.py",
+            "symbol": "read_region",
+            "lines": [
+              22,
+              47
+            ]
+          },
+          {
+            "file": "code/rv_niches/captures.py",
+            "symbol": "align_axis",
+            "lines": [
+              13,
+              19
+            ]
+          },
+          {
+            "file": "code/rv_niches/captures.py",
+            "symbol": "check_annotations",
+            "lines": [
+              50,
+              92
+            ]
+          },
+          {
+            "file": "code/rv_niches/captures.py",
+            "symbol": "compare_regions",
+            "lines": [
+              95,
+              157
+            ]
+          },
+          {
+            "file": "code/rv_niches/atlas.py",
+            "symbol": "build_atlas",
+            "lines": [
+              101,
+              140
+            ]
+          },
+          {
+            "file": "code/rv_niches/seurat.py",
+            "symbol": "read_xenium",
+            "lines": [
+              184,
+              216
+            ]
+          },
+          {
+            "file": "code/rv_niches/study.py",
+            "symbol": "prepare",
+            "lines": [
+              24,
+              31
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cell_score",
+        "locations": [
+          {
+            "file": "code/rv_niches/programmes.py",
+            "symbol": "PANEL",
+            "lines": [
+              23,
+              30
+            ]
+          },
+          {
+            "file": "code/rv_niches/atlas.py",
+            "symbol": "cell_programmes",
+            "lines": [
+              81,
+              98
+            ]
+          },
+          {
+            "file": "code/rv_niches/programmes.py",
+            "symbol": "standardize",
+            "lines": [
+              35,
+              42
+            ]
+          },
+          {
+            "file": "code/rv_niches/crosscheck.py",
+            "symbol": "check_normalization",
+            "lines": [
+              33,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cells",
+        "locations": [
+          {
+            "file": "code/rv_niches/landscape.py",
+            "symbol": "myeloid_profile",
+            "lines": [
+              68,
+              86
+            ]
+          },
+          {
+            "file": "code/rv_niches/figures.py",
+            "symbol": "draw_atlas",
+            "lines": [
+              73,
+              135
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geometry",
+        "locations": [
+          {
+            "file": "code/rv_niches/neighbours.py",
+            "symbol": "context",
+            "lines": [
+              99,
+              133
+            ]
+          },
+          {
+            "file": "code/rv_niches/neighbours.py",
+            "symbol": "section_neighbours",
+            "lines": [
+              13,
+              32
+            ]
+          },
+          {
+            "file": "code/rv_niches/neighbours.py",
+            "symbol": "nearest",
+            "lines": [
+              35,
+              40
+            ]
+          },
+          {
+            "file": "code/rv_niches/crosscheck.py",
+            "symbol": "check_geometry",
+            "lines": [
+              57,
+              100
+            ]
+          },
+          {
+            "file": "code/rv_niches/section_review.py",
+            "symbol": "ball_search",
+            "lines": [
+              27,
+              42
+            ]
+          },
+          {
+            "file": "code/rv_niches/section_review.py",
+            "symbol": "neighbourhood_review",
+            "lines": [
+              45,
+              83
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quartiles",
+        "locations": [
+          {
+            "file": "code/rv_niches/neighbours.py",
+            "symbol": "upper_quartile",
+            "lines": [
+              43,
+              50
+            ]
+          },
+          {
+            "file": "code/rv_niches/neighbours.py",
+            "symbol": "lipid_quartile",
+            "lines": [
+              53,
+              66
+            ]
+          },
+          {
+            "file": "code/rv_niches/landscape.py",
+            "symbol": "section_cutpoints",
+            "lines": [
+              50,
+              65
+            ]
+          },
+          {
+            "file": "code/rv_niches/section_review.py",
+            "symbol": "quartile_review",
+            "lines": [
+              94,
+              121
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cell_tests",
+        "locations": [
+          {
+            "file": "code/rv_niches/landscape.py",
+            "symbol": "enrichment",
+            "lines": [
+              9,
+              22
+            ]
+          },
+          {
+            "file": "code/rv_niches/landscape.py",
+            "symbol": "landscape",
+            "lines": [
+              89,
+              134
+            ]
+          },
+          {
+            "file": "code/rv_niches/contrasts.py",
+            "symbol": "binary_table",
+            "lines": [
+              73,
+              91
+            ]
+          },
+          {
+            "file": "code/rv_niches/figures.py",
+            "symbol": "draw_landscape",
+            "lines": [
+              157,
+              204
+            ]
+          }
+        ]
+      },
+      {
+        "id": "donor",
+        "locations": [
+          {
+            "file": "code/rv_niches/landscape.py",
+            "symbol": "paired_sections",
+            "lines": [
+              25,
+              47
+            ]
+          },
+          {
+            "file": "code/rv_niches/contrasts.py",
+            "symbol": "donor_tests",
+            "lines": [
+              94,
+              114
+            ]
+          }
+        ]
+      },
+      {
+        "id": "inputs",
+        "locations": [
+          {
+            "file": "code/rv_niches/design.py",
+            "symbol": "design",
+            "lines": [
+              79,
+              105
+            ]
+          },
+          {
+            "file": "code/rv_niches/design.py",
+            "symbol": "by_section",
+            "lines": [
+              13,
+              20
+            ]
+          },
+          {
+            "file": "code/rv_niches/programmes.py",
+            "symbol": "protect_inputs",
+            "lines": [
+              72,
+              78
+            ]
+          },
+          {
+            "file": "code/rv_niches/section_review.py",
+            "symbol": "input_review",
+            "lines": [
+              147,
+              180
+            ]
+          },
+          {
+            "file": "code/rv_niches/section_review.py",
+            "symbol": "expected_features",
+            "lines": [
+              124,
+              144
+            ]
+          }
+        ]
+      },
+      {
+        "id": "attention",
+        "locations": [
+          {
+            "file": "code/rv_niches/attention.py",
+            "symbol": "SLiNGAT.forward",
+            "lines": [
+              18,
+              30
+            ]
+          },
+          {
+            "file": "code/rv_niches/crosscheck.py",
+            "symbol": "independent_fold",
+            "lines": [
+              120,
+              140
+            ]
+          },
+          {
+            "file": "code/rv_niches/batch_review.py",
+            "symbol": "objective_derivatives",
+            "lines": [
+              29,
+              61
+            ]
+          },
+          {
+            "file": "code/rv_niches/batch_review.py",
+            "symbol": "first_batches",
+            "lines": [
+              131,
+              187
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fit",
+        "locations": [
+          {
+            "file": "code/rv_niches/attention.py",
+            "symbol": "weighted_loss",
+            "lines": [
+              43,
+              48
+            ]
+          },
+          {
+            "file": "code/rv_niches/attention.py",
+            "symbol": "positive_weight",
+            "lines": [
+              33,
+              40
+            ]
+          },
+          {
+            "file": "code/rv_niches/training.py",
+            "symbol": "Fit.step",
+            "lines": [
+              120,
+              134
+            ]
+          },
+          {
+            "file": "code/rv_niches/training.py",
+            "symbol": "Fit.epoch",
+            "lines": [
+              136,
+              145
+            ]
+          },
+          {
+            "file": "code/rv_niches/training.py",
+            "symbol": "graph_fold",
+            "lines": [
+              159,
+              189
+            ]
+          },
+          {
+            "file": "code/rv_niches/settings.py",
+            "symbol": "settings",
+            "lines": [
+              46,
+              70
+            ]
+          },
+          {
+            "file": "code/rv_niches/batch_review.py",
+            "symbol": "objective_derivatives",
+            "lines": [
+              29,
+              61
+            ]
+          },
+          {
+            "file": "code/rv_niches/batch_review.py",
+            "symbol": "first_batches",
+            "lines": [
+              131,
+              187
+            ]
+          },
+          {
+            "file": "code/rv_niches/batch_review.py",
+            "symbol": "adam_diagnostics",
+            "lines": [
+              73,
+              100
+            ]
+          },
+          {
+            "file": "code/rv_niches/batch_review.py",
+            "symbol": "verify_state",
+            "lines": [
+              103,
+              128
+            ]
+          }
+        ]
+      },
+      {
+        "id": "folds",
+        "locations": [
+          {
+            "file": "code/rv_niches/design.py",
+            "symbol": "folds",
+            "lines": [
+              129,
+              141
+            ]
+          },
+          {
+            "file": "code/rv_niches/design.py",
+            "symbol": "Fold.validate",
+            "lines": [
+              115,
+              126
+            ]
+          },
+          {
+            "file": "code/rv_niches/performance.py",
+            "symbol": "cross_validate",
+            "lines": [
+              135,
+              156
+            ]
+          },
+          {
+            "file": "code/rv_niches/training.py",
+            "symbol": "Fit.save",
+            "lines": [
+              89,
+              103
+            ]
+          },
+          {
+            "file": "code/rv_niches/training.py",
+            "symbol": "Fit.restore",
+            "lines": [
+              105,
+              118
+            ]
+          },
+          {
+            "file": "code/rv_niches/section_review.py",
+            "symbol": "section_review",
+            "lines": [
+              183,
+              232
+            ]
+          }
+        ]
+      },
+      {
+        "id": "comparators",
+        "locations": [
+          {
+            "file": "code/rv_niches/design.py",
+            "symbol": "Design.comparator",
+            "lines": [
+              44,
+              54
+            ]
+          },
+          {
+            "file": "code/rv_niches/design.py",
+            "symbol": "fractions",
+            "lines": [
+              23,
+              30
+            ]
+          },
+          {
+            "file": "code/rv_niches/performance.py",
+            "symbol": "fit_baseline",
+            "lines": [
+              55,
+              86
+            ]
+          },
+          {
+            "file": "code/rv_niches/section_review.py",
+            "symbol": "input_review",
+            "lines": [
+              147,
+              180
+            ]
+          },
+          {
+            "file": "code/rv_niches/section_review.py",
+            "symbol": "expected_features",
+            "lines": [
+              124,
+              144
+            ]
+          }
+        ]
+      },
+      {
+        "id": "metrics",
+        "locations": [
+          {
+            "file": "code/rv_niches/performance.py",
+            "symbol": "metrics",
+            "lines": [
+              26,
+              39
+            ]
+          },
+          {
+            "file": "code/rv_niches/performance.py",
+            "symbol": "PooledScores.summary",
+            "lines": [
+              119,
+              132
+            ]
+          },
+          {
+            "file": "code/rv_niches/crosscheck.py",
+            "symbol": "metric_reference",
+            "lines": [
+              103,
+              117
+            ]
+          },
+          {
+            "file": "code/rv_niches/figures.py",
+            "symbol": "draw_models",
+            "lines": [
+              207,
+              237
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shares",
+        "locations": [
+          {
+            "file": "code/rv_niches/attention.py",
+            "symbol": "class_attention",
+            "lines": [
+              51,
+              58
+            ]
+          },
+          {
+            "file": "code/rv_niches/performance.py",
+            "symbol": "attention_summary",
+            "lines": [
+              42,
+              52
+            ]
+          }
+        ]
+      },
+      {
+        "id": "eligibility",
+        "locations": [
+          {
+            "file": "code/rv_niches/protocol.py",
+            "symbol": "Cohort.screen",
+            "lines": [
+              52,
+              104
+            ]
+          },
+          {
+            "file": "code/rv_niches/protocol.py",
+            "symbol": "Cohort.target_counts",
+            "lines": [
+              106,
+              108
+            ]
+          }
+        ]
+      },
+      {
+        "id": "endpoints",
+        "locations": [
+          {
+            "file": "code/rv_niches/protocol.py",
+            "symbol": "Cohort.screen",
+            "lines": [
+              52,
+              104
+            ]
+          },
+          {
+            "file": "code/rv_niches/protocol.py",
+            "symbol": "composite",
+            "lines": [
+              123,
+              130
+            ]
+          }
+        ]
+      },
+      {
+        "id": "split",
+        "locations": [
+          {
+            "file": "code/rv_niches/protocol.py",
+            "symbol": "stratified_split",
+            "lines": [
+              155,
+              173
+            ]
+          },
+          {
+            "file": "code/rv_niches/protocol.py",
+            "symbol": "LockedSplit.validate",
+            "lines": [
+              138,
+              152
+            ]
+          },
+          {
+            "file": "code/rv_niches/locking.py",
+            "symbol": "freeze_split",
+            "lines": [
+              29,
+              50
+            ]
+          },
+          {
+            "file": "code/rv_niches/locking.py",
+            "symbol": "load_split",
+            "lines": [
+              53,
+              68
+            ]
+          }
+        ]
+      },
+      {
+        "id": "clms",
+        "locations": [
+          {
+            "file": "code/rv_niches/protocol.py",
+            "symbol": "PlasmaReference.estimate",
+            "lines": [
+              190,
+              202
+            ]
+          },
+          {
+            "file": "code/rv_niches/protocol.py",
+            "symbol": "PlasmaReference.clms",
+            "lines": [
+              204,
+              207
+            ]
+          },
+          {
+            "file": "code/rv_niches/protocol.py",
+            "symbol": "predictors",
+            "lines": [
+              210,
+              222
+            ]
+          }
+        ]
+      },
+      {
+        "id": "associations",
+        "locations": [
+          {
+            "file": "code/rv_niches/validation.py",
+            "symbol": "clinical_descriptions",
+            "lines": [
+              92,
+              121
+            ]
+          },
+          {
+            "file": "code/rv_niches/validation.py",
+            "symbol": "likelihood_fit",
+            "lines": [
+              24,
+              63
+            ]
+          },
+          {
+            "file": "code/rv_niches/validation.py",
+            "symbol": "bootstrap_association",
+            "lines": [
+              66,
+              89
+            ]
+          }
+        ]
+      },
+      {
+        "id": "clinical_tests",
+        "locations": [
+          {
+            "file": "code/rv_niches/delong.py",
+            "symbol": "delong",
+            "lines": [
+              49,
+              70
+            ]
+          },
+          {
+            "file": "code/rv_niches/delong.py",
+            "symbol": "DeLong.paired",
+            "lines": [
+              31,
+              46
+            ]
+          },
+          {
+            "file": "code/rv_niches/delong.py",
+            "symbol": "decision_curve",
+            "lines": [
+              73,
+              83
+            ]
+          },
+          {
+            "file": "code/rv_niches/validation.py",
+            "symbol": "clinical_scores",
+            "lines": [
+              124,
+              137
+            ]
+          },
+          {
+            "file": "code/rv_niches/validation.py",
+            "symbol": "endpoint_analysis",
+            "lines": [
+              178,
+              225
+            ]
+          },
+          {
+            "file": "code/rv_niches/validation.py",
+            "symbol": "analyse_protocol",
+            "lines": [
+              228,
+              242
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sensitivity",
+        "locations": [
+          {
+            "file": "code/rv_niches/ties.py",
+            "symbol": "Boundary.support",
+            "lines": [
+              43,
+              53
+            ]
+          },
+          {
+            "file": "code/rv_niches/ties.py",
+            "symbol": "allocation_distribution",
+            "lines": [
+              64,
+              109
+            ]
+          },
+          {
+            "file": "code/rv_niches/ties.py",
+            "symbol": "score_diagnostics",
+            "lines": [
+              112,
+              128
+            ]
+          }
+        ]
+      },
+      {
+        "id": "review",
+        "locations": [
+          {
+            "file": "code/rv_niches/agreement.py",
+            "symbol": "published_precision",
+            "lines": [
+              13,
+              39
+            ]
+          },
+          {
+            "file": "code/rv_niches/agreement.py",
+            "symbol": "compare",
+            "lines": [
+              195,
+              208
+            ]
+          },
+          {
+            "file": "code/rv_niches/inventory.py",
+            "symbol": "check_mapping",
+            "lines": [
+              138,
+              167
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "observations": {
+    "cells": 47144,
+    "folds": 9,
+    "agreement": {
+      "PASS": 112,
+      "FAIL": 137
+    },
+    "checks": {
+      "normalization": "PASS",
+      "neighbours": "PASS",
+      "model_metrics": "PASS"
+    }
+  }
+}

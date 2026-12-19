@@ -1,0 +1,21 @@
+Right ventricular expression and neighbourhood review
+
+The bulk programmes use the genes in Table 3. Each cohort retains its own library convention and its own contrast. In GSE133402 both chambers contribute to the gene scales. In GSE283567 the two time points are reported separately and together.
+
+For the Xenium atlas, compare complete barcodes and features across the six capture matrices. Use regional positions only to compare shared centroids. All expression, subtype and major-class inputs come from the merged object. Preserve section boundaries during neighbourhood searches and model evaluation.
+
+Run the following commands from the project root after the full study. They use the downloaded GEO series, prepared tissue arrays and completed fits.
+
+    python -m rv_niches.human_review
+    python -m rv_niches.rodent_review
+    python -m rv_niches.section_review
+    python -m rv_niches.batch_review
+    python -m rv_niches.crosscheck
+    python -m rv_niches.ties
+    python -m rv_niches.agreement
+
+The human review uses scalar log expression, rank correlation and group sums of squares. The animal review reconstructs contrasts from measured genes. The section review checks every focal cell with a separate spatial search. The batch review evaluates analytic derivatives and optimizer state on consecutive batches from each donor split. The saved-fold review reconstructs attention and performance metrics. The quartile analysis bounds changes due to tied ranks.
+
+The numerical comparison reads reference values separately after the analyses finish. It covers Table 1, Tables 3 through 7 and the key-gene contrasts in section 3.1. Table 2 describes a separate clinical protocol.
+
+The supplied aggregate files can be checked with python -m pytest -q code/checks after installing code/review-requirements.txt. The integrity catalogue covers the original project tree before local downloads and runtime outputs are added.

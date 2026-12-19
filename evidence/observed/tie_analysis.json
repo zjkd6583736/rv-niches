@@ -1,0 +1,291 @@
+{
+  "scope": "Engineering sensitivity analysis. Conditional on the fixed per-section lipid-high counts and observed niche memberships.",
+  "method": "Exact hypergeometric allocation at tied boundaries, independent across sections. Quantiles refer only to random selection among ties.",
+  "continuous": "Differences use all scores and do not depend on tied labels. Omission order follows the donor folds within each stage.",
+  "results": {
+    "all": {
+      "activated": {
+        "continuous_difference": 0.05438945214829072,
+        "without_each_section": [
+          0.07083939287504781,
+          0.039967096241695144,
+          0.059017952143144536,
+          0.0624995174573707,
+          0.05253636984132626,
+          0.05699298038027645,
+          0.037690671954033084,
+          0.04891802148237023,
+          0.05325950568660953
+        ],
+        "sign_reversals": 0,
+        "binary": {
+          "n": 47144,
+          "sections_with_ambiguous_labels": 1,
+          "cells_at_ambiguous_cutoffs": 4666,
+          "fixed_positive_count": 11789,
+          "inside_count": 18242,
+          "selected_overlap": 4725,
+          "expected_overlap": 4726.298971281612,
+          "sd_overlap": 7.843931197423021,
+          "overlap_bounds": [
+            4618,
+            4891
+          ],
+          "attainable_or": [
+            1.027186452611005,
+            1.1685903970802038
+          ],
+          "or_quantiles": [
+            1.0735122506774342,
+            1.08115777601636,
+            1.089367264241679
+          ],
+          "probability_of_enrichment": 1.0
+        }
+      },
+      "matrix": {
+        "continuous_difference": 0.10446869365741485,
+        "without_each_section": [
+          0.10907386446900502,
+          0.10050950488121302,
+          0.1124699087437902,
+          0.08737165990165541,
+          0.10355378156684714,
+          0.13144002017045409,
+          0.0928038768324152,
+          0.09422954720678012,
+          0.10899863656344388
+        ],
+        "sign_reversals": 0,
+        "binary": {
+          "n": 47144,
+          "sections_with_ambiguous_labels": 1,
+          "cells_at_ambiguous_cutoffs": 4666,
+          "fixed_positive_count": 11789,
+          "inside_count": 11789,
+          "selected_overlap": 3215,
+          "expected_overlap": 3211.8326189455634,
+          "sd_overlap": 6.786436112752852,
+          "overlap_bounds": [
+            3148,
+            3421
+          ],
+          "attainable_or": [
+            1.1262780884070944,
+            1.3184520511307758
+          ],
+          "or_quantiles": [
+            1.1603664412012236,
+            1.1691839735208607,
+            1.1780543468515
+          ],
+          "probability_of_enrichment": 1.0
+        }
+      }
+    },
+    "NF": {
+      "activated": {
+        "continuous_difference": 0.08460950010461732,
+        "without_each_section": [
+          0.11856923841402517,
+          0.08322435690884522,
+          0.08563018047678556
+        ],
+        "sign_reversals": 0,
+        "binary": {
+          "n": 18096,
+          "sections_with_ambiguous_labels": 0,
+          "cells_at_ambiguous_cutoffs": 0,
+          "fixed_positive_count": 4525,
+          "inside_count": 6694,
+          "selected_overlap": 1846,
+          "expected_overlap": 1846.0,
+          "sd_overlap": 0.0,
+          "overlap_bounds": [
+            1846,
+            1846
+          ],
+          "attainable_or": [
+            1.2398302960195235,
+            1.2398302960195235
+          ],
+          "or_quantiles": [
+            1.2398302960195235,
+            1.2398302960195235,
+            1.2398302960195235
+          ],
+          "probability_of_enrichment": 1.0
+        }
+      },
+      "matrix": {
+        "continuous_difference": 0.09992561242619113,
+        "without_each_section": [
+          0.12547028819798034,
+          0.04645657059794417,
+          0.11216490771104076
+        ],
+        "sign_reversals": 0,
+        "binary": {
+          "n": 18096,
+          "sections_with_ambiguous_labels": 0,
+          "cells_at_ambiguous_cutoffs": 0,
+          "fixed_positive_count": 4525,
+          "inside_count": 4525,
+          "selected_overlap": 1238,
+          "expected_overlap": 1238.0,
+          "sd_overlap": 0.0,
+          "overlap_bounds": [
+            1238,
+            1238
+          ],
+          "attainable_or": [
+            1.17837441501674,
+            1.17837441501674
+          ],
+          "or_quantiles": [
+            1.17837441501674,
+            1.17837441501674,
+            1.17837441501674
+          ],
+          "probability_of_enrichment": 1.0
+        }
+      }
+    },
+    "pRV": {
+      "activated": {
+        "continuous_difference": 0.07905772976196368,
+        "without_each_section": [
+          0.11609631436674195,
+          0.08631198048024427,
+          0.01722157586059786
+        ],
+        "sign_reversals": 0,
+        "binary": {
+          "n": 13557,
+          "sections_with_ambiguous_labels": 1,
+          "cells_at_ambiguous_cutoffs": 4666,
+          "fixed_positive_count": 3390,
+          "inside_count": 5435,
+          "selected_overlap": 1436,
+          "expected_overlap": 1437.2989712816116,
+          "sd_overlap": 7.843931197423021,
+          "overlap_bounds": [
+            1329,
+            1602
+          ],
+          "attainable_or": [
+            0.9518583590173361,
+            1.480588040629153
+          ],
+          "or_quantiles": [
+            1.1080588696492497,
+            1.1353414802639414,
+            1.1651301533202976
+          ],
+          "probability_of_enrichment": 1.0
+        }
+      },
+      "matrix": {
+        "continuous_difference": 0.19035772571175505,
+        "without_each_section": [
+          0.16400561310667483,
+          0.19572675587220228,
+          0.20961450006166052
+        ],
+        "sign_reversals": 0,
+        "binary": {
+          "n": 13557,
+          "sections_with_ambiguous_labels": 1,
+          "cells_at_ambiguous_cutoffs": 4666,
+          "fixed_positive_count": 3390,
+          "inside_count": 3390,
+          "selected_overlap": 992,
+          "expected_overlap": 988.8326189455637,
+          "sd_overlap": 6.786436112752852,
+          "overlap_bounds": [
+            925,
+            1198
+          ],
+          "attainable_or": [
+            1.1724960810371572,
+            1.988412159012201
+          ],
+          "or_quantiles": [
+            1.2985093170259925,
+            1.332322486066735,
+            1.3668562662559027
+          ],
+          "probability_of_enrichment": 1.0
+        }
+      }
+    },
+    "RVF": {
+      "activated": {
+        "continuous_difference": 0.003290474199433957,
+        "without_each_section": [
+          0.01607833772423739,
+          -0.12978915074067365,
+          0.02429668711663102
+        ],
+        "sign_reversals": 1,
+        "binary": {
+          "n": 15491,
+          "sections_with_ambiguous_labels": 0,
+          "cells_at_ambiguous_cutoffs": 0,
+          "fixed_positive_count": 3874,
+          "inside_count": 6113,
+          "selected_overlap": 1443,
+          "expected_overlap": 1443.0,
+          "sd_overlap": 0.0,
+          "overlap_bounds": [
+            1443,
+            1443
+          ],
+          "attainable_or": [
+            0.8830022100333222,
+            0.8830022100333222
+          ],
+          "or_quantiles": [
+            0.8830022100333222,
+            0.8830022100333222,
+            0.8830022100333222
+          ],
+          "probability_of_enrichment": 0.0
+        }
+      },
+      "matrix": {
+        "continuous_difference": 0.03456299274010721,
+        "without_each_section": [
+          0.03708639042020556,
+          -0.010624320271503285,
+          0.09923345348000917
+        ],
+        "sign_reversals": 1,
+        "binary": {
+          "n": 15491,
+          "sections_with_ambiguous_labels": 0,
+          "cells_at_ambiguous_cutoffs": 0,
+          "fixed_positive_count": 3874,
+          "inside_count": 3874,
+          "selected_overlap": 985,
+          "expected_overlap": 985.0,
+          "sd_overlap": 0.0,
+          "overlap_bounds": [
+            985,
+            985
+          ],
+          "attainable_or": [
+            1.030044255427032,
+            1.030044255427032
+          ],
+          "or_quantiles": [
+            1.030044255427032,
+            1.030044255427032,
+            1.030044255427032
+          ],
+          "probability_of_enrichment": 1.0
+        }
+      }
+    }
+  }
+}

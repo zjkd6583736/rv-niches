@@ -1,0 +1,132 @@
+[
+  {
+    "file": "GSE120852_Heart_BiV_Results.csv.gz",
+    "bytes": 2514699,
+    "sha256": "3626a2e1954e035dc898bfc1bea5e6187382019eadaa9ae9985b4b4c3c6388a4"
+  },
+  {
+    "file": "GSE120852_series_matrix.txt.gz",
+    "bytes": 4186,
+    "sha256": "ce21d4f2642aa3ed5fae800d0a0217c7fd261f12cce8bfd977ea19417dc2ae1d"
+  },
+  {
+    "file": "GSE133402_Rat_RVandLV_HypoxiaNormoxia_Processed.xlsx",
+    "bytes": 7097073,
+    "sha256": "3f82579c8673c7817748d25eb792880297107287c5c61c996563067a791be36c"
+  },
+  {
+    "file": "GSE133402_series_matrix.txt.gz",
+    "bytes": 2310,
+    "sha256": "526ec46a290d9897bc70b64a5ef43956715577d95fcea1a77f0d5e3ffb5413c8"
+  },
+  {
+    "file": "GSE186989_CTRL_vs._SU_HX_vs._Chrysin.xlsx",
+    "bytes": 49297703,
+    "sha256": "9b34ccf4bdb0b68c05cb04c3daf6f3dfb46a3f75e466450e0f58852bed8a24ae"
+  },
+  {
+    "file": "GSE186989_series_matrix.txt.gz",
+    "bytes": 2554,
+    "sha256": "c1b2090b5b9def3366bdfa6b4efd3c5844bc70bb4b8940953f40c6df225db61d"
+  },
+  {
+    "file": "GSE245300_RAW.tar",
+    "bytes": 31242240,
+    "sha256": "58a2495ffd8f3331a2cb7cb7c10743e4dfc298daef9cb0c1bed08030bb77be58"
+  },
+  {
+    "file": "GSE245300_series_matrix.txt.gz",
+    "bytes": 3169,
+    "sha256": "2784b0ba27596b05aed466d02e7110aa4ab5689664b1f42dd0a67b4f7bddd8cf"
+  },
+  {
+    "file": "GSE283567_normalized_counts_ECSODSMCKO.xlsx",
+    "bytes": 6049964,
+    "sha256": "5776529ddcdceabd20fe9233d934bfdbaac6808a6a8b5dbce6d3c030fa7d9a08"
+  },
+  {
+    "file": "GSE283567_series_matrix.txt.gz",
+    "bytes": 3205,
+    "sha256": "83d27a5f06db7f2ad8b0e74fa1d4e7b4b46b4b3103c80a38c6c0c7cf86727803"
+  },
+  {
+    "file": "GSE345643_RV_Xenium_ambient_corrected_568651cells.rds",
+    "bytes": 170494043,
+    "sha256": "afe397aed68d0b5fa4cf683c1702b86f990df73c14f1e7f82e38c9f61c255a9a"
+  },
+  {
+    "file": "GSE345643_series_matrix.txt.gz",
+    "bytes": 3275,
+    "sha256": "06c99b39b36e371e8bd9a05c5f76c8e5a94a599224b35b1352ac7afa3cdbdf6d"
+  },
+  {
+    "file": "GSE345645_gene_counts.csv.gz",
+    "bytes": 13124584,
+    "sha256": "d1740b5890f989797cac9bd28b021a54bccbe9eb022cfd5d5649c7b6d4318ded"
+  },
+  {
+    "file": "GSE345645_series_matrix.txt.gz",
+    "bytes": 11513,
+    "sha256": "2c79e57eddf42802c062810e7980025a452589c78a4c38c80a6f74e214a784a2"
+  },
+  {
+    "file": "GSM10012170_0038213_Region1_ambient_corrected_matrix.h5",
+    "bytes": 28177433,
+    "sha256": "3e65a64f990fda24bc890bbf4f70b0dc5eaa034436cfc9ab158fe4a6e4de3ea3"
+  },
+  {
+    "file": "GSM10012170_0038213_Region1_cells_stats.csv.gz",
+    "bytes": 2242149,
+    "sha256": "603e1fdd03a5f9f7d5183599833f6cdedb59d92bed7934b2376fc408f22fc666"
+  },
+  {
+    "file": "GSM10012171_0038216_Region1_ambient_corrected_matrix.h5",
+    "bytes": 26837381,
+    "sha256": "cd15f1dc6483c629d051a53b1e8e66bfa7b2fb4904e49d6495920c3c253f333d"
+  },
+  {
+    "file": "GSM10012171_0038216_Region1_cells_stats.csv.gz",
+    "bytes": 2762372,
+    "sha256": "80dd7934f4863a02db54506234f2f7f9a2cb67b724260476785dc75549aaa159"
+  },
+  {
+    "file": "GSM10012172_0038290_Region1_ambient_corrected_matrix.h5",
+    "bytes": 16982173,
+    "sha256": "535bd1fff05f03c506e96578e82e3e5155e0272d40669bc9be0721fae334b806"
+  },
+  {
+    "file": "GSM10012172_0038290_Region1_cells_stats.csv.gz",
+    "bytes": 1246455,
+    "sha256": "1d21650b14dd715e5e3a3bace9303aa10870a9c4c7d24765d73a39902083d502"
+  },
+  {
+    "file": "GSM10012173_0038290_Region2_ambient_corrected_matrix.h5",
+    "bytes": 5780107,
+    "sha256": "8dafd70b1259db953e0a82cfa197252415d2b24f7299520b7568a8205e6921c8"
+  },
+  {
+    "file": "GSM10012173_0038290_Region2_cells_stats.csv.gz",
+    "bytes": 457824,
+    "sha256": "e0f40545ccdb664c60568591396c62b56d5df84c5801bd583bc39e24e7638fa2"
+  },
+  {
+    "file": "GSM10012174_0038291_Region1_ambient_corrected_matrix.h5",
+    "bytes": 23370446,
+    "sha256": "9b75119eb4afa0ed7c0313dc2e7c72376e1ae807a4abf1f2a490cd8d10ef3447"
+  },
+  {
+    "file": "GSM10012174_0038291_Region1_cells_stats.csv.gz",
+    "bytes": 1458320,
+    "sha256": "91aabc94bef9404d3d913dde377fc6f43d6336e1a77ef4fd3a01ad3a1f202ac2"
+  },
+  {
+    "file": "GSM10012175_0038291_Region2_ambient_corrected_matrix.h5",
+    "bytes": 18434023,
+    "sha256": "92f1d8a183738659de0c0f40c3a06fa70a398492aad7e0c1c331896fd10f9677"
+  },
+  {
+    "file": "GSM10012175_0038291_Region2_cells_stats.csv.gz",
+    "bytes": 1061161,
+    "sha256": "31ae9eae115b3dc1087f5f4271a2c706c5960d5d81a2c1033d231bca47872d57"
+  }
+]

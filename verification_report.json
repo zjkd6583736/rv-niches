@@ -1,0 +1,418 @@
+{
+  "title": "Spatial mapping of macrophage lipid handling at fibrotic niches in the right ventricle during chronic hypobaric hypoxia: a public-data spatial study and single-centre validation protocol",
+  "verification_status": "PARTIALLY_VERIFIED",
+  "scope": "Software execution, numerical agreement and planned clinical execution have separate outcomes. No claim of equivalence to the unavailable submission archive.",
+  "layer_1": {
+    "source_sha256": "b83283dd0973b58804ad0463c11acd8b4b9b3c79b57beec27c16d37d091db496",
+    "mapping": {
+      "status": "PASS",
+      "claims": 32,
+      "source": "claim_to_code.json",
+      "span_index": "integrity_manifest.json",
+      "review": "Table 1, Tables 3 through 7, Figures 1 through 3, training methods, and clinical protocol definitions from Table 2. The numerical comparison covers public data only."
+    },
+    "author_archive": {
+      "status": "BLOCKED",
+      "reason": "No matching supplementary code archive beside the manuscript or identifiable public release. Unspecified choices are engineering defaults."
+    },
+    "input_verification": {
+      "status": "PASS",
+      "observation": {
+        "official_files": 26,
+        "bytes": 408660362,
+        "series": 7,
+        "primary_assay_and_annotation_files": 14,
+        "regional_supplements": 12,
+        "method": "Downloaded and parsed the seven series matrices and seven primary assay files, plus the six GSE345643 regional HDF5 and CSV pairs. Reviewed size and SHA-256 for each file. This checks file provenance and retrieval only."
+      },
+      "evidence": "evidence/geo_files.json"
+    },
+    "numerical_agreement": {
+      "status": "FAIL",
+      "counts": {
+        "PASS": 112,
+        "FAIL": 137
+      },
+      "sections": {
+        "Table 1": {
+          "PASS": 22
+        },
+        "Table 3": {
+          "PASS": 12
+        },
+        "Table 4": {
+          "PASS": 35,
+          "FAIL": 13
+        },
+        "Section 3.1": {
+          "PASS": 24
+        },
+        "Table 5": {
+          "PASS": 9,
+          "FAIL": 26
+        },
+        "Table 6": {
+          "PASS": 10,
+          "FAIL": 60
+        },
+        "Table 7": {
+          "FAIL": 38
+        }
+      },
+      "criterion": "Counts exact. Half of the last printed unit for decimal values. Strict upper bounds where printed. Tests measure numerical agreement only.",
+      "source": "evidence/observed/agreement.json"
+    },
+    "unresolved": [
+      "The printed and calculated lipid stage means and several niche effects differ despite matching cell counts. The calculated matrix-high association is positive.",
+      "The precise model parameterization and comparator solvers are unavailable. No model row matches Table 7 at all displayed precisions.",
+      "Some rodent score contrasts differ. The paper does not specify how the two mouse exposure periods were combined.",
+      "Table 3 gives a five-gene spatial panel but only three genes match its bulk lipid list. The explicit lists take precedence.",
+      "At shared centroids one regional class annotation table differs from the merged object. The deposited cell populations also differ. No regional relabelling was performed."
+    ],
+    "bulk_selection": {
+      "status": "PASS",
+      "deposited": 227,
+      "selected": 198,
+      "exclusions": {
+        "left_ventricle": 15,
+        "chrysin": 4,
+        "knockout": 10
+      },
+      "evidence": "evidence/observed/bulk.json",
+      "scope": "Enumerate entries by tissue, genotype and treatment. GSE283567 replication numbers cannot identify an individual across formats. Counts checked in all exposure and genotype groups."
+    },
+    "regional_major_labels": {
+      "status": "FAIL",
+      "comparability": "Unique centroids present in both the regional table and merged atlas within a single capture. Unmatched coordinates excluded from class comparison.",
+      "totals": {
+        "sections": 9,
+        "cells": 568651,
+        "stats_rows": 625305,
+        "shared_centroids": 566911,
+        "unmatched_atlas_centroids": 1740,
+        "unmatched_stats_centroids": 58394,
+        "major_label_agreements": 545638,
+        "major_label_conflicts": 21273
+      },
+      "discordant_captures": [
+        "GSM10012173"
+      ],
+      "analysis": "Merged object labels retained for all nine sections. The source of the discrepancy and its effect on paper agreement remain unresolved.",
+      "evidence": "evidence/observed/panel.json"
+    }
+  },
+  "layer_2": {
+    "read": {
+      "status": "PASS",
+      "observation": {
+        "bulk": 198,
+        "sections": 9,
+        "cells": 568651,
+        "myeloid": 47144,
+        "features": 477
+      },
+      "evidence": "evidence/observed/panel.json"
+    },
+    "execution": {
+      "status": "PASS",
+      "optimizer": "Adam",
+      "forward": "PASS",
+      "loss": "PASS",
+      "backward": "PASS",
+      "parameter_change": "PASS",
+      "save_reload": "PASS",
+      "exact_two_step_resume": "PASS",
+      "support": [
+        "code/checks/test_aggregates.py",
+        "evidence/observed/independent.json",
+        "evidence/observed/batch_review.json",
+        "evidence/observed/models.json"
+      ],
+      "actual_folds": [
+        {
+          "fold": 1,
+          "fit_n": 44662,
+          "held_n": 2482,
+          "epochs": 18,
+          "updates": 198,
+          "initial_epoch_loss": 1.047854820477979,
+          "final_epoch_loss": 1.0247867675278342
+        },
+        {
+          "fold": 2,
+          "fit_n": 42522,
+          "held_n": 4622,
+          "epochs": 18,
+          "updates": 198,
+          "initial_epoch_loss": 1.0455785634449153,
+          "final_epoch_loss": 1.0255013730484366
+        },
+        {
+          "fold": 3,
+          "fit_n": 40616,
+          "held_n": 6528,
+          "epochs": 18,
+          "updates": 180,
+          "initial_epoch_loss": 1.0432385814126515,
+          "final_epoch_loss": 1.026524361743217
+        },
+        {
+          "fold": 4,
+          "fit_n": 41286,
+          "held_n": 5858,
+          "epochs": 18,
+          "updates": 198,
+          "initial_epoch_loss": 1.040496795865701,
+          "final_epoch_loss": 1.0238807965392136
+        },
+        {
+          "fold": 5,
+          "fit_n": 45888,
+          "held_n": 1256,
+          "epochs": 18,
+          "updates": 216,
+          "initial_epoch_loss": 1.043916839269747,
+          "final_epoch_loss": 1.025814762674116
+        },
+        {
+          "fold": 6,
+          "fit_n": 38757,
+          "held_n": 8387,
+          "epochs": 18,
+          "updates": 180,
+          "initial_epoch_loss": 1.0387261507296262,
+          "final_epoch_loss": 1.0207430176171803
+        },
+        {
+          "fold": 7,
+          "fit_n": 38133,
+          "held_n": 9011,
+          "epochs": 18,
+          "updates": 180,
+          "initial_epoch_loss": 1.045130047250331,
+          "final_epoch_loss": 1.0292476985874275
+        },
+        {
+          "fold": 8,
+          "fit_n": 40701,
+          "held_n": 6443,
+          "epochs": 18,
+          "updates": 180,
+          "initial_epoch_loss": 1.0420037164128337,
+          "final_epoch_loss": 1.027158375638805
+        },
+        {
+          "fold": 9,
+          "fit_n": 44587,
+          "held_n": 2557,
+          "epochs": 18,
+          "updates": 198,
+          "initial_epoch_loss": 1.043349063348061,
+          "final_epoch_loss": 1.026019251381078
+        }
+      ],
+      "total_updates": 1728,
+      "actual_held_out": 47144,
+      "parameter_count": 897
+    },
+    "repeated_training": {
+      "status": "PASS",
+      "observation": {
+        "independent_from_scratch_runs": 2,
+        "identical_model_summary_sha256": "cd680c03fb0e27195cbbf14900346e92d8cfd2e0abc02b76daeb1de2a2918588",
+        "matched_resume_outputs": [
+          "models.json",
+          "settings.json"
+        ],
+        "folds_reloaded": 9,
+        "full_command": "python -m rv_niches.study all --verify-captures",
+        "comparison": "Compared the full study, a reload of all nine folds and a second training run from initial parameters using the same prepared atlas. The model summaries and settings agree byte for byte."
+      },
+      "evidence": "evidence/observed/models.json"
+    },
+    "independent_human_scores": {
+      "status": "PASS",
+      "observation": "Scalar log2, gene z-scores, midranks and between-group sums of squares for both human assays.",
+      "evidence": "evidence/observed/human_review.json"
+    },
+    "independent_arithmetic": {
+      "normalization": {
+        "status": "PASS",
+        "entries": 568651,
+        "maximum_absolute_error": 2.6645352591003757e-15,
+        "tolerance": 1e-10,
+        "features": [
+          "LPL",
+          "CD36",
+          "PPARG",
+          "PLIN4",
+          "TREM2"
+        ],
+        "method": "Dense all-gene blocks and a five-element weight vector"
+      },
+      "geometry": {
+        "status": "PASS",
+        "entries": 180,
+        "maximum_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-10,
+        "edges_checked": 1350,
+        "edge_mismatches": 0
+      },
+      "pooled_model_errors": {
+        "auroc": 1.6794622026417017e-08,
+        "auprc": 5.113256580924208e-07,
+        "brier": 9.730216632419797e-12
+      },
+      "status": "PASS",
+      "source": "evidence/observed/independent.json",
+      "limits": "Uses the same decoded RDS and graph design. Independent numerical implementations cover normalization, sampled neighbour searches, attention, logits and pooled metrics."
+    },
+    "computed_models": {
+      "slin_gat": {
+        "auroc": 0.5566266089742613,
+        "auprc": 0.27640882288470614,
+        "pr_trapezoid": 0.27633406204989397,
+        "brier": 0.24881989417822722
+      },
+      "composition": {
+        "auroc": 0.5519886409814758,
+        "auprc": 0.2777685704041029,
+        "pr_trapezoid": 0.27769431331899885,
+        "brier": 0.18680551443908416
+      },
+      "self": {
+        "auroc": 0.5066738540450669,
+        "auprc": 0.2525829004770489,
+        "pr_trapezoid": 0.25396773748766666,
+        "brier": 0.18735796114381068
+      },
+      "fair": {
+        "auroc": 0.5537811201794471,
+        "auprc": 0.279285652650029,
+        "pr_trapezoid": 0.2792012720880799,
+        "brier": 0.18676009750483014
+      },
+      "subtype": {
+        "auroc": 0.5533638793916301,
+        "auprc": 0.28154750435065024,
+        "pr_trapezoid": 0.2814571990708351,
+        "brier": 0.18684540067875086
+      },
+      "mlp": {
+        "auroc": 0.5597062843759668,
+        "auprc": 0.28645608554322033,
+        "pr_trapezoid": 0.28637042051955536,
+        "brier": 0.18698789204130464
+      }
+    },
+    "computed_niches": {
+      "activated": {
+        "odds_ratio": 1.0806465470979836,
+        "mean_difference": 0.05438945214829072,
+        "paired": {
+          "n": 9,
+          "positive": 7,
+          "negative": 2,
+          "ties": 0,
+          "median": 0.0758002613097728,
+          "min": -0.26008587327128935,
+          "max": 0.17538455413406195,
+          "sign_p": 0.1796875,
+          "wilcoxon_p": 0.5703125
+        },
+        "direction": "in_minus_out"
+      },
+      "matrix": {
+        "odds_ratio": 1.1712262796551751,
+        "mean_difference": 0.10446869365741485,
+        "paired": {
+          "n": 9,
+          "positive": 1,
+          "negative": 8,
+          "ties": 0,
+          "median": -0.13777909229519134,
+          "min": -0.2250280912909282,
+          "max": 0.020020210926373627,
+          "sign_p": 0.0390625,
+          "wilcoxon_p": 0.0078125
+        },
+        "direction": "out_minus_in"
+      }
+    },
+    "clinical_records": {
+      "status": "NOT_RUN",
+      "reason": "Table 2 defines a separate clinical protocol. The seven GEO series contain no clinical validation cohort."
+    },
+    "tools": {
+      "pytest": {
+        "status": "PASS",
+        "passed": 24,
+        "failures": 0,
+        "notes": "Aggregate consistency checks against public study measurements and fitted model summaries."
+      },
+      "ruff": "PASS",
+      "mypy_strict": "PASS",
+      "isort": "PASS",
+      "black": "PASS",
+      "wheel_build_local_install_and_help": "PASS",
+      "container_build": {
+        "status": "BLOCKED",
+        "reason": "Docker executable unavailable."
+      },
+      "conda_environment_creation": "NOT_RUN",
+      "distributed_full_training": "NOT_RUN",
+      "vulture_confidence_100": "PASS"
+    },
+    "regional_count_alignment": {
+      "status": "PASS",
+      "method": "Exact sparse count comparison after full barcode and gene alignment. All columns covered once. RDS library and feature totals also checked. Separate NumPy sorted intersections confirmed the six identifier sets, CSC indices, column offsets, values and centroid-based class discrepancy counts.",
+      "n_captures": 6,
+      "n_columns": 568651,
+      "evidence": "evidence/observed/panel.json"
+    },
+    "training_derivatives": {
+      "status": "PASS",
+      "folds": 9,
+      "first_batch_cells_per_fold": [
+        4096
+      ],
+      "max_gradient_error": 1.26538526174641e-07,
+      "max_initial_update_error": 1.4981754503651246e-08,
+      "max_continuation_error": 0.0,
+      "evidence": "evidence/observed/batch_review.json"
+    },
+    "section_inputs": {
+      "status": "PASS",
+      "sections": 9,
+      "niche_edges": 1414320,
+      "training_graph_edges": 707160,
+      "changed_targets": 0,
+      "evidence": "evidence/observed/section_review.json"
+    },
+    "animal_contrasts": {
+      "status": "PASS",
+      "contrasts": 42,
+      "max_error": 2.831068712794149e-15,
+      "evidence": "evidence/observed/rodent_review.json"
+    }
+  },
+  "release": {
+    "code": {
+      "physical": 5659,
+      "nonblank": 5068,
+      "token_lines": 4869,
+      "non_import_token_lines": 4558,
+      "statements": 4022
+    },
+    "scope": "Production, statistical diagnostics, verification and tests. Counts exclude documentation, data and configuration. The strictest line count also excludes imports, blank lines and punctuation-only lines.",
+    "duplicate_function_bodies": 0,
+    "function_count": 264,
+    "unreachable_modules": 0,
+    "private_identifiers_and_paths": "PASS",
+    "comments_and_empty_bodies": "PASS",
+    "unreferenced_files": "PASS",
+    "reference_isolation": "PASS",
+    "link_inventory": "PASS",
+    "statistical_limit": "Numerical failures remain visible. The overall status reflects these failures."
+  }
+}

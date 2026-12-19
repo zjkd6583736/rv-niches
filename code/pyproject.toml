@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools==81.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rv-niches"
+version = "1.2.0"
+requires-python = ">=3.12"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools]
+packages = ["rv_niches"]
+
+[tool.setuptools.package-data]
+rv_niches = ["*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["checks"]
+addopts = "-p no:cacheprovider"
+pythonpath = ["."]
+
+[tool.black]
+target-version = ["py312"]
+line-length = 100
+[tool.isort]
+profile = "black"
+line_length = 100
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+strict = true
+[[tool.mypy.overrides]]
+module = ["scipy.*", "sklearn.*", "openpyxl.*", "h5py.*", "threadpoolctl"]
+ignore_missing_imports = true
